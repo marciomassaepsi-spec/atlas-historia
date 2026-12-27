@@ -209,7 +209,28 @@
       return { ponto: true, nome: "", rotulo: p.pt, entrada: p, cheia: !!p.ficha, x, y, nucleo: [x - 25, x + 25, y - 20, y + 20] };
     });
     const temNome = (g) => !!g.properties?.NAME;
-    const malha = (filtro) => new Path2D(tracador(topojson.mesh(topo, colecao, filtro)) || "");
+    // Linhas cortadas em blocos com caixa própria: de perto, só os visíveis são riscados.
+    const malha = (filtro) => {
+      const linhas = topojson.mesh(topo, colecao, filtro).coordinates.map((c) => {
+        const t = tracar({ type: "LineString", coordinates: c });
+        const caixa = [Infinity, Infinity, -Infinity, -Infinity];
+        for (const a of t.aneis) for (const [x, y] of a) {
+          caixa[0] = Math.min(caixa[0], x); caixa[1] = Math.min(caixa[1], y);
+          caixa[2] = Math.max(caixa[2], x); caixa[3] = Math.max(caixa[3], y);
+        }
+        return { p: t.p, caixa };
+      });
+      const chave = (l) => Math.floor((l.caixa[0] + l.caixa[2]) / 2 / (LARGURA / 8)) * 100 + Math.floor((l.caixa[1] + l.caixa[3]) / 2 / (LARGURA / 8));
+      const blocos = new Map();
+      for (const l of linhas) {
+        let b = blocos.get(chave(l));
+        if (!b) blocos.set(chave(l), (b = { p: new Path2D(), caixa: [Infinity, Infinity, -Infinity, -Infinity] }));
+        b.p.addPath(l.p);
+        for (const i of [0, 1]) b.caixa[i] = Math.min(b.caixa[i], l.caixa[i]);
+        for (const i of [2, 3]) b.caixa[i] = Math.max(b.caixa[i], l.caixa[i]);
+      }
+      return [...blocos.values()];
+    };
     // Na busca, cada nome aparece uma vez, mesmo com vários pedaços no mapa.
     const lugares = new Map();
     for (const t of [...terras].sort((a, b) => b.area - a.area)) if (t.nome && !lugares.has(t.nome)) lugares.set(t.nome, t);
@@ -228,12 +249,17 @@
 
   const tela = $("mapa");
   const ctx = tela.getContext("2d");
-  const fundo = document.createElement("canvas"); // aguadas e linhas, sem nomes
-  const cf = fundo.getContext("2d");
+  // Três telas fora de vista: o fundo nítido em uso, o que está sendo gravado
+  // e o planeta inteiro em miniatura, que tapa as bordas durante o gesto.
+  let fundo = document.createElement("canvas");
+  let reserva = document.createElement("canvas");
+  const geral = document.createElement("canvas");
+  let vistaGeral = null, gravacao = 0, movendo = false;
+  const RES_FUNDO = 1.4; // o desenho do mapa custa por pixel; os nomes seguem na resolução da tela
   const FOLGA = 0.14; // o fundo é maior que a tela, para arrastar sem buracos
   let vista = { x: 0, y: 0, k: 1 };
   let vistaFundo = null;
-  let L = 0, A = 0, dpr = 1, escalaBase = 1, moldura = 26, custo = 0;
+  let L = 0, A = 0, dpr = 1, escalaBase = 1, moldura = 26;
   let mundo = null; // século na tela
   let escolhido = null, apontado = null;
   let quadro = 0, espera = 0;
@@ -253,23 +279,29 @@
       }
       g.stroke();
       tinta = T;
-      return (feito = cf.createPattern(c, "repeat"));
+      return (feito = ctx.createPattern(c, "repeat"));
     };
   })();
 
-  function gravarFundo() {
-    const inicio = performance.now();
-    const mx = Math.round(L * FOLGA), my = Math.round(A * FOLGA);
-    const lw = Math.round((L + 2 * mx) * dpr), lh = Math.round((A + 2 * my) * dpr);
-    if (fundo.width !== lw || fundo.height !== lh) [fundo.width, fundo.height] = [lw, lh];
-    const { x, y, k } = vista;
+  // Gerador: cada yield é um ponto onde o navegador pode respirar.
+  function* gravura(alvo, v, mx, my, res) {
+    const lw = Math.round((L + 2 * mx) * res), lh = Math.round((A + 2 * my) * res);
+    if (alvo.width !== lw || alvo.height !== lh) [alvo.width, alvo.height] = [lw, lh];
+    const cf = alvo.getContext("2d");
+    const { x, y, k } = v;
     const px = 1 / k; // um pixel da tela em unidades do mapa
     cf.setTransform(1, 0, 0, 1, 0, 0);
     cf.fillStyle = T.papel;
     cf.fillRect(0, 0, lw, lh);
-    cf.setTransform(k * dpr, 0, 0, k * dpr, (x + mx) * dpr, (y + my) * dpr);
+    cf.setTransform(k * res, 0, 0, k * res, (x + mx) * res, (y + my) * res);
     cf.lineJoin = "round";
     const risco = (p, cor, esp) => { cf.strokeStyle = cor; cf.lineWidth = esp * px; cf.stroke(p); };
+    const vx0 = -(x + mx) / k, vy0 = -(y + my) / k, vx1 = vx0 + (L + 2 * mx) / k, vy1 = vy0 + (A + 2 * my) / k;
+    const folga = 30 * px;
+    const naVista = (t) => t.caixa[0] < vx1 + folga && t.caixa[2] > vx0 - folga && t.caixa[1] < vy1 + folga && t.caixa[3] > vy0 - folga;
+    function* riscos(blocos, cor, esp) {
+      for (const b of blocos) if (naVista(b)) { risco(b.p, cor, esp); yield; }
+    }
 
     cf.fillStyle = T.mar;
     cf.fill(esfera);
@@ -278,20 +310,24 @@
       cf.clip(esfera);
       // linhas d'água: cada traço largo deixa à mostra só a beirada do anterior
       const passo = entre(L / 420, 1.7, 3) * Math.min(1.5, Math.sqrt(k / escalaBase));
+      const ondas = [];
+      const costa = mundo.costa.filter(naVista);
       T.praia.forEach((cor, i) => {
+        if (i % 2) return; // duas linhas d'água bastam, cada uma custa caro
         const d = (3 - i) * passo * 2;
-        risco(mundo.costa, T.onda, d + 1.1);
-        risco(mundo.costa, cor, d - 0.3);
+        ondas.push([T.onda, d + 1.1], [cor, d - 0.3]);
       });
+      for (const [cor, esp] of ondas) yield* riscos(costa, cor, esp);
       risco(meridianos, T.fio, 0.7);
       cf.restore();
-      gravarRosa(px);
+      gravarRosa(cf, px);
 
-      const vx0 = -(x + mx) / k, vy0 = -(y + my) / k, vx1 = vx0 + (L + 2 * mx) / k, vy1 = vy0 + (A + 2 * my) / k;
-      const visiveis = mundo.terras.filter((t) => t.caixa[0] < vx1 && t.caixa[2] > vx0 && t.caixa[1] < vy1 && t.caixa[3] > vy0);
+      const visiveis = mundo.terras.filter(naVista);
       const riscado = hachura();
-      riscado.setTransform(new DOMMatrix().scale(px / Math.min(dpr, 1.5)));
+      riscado.setTransform(new DOMMatrix().scale(px / Math.min(res, 1.5)));
       for (const t of visiveis) {
+        yield;
+        riscado.setTransform(new DOMMatrix().scale(px / Math.min(res, 1.5)));
         cf.fillStyle = t.nome ? T.papel : T.semNome;
         cf.fill(t.p);
         if (!t.nome) {
@@ -317,15 +353,42 @@
         cf.globalAlpha = 1;
       }
       risco(meridianos, T.fio, 0.35);
-      risco(mundo.fronteiras, T.tinta2, 0.7);
-      risco(mundo.costa, T.tinta, 0.9);
+      yield* riscos(mundo.fronteiras, T.tinta2, 0.7);
+      yield* riscos(mundo.costa, T.tinta, 0.9);
     }
     risco(esfera, T.tinta, 1.2);
-    vistaFundo = { ...vista, mx, my };
-    custo = performance.now() - inicio;
   }
 
-  function gravarRosa(px) {
+  const cancelarGravacao = () => { cancelAnimationFrame(gravacao); gravacao = 0; };
+  function executar(etapas, fim) {
+    const passo = () => {
+      const limite = performance.now() + 7;
+      do {
+        if (etapas.next().done) { gravacao = 0; return fim(); }
+      } while (performance.now() < limite);
+      gravacao = requestAnimationFrame(passo);
+    };
+    gravacao = requestAnimationFrame(passo);
+  }
+  const margens = () => [Math.round(L * FOLGA), Math.round(A * FOLGA)];
+  function gravarGeral() {
+    if (vistaGeral || !mundo) return;
+    const k = escalaBase;
+    const v = { k, x: (L - LARGURA * k) / 2, y: (A - ALTURA * k) / 2 };
+    executar(gravura(geral, v, 0, 0, 1), () => (vistaGeral = v));
+  }
+  function gravarFundo() {
+    cancelarGravacao();
+    const v = { ...vista }, [mx, my] = margens();
+    executar(gravura(reserva, v, mx, my, Math.min(dpr, RES_FUNDO)), () => {
+      [fundo, reserva] = [reserva, fundo];
+      vistaFundo = { ...v, mx, my };
+      pedir();
+      gravarGeral();
+    });
+  }
+
+  function gravarRosa(cf, px) {
     cf.globalAlpha = 0.6;
     cf.fillStyle = T.papel;
     cf.fill(rosa.claro);
@@ -369,6 +432,35 @@
   }
 
   let caixasDeNomes = []; // nomes escritos no quadro atual, também clicáveis
+  // Escrever texto com halo é caro; cada nome é desenhado uma vez e depois copiado.
+  const figurinhas = new Map();
+  function figurinha(alvo, linhas, fs, larg) {
+    const chave = `${alvo.cheia}|${fs}|${linhas.join("/")}`;
+    let f = figurinhas.get(chave);
+    if (f) return f;
+    if (figurinhas.size > 900) figurinhas.clear();
+    const alt = fs * 1.02;
+    const w = Math.ceil(larg + fs), h = Math.ceil(linhas.length * alt + fs * 0.6);
+    const c = document.createElement("canvas");
+    c.width = Math.ceil(w * dpr);
+    c.height = Math.ceil(h * dpr);
+    const g = c.getContext("2d");
+    g.scale(dpr, dpr);
+    g.textAlign = "center";
+    g.textBaseline = "middle";
+    g.lineJoin = "round";
+    g.font = fonte(alvo.cheia, fs);
+    g.strokeStyle = T.halo;
+    g.lineWidth = 3;
+    g.fillStyle = T.tinta;
+    linhas.forEach((s, i) => {
+      const ly = h / 2 + (i - (linhas.length - 1) / 2) * alt;
+      g.strokeText(s, w / 2, ly);
+      g.fillText(s, w / 2, ly);
+    });
+    figurinhas.set(chave, (f = { c, w, h }));
+    return f;
+  }
 
   function escreverNomes() {
     const { x, y, k } = vista;
@@ -379,6 +471,7 @@
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
     ctx.lineJoin = "round";
+    const antes = movendo && new Set(caixasDeNomes.map((n) => n.alvo));
     caixasDeNomes = [];
     const escrever = (alvo, linhas, fs, cx, cy, larg) => {
       const alt = fs * 1.02;
@@ -388,20 +481,14 @@
       if (fs <= 14 && (c[0] < moldura || c[2] > L - moldura)) return false;
       caixas.push(c);
       caixasDeNomes.push({ c, alvo });
-      ctx.font = fonte(alvo.cheia, fs);
-      ctx.strokeStyle = T.halo;
-      ctx.lineWidth = 3;
-      ctx.fillStyle = T.tinta;
-      linhas.forEach((s, i) => {
-        const ly = cy + (i - (linhas.length - 1) / 2) * alt;
-        ctx.strokeText(s, cx, ly);
-        ctx.fillText(s, cx, ly);
-      });
+      const f = figurinha(alvo, linhas, Math.round(fs * 2) / 2, larg);
+      ctx.drawImage(f.c, cx - f.w / 2, cy - f.h / 2, f.w, f.h);
       return true;
     };
     for (const p of mundo.pontos) caixas.push([p.x * k + x - 9, p.y * k + y - 9, p.x * k + x + 9, p.y * k + y + 9]);
     const apertados = [];
     for (const t of mundo.rotulos) {
+      if (antes && !antes.has(t)) continue;
       const a = t.ancora;
       const cx = a.x * k + x, cy = a.y * k + y;
       if (cx < 0 || cx > L || cy < 0 || cy > A) continue;
@@ -517,27 +604,28 @@
     ctx.strokeRect(m - faixa - 0.5, m - faixa - 0.5, L - 2 * (m - faixa) + 1, A - 2 * (m - faixa) + 1);
   }
 
+  const colar = (img, v, mx, my) => {
+    const s = vista.k / v.k;
+    ctx.drawImage(img, vista.x - (v.x + mx) * s, vista.y - (v.y + my) * s, (L + 2 * mx) * s, (A + 2 * my) * s);
+  };
+  function cobreATela(f) {
+    if (!f) return false;
+    const r = vista.k / f.k;
+    const x = vista.x - (f.x + f.mx) * r, y = vista.y - (f.y + f.my) * r;
+    return x <= 0 && y <= 0 && x + (L + 2 * f.mx) * r >= L && y + (A + 2 * f.my) * r >= A;
+  }
   function compor() {
     quadro = 0;
     if (!L || !projecao) return;
-    const f = vistaFundo;
-    const r = f ? vista.k / f.k : 0;
-    // A margem do fundo antigo ainda cobre a tela? Se não, regrava já.
-    const cobre = f && r < 1.7 && r > 0.75 &&
-      vista.x - (f.x + f.mx) * r <= 0 && vista.y - (f.y + f.my) * r <= 0 &&
-      vista.x - (f.x + f.mx) * r + (L + 2 * f.mx) * r >= L && vista.y - (f.y + f.my) * r + (A + 2 * f.my) * r >= A;
-    const parado = f && f.k === vista.k && f.x === vista.x && f.y === vista.y;
-    if (!parado) {
-      clearTimeout(espera);
-      if (!cobre || custo < 7) gravarFundo();
-      else espera = setTimeout(() => { gravarFundo(); pedir(); }, 110);
-    }
-    const g = vistaFundo;
-    const s = vista.k / g.k;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    ctx.drawImage(fundo, vista.x - (g.x + g.mx) * s, vista.y - (g.y + g.my) * s, (L + 2 * g.mx) * s, (A + 2 * g.my) * s);
+    ctx.fillStyle = T.papel;
+    ctx.fillRect(0, 0, L, A);
+    const f = vistaFundo;
+    // A miniatura só entra quando o fundo nítido deixa alguma borda à mostra.
+    if (vistaGeral && !cobreATela(f)) colar(geral, vistaGeral, 0, 0);
+    if (f) colar(fundo, f, f.mx, f.my);
     if (mundo) {
-      if (apontado && apontado !== escolhido) gravarDestaque(apontado, 2, T.tinta);
+      if (apontado && apontado !== escolhido && !movendo) gravarDestaque(apontado, 2, T.tinta);
       if (escolhido) {
         gravarDestaque(escolhido, 5.5, T.papel);
         gravarDestaque(escolhido, 2.6, T.destaque);
@@ -548,7 +636,18 @@
     gravarMoldura();
   }
   const pedir = () => { if (!quadro) quadro = requestAnimationFrame(compor); };
-  const regravar = () => { vistaFundo = null; pedir(); };
+  // Redesenha o fundo nítido quando o mapa fica quieto.
+  function assentar(ms = 220) {
+    clearTimeout(espera);
+    cancelarGravacao();
+    espera = setTimeout(() => {
+      if (movendo || !L || !projecao) return;
+      const f = vistaFundo;
+      if (f && f.k === vista.k && f.x === vista.x && f.y === vista.y) gravarGeral();
+      else gravarFundo();
+    }, ms);
+  }
+  const regravar = () => { vistaFundo = vistaGeral = null; pedir(); assentar(0); };
 
   /* ───────── aproximar e arrastar ───────── */
 
@@ -569,6 +668,8 @@
     zoom = d3.zoom()
       .extent(() => [[0, 0], [L, A]])
       .constrain(prender)
+      .on("start", () => { movendo = true; clearTimeout(espera); cancelarGravacao(); })
+      .on("end", () => { movendo = false; pedir(); assentar(); })
       .on("zoom", (e) => {
         vista = { x: e.transform.x, y: e.transform.y, k: e.transform.k };
         $("dica").hidden = true;
@@ -680,8 +781,11 @@
   const nomeDe = (alvo) => alvo.rotulo?.trim() || (alvo.polar ? "Antártida" : "Sem nome no mapa-base");
 
   function ligarMapa() {
-    tela.addEventListener("pointermove", (e) => {
-      if (e.pointerType === "touch" || e.buttons) return;
+    let ultimo = null;
+    const examinar = () => {
+      const e = ultimo;
+      ultimo = null;
+      if (!e || movendo) return;
       const novo = achar(e.offsetX, e.offsetY, 6);
       const dica = $("dica");
       dica.hidden = !novo;
@@ -694,8 +798,14 @@
       }
       tela.classList.toggle("sobre", !!novo);
       if (novo !== apontado) { apontado = novo; pedir(); }
+    };
+    tela.addEventListener("pointermove", (e) => {
+      if (e.pointerType === "touch" || e.buttons) return;
+      if (!ultimo) requestAnimationFrame(examinar);
+      ultimo = { offsetX: e.offsetX, offsetY: e.offsetY };
     });
     tela.addEventListener("pointerleave", () => {
+      ultimo = null;
       $("dica").hidden = true;
       if (apontado) { apontado = null; pedir(); }
     });
@@ -1019,6 +1129,7 @@
       atlas.comFicha.includes(id) ? buscar(`conteudo/${id}.json`).catch(() => null) : null,
     ]);
 
+  const montados = new Map();
   async function mostrar(i, { manter = false } = {}) {
     if (!SECULOS[i]) return false;
     if (i === atual && mundo?.id === SECULOS[i].id) return true;
@@ -1035,7 +1146,10 @@
         if (vez === pedido && !$("estado").hidden) estado(`Abrindo o ${nome}… ${Math.round(b / 1024)} KB`);
       });
       if (vez !== pedido) return false;
-      mundo = montarSeculo(s.id, topo, conteudo);
+      mundo = montados.get(s.id) || montarSeculo(s.id, topo, conteudo);
+      montados.delete(s.id);
+      montados.set(s.id, mundo);
+      if (montados.size > 5) montados.delete(montados.keys().next().value);
     } catch (e) {
       console.warn(e);
       if (vez === pedido) estado("Não deu para abrir este mapa. Confira a conexão.", true);
@@ -1097,11 +1211,11 @@
         if (e.target.closest?.(".seculos")) $("seculos").children[atual].firstChild.focus({ preventScroll: true });
       }
     });
-    const retingir = () => { escolherTinta(); regravar(); };
+    const retingir = () => { escolherTinta(); figurinhas.clear(); regravar(); };
     noite.addEventListener("change", retingir);
     new MutationObserver(retingir).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
     new ResizeObserver(() => { medir(); marcarRegua(false); }).observe($("prancha"));
-    document.fonts?.addEventListener?.("loadingdone", () => { quebras.clear(); regravar(); });
+    document.fonts?.addEventListener?.("loadingdone", () => { quebras.clear(); figurinhas.clear(); regravar(); });
   }
 
   async function comecar() {
