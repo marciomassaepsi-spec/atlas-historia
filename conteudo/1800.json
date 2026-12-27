@@ -1,0 +1,5223 @@
+{
+ "id": "1800",
+ "resumo": "O século XVIII viu crescer cidades, máquinas, livros e impérios, mas também o auge do tráfico de africanos escravizados. Revoluções na América do Norte, na França e em Saint-Domingue falaram em liberdade e mudaram governos. Navios europeus chegaram ao Havaí e à Austrália, com doenças que atingiram duramente quem já vivia ali.",
+ "nomes": {
+  "Russian Empire": {
+   "pt": "Império Russo",
+   "ficha": "russia"
+  },
+  "Qing Empire": {
+   "pt": "Império Qing",
+   "ficha": "qing"
+  },
+  "Rupert's Land": {
+   "pt": "Terra de Rupert",
+   "curta": "na-innu-cree",
+   "nota": "Concessão inglesa no papel; a terra era governada por povos indígenas."
+  },
+  "Viceroyalty of Brazil": {
+   "pt": "Brasil colonial",
+   "ficha": "brasil",
+   "nota": "O mapa inclui muitas terras indígenas que os portugueses não controlavam. O título de vice-rei só ficou fixo em 1720."
+  },
+  "central Asian khanates": {
+   "pt": "Canatos da Ásia Central",
+   "curta": "asia-central",
+   "nota": "O mapa usa o mesmo nome para canatos do Cáucaso e para as estepes do Turquestão."
+  },
+  "Viceroyalty of the Río de la Plata": {
+   "pt": "Vice-Reino do Rio da Prata",
+   "curta": "rio-da-prata"
+  },
+  "Ottoman Empire": {
+   "pt": "Império Otomano",
+   "ficha": "otomano"
+  },
+  "Viceroyalty of New Granada": {
+   "pt": "Vice-Reino de Nova Granada",
+   "curta": "nova-granada"
+  },
+  "Viceroyalty of New Spain": {
+   "pt": "Vice-Reino da Nova Espanha",
+   "curta": "nova-espanha"
+  },
+  "Denmark-Norway": {
+   "pt": "Dinamarca-Noruega",
+   "curta": "escandinavia"
+  },
+  "United States of America": {
+   "pt": "Estados Unidos",
+   "ficha": "eua",
+   "nota": "Independência declarada em 1776; o oeste do território continuava indígena."
+  },
+  "Viceroyalty of Peru": {
+   "pt": "Vice-Reino do Peru",
+   "curta": "peru",
+   "nota": "Perdeu áreas para Nova Granada e para o Rio da Prata ao longo do século."
+  },
+  "Dutch East Indies": {
+   "pt": "Índias Orientais Holandesas",
+   "curta": "indias-holandesas",
+   "nota": "Os holandeses controlavam Java em parte e muitos portos, não todo o arquipélago."
+  },
+  "Persia": {
+   "pt": "Pérsia",
+   "curta": "persia"
+  },
+  "Afghanistan": {
+   "pt": "Império Durrani (Afeganistão)",
+   "curta": "afeganistao"
+  },
+  "Pampas cultures": {
+   "pt": "Povos do Pampa e da Patagônia",
+   "curta": "pampas",
+   "nota": "O mapa junta povos diferentes em uma área enorme."
+  },
+  "Maratha Confederacy": {
+   "pt": "Confederação Marata",
+   "ficha": "maratas"
+  },
+  "Quebec": {
+   "pt": "Quebec",
+   "curta": "canada",
+   "nota": "Francês até 1763 e britânico depois."
+  },
+  "Rattanakosin Kingdom": {
+   "pt": "Reino de Rattanakosin (Bangkok)",
+   "curta": "siao",
+   "nota": "Fundado em 1782; até 1767 a capital era Ayutthaya."
+  },
+  "Sweden": {
+   "pt": "Suécia",
+   "curta": "escandinavia"
+  },
+  "Nejd": {
+   "pt": "Négede (Arábia central)",
+   "curta": "negede"
+  },
+  "Burma": {
+   "pt": "Birmânia Konbaung",
+   "curta": "birmania"
+  },
+  "Spain": {
+   "pt": "Espanha",
+   "curta": "espanha"
+  },
+  "Austrian Empire": {
+   "pt": "Terras dos Habsburgos da Áustria",
+   "curta": "austria",
+   "nota": "Nome anacrônico: o Império Austríaco só surgiu em 1804."
+  },
+  "Madagascar": {
+   "pt": "Madagascar",
+   "curta": "madagascar",
+   "nota": "A ilha tinha vários reinos."
+  },
+  "Oromo": {
+   "pt": "Oromo",
+   "curta": "oromo"
+  },
+  "Inupiaq": {
+   "pt": "Inupiaq",
+   "curta": "na-artico"
+  },
+  "Rajputs": {
+   "pt": "Reinos rajputes",
+   "curta": "rajputes"
+  },
+  "France": {
+   "pt": "França",
+   "ficha": "franca"
+  },
+  "Sikhs": {
+   "pt": "Sikhs do Punjab",
+   "curta": "sikhs"
+  },
+  "Bundelkhand": {
+   "pt": "Bundelkhand, Bihar e Bengala",
+   "curta": "bengala",
+   "nota": "O mapa pinta com este nome a planície do Ganges até Bengala, área que os britânicos dominavam desde 1765."
+  },
+  "Morocco": {
+   "pt": "Marrocos",
+   "curta": "marrocos"
+  },
+  "T'atsaot'ine": {
+   "pt": "T'atsaot'ine (facas-amarelas)",
+   "curta": "na-dene"
+  },
+  "Algiers": {
+   "pt": "Argel",
+   "curta": "magrebe"
+  },
+  "Segu": {
+   "pt": "Reino de Segu",
+   "curta": "bambara"
+  },
+  "Papua New Guinea": {
+   "pt": "Nova Guiné",
+   "curta": "papuas",
+   "nota": "País criado em 1975; o mapa usa um nome moderno."
+  },
+  "Air": {
+   "pt": "Aïr (Agadez)",
+   "curta": "tuaregues"
+  },
+  "Kanem-Bornu": {
+   "pt": "Kanem-Bornu",
+   "curta": "hauca-bornu"
+  },
+  "Shoshoni": {
+   "pt": "Shoshoni",
+   "curta": "na-grande-bacia"
+  },
+  "Japan": {
+   "pt": "Japão Tokugawa",
+   "curta": "japao"
+  },
+  "Darfur": {
+   "pt": "Darfur",
+   "curta": "funj-darfur"
+  },
+  "Luba": {
+   "pt": "Luba",
+   "curta": "lunda-luba"
+  },
+  "Funj": {
+   "pt": "Sultanato Funj",
+   "curta": "funj-darfur"
+  },
+  "Hausa States": {
+   "pt": "Cidades-Estado hauçás",
+   "curta": "hauca-bornu"
+  },
+  "Prussia": {
+   "pt": "Prússia",
+   "curta": "prussia"
+  },
+  "Malaya": {
+   "pt": "Sultanatos malaios",
+   "curta": "malaios"
+  },
+  "Đại Việt": {
+   "pt": "Đại Việt (Vietnã)",
+   "curta": "vietna"
+  },
+  "Luisiana": {
+   "pt": "Luisiana",
+   "curta": "luisiana",
+   "nota": "Francesa e depois espanhola, da década de 1760 até 1800."
+  },
+  "Kaarta": {
+   "pt": "Kaarta",
+   "curta": "bambara"
+  },
+  "Ute": {
+   "pt": "Ute",
+   "curta": "na-grande-bacia"
+  },
+  "Ethiopia": {
+   "pt": "Etiópia",
+   "curta": "etiopia"
+  },
+  "Patagonian shellfish and marine mammal hunters": {
+   "pt": "Canoeiros do extremo sul (Kawésqar e Yagan)",
+   "curta": "canoeiros"
+  },
+  "Lunda": {
+   "pt": "Lunda",
+   "curta": "lunda-luba"
+  },
+  "Māori": {
+   "pt": "Maoris",
+   "curta": "maori"
+  },
+  "United Kingdom": {
+   "pt": "Grã-Bretanha",
+   "ficha": "reino-unido",
+   "nota": "Reino da Grã-Bretanha desde 1707; o Reino Unido com a Irlanda é de 1801."
+  },
+  "Philippines": {
+   "pt": "Filipinas",
+   "curta": "filipinas",
+   "nota": "Sob domínio espanhol, exceto partes de Mindanao, Sulu e as serras."
+  },
+  "Zanzibar": {
+   "pt": "Zanzibar",
+   "curta": "zanzibar"
+  },
+  "Korea": {
+   "pt": "Coreia Joseon",
+   "curta": "coreia"
+  },
+  "Florida (Spain)": {
+   "pt": "Flórida espanhola",
+   "curta": "florida"
+  },
+  "Yup'ik & Cup'ik": {
+   "pt": "Yup'ik & Cup'ik",
+   "curta": "na-artico"
+  },
+  "Nepal": {
+   "pt": "Nepal",
+   "curta": "nepal"
+  },
+  "British Guiana": {
+   "pt": "Guianas",
+   "curta": "guianas",
+   "nota": "Colônias holandesas durante quase todo o século, tomadas pelos britânicos a partir de 1796. O mapa inclui Suriname e Caiena."
+  },
+  "Osage": {
+   "pt": "Osage",
+   "curta": "na-lavradores"
+  },
+  "Nizam's Dominions": {
+   "pt": "Domínios do Nizam (Hyderabad)",
+   "curta": "hyderabad"
+  },
+  "Arapaho": {
+   "pt": "Arapaho",
+   "curta": "na-planicies"
+  },
+  "Wiradjuri": {
+   "pt": "Wiradjuri",
+   "curta": "au-rio-darling"
+  },
+  "Cambodia": {
+   "pt": "Camboja",
+   "curta": "camboja"
+  },
+  "Crow": {
+   "pt": "Crow",
+   "curta": "na-planicies"
+  },
+  "Mardu": {
+   "pt": "Martu (Mardu)",
+   "curta": "au-deserto-ocidental"
+  },
+  "Rift Valley States": {
+   "pt": "Reinos dos Grandes Lagos africanos",
+   "curta": "grandes-lagos",
+   "nota": "O mapa usa um nome geográfico para reinos como Buganda, Bunyoro e Ruanda."
+  },
+  "Bagirmi": {
+   "pt": "Bagirmi",
+   "curta": "hauca-bornu"
+  },
+  "Kokatha": {
+   "pt": "Kokatha",
+   "curta": "au-deserto-ocidental"
+  },
+  "Pintupi": {
+   "pt": "Pintupi",
+   "curta": "au-deserto-ocidental"
+  },
+  "Rozwi": {
+   "pt": "Reino Rozwi",
+   "curta": "rozwi"
+  },
+  "Kiowa": {
+   "pt": "Kiowa",
+   "curta": "na-planicies"
+  },
+  "Northern Paiute": {
+   "pt": "Northern Paiute",
+   "curta": "na-grande-bacia"
+  },
+  "Asante": {
+   "pt": "Império Asante",
+   "ficha": "asante"
+  },
+  "Merina Kingdom": {
+   "pt": "Merina (terras altas de Madagascar)",
+   "curta": "madagascar",
+   "nota": "O mapa sobrepõe este nome a Madagascar inteira; os Merina ficavam só nas terras altas do centro."
+  },
+  "Teton": {
+   "pt": "Lakota (Teton)",
+   "curta": "na-planicies"
+  },
+  "Comanche": {
+   "pt": "Comanche",
+   "ficha": "comanche"
+  },
+  "Awsa": {
+   "pt": "Aussa (Afar)",
+   "curta": "afar"
+  },
+  "Australian aboriginal hunter-gatherers": {
+   "pt": "Povos aborígenes do centro da Austrália",
+   "curta": "au-central"
+  },
+  "Watjarri": {
+   "pt": "Watjarri",
+   "curta": "au-shark-bay"
+  },
+  "Navaho": {
+   "pt": "Navajo (Diné)",
+   "curta": "na-apache"
+  },
+  "Arrernte": {
+   "pt": "Arrernte",
+   "curta": "au-central"
+  },
+  "Warlpiri": {
+   "pt": "Warlpiri",
+   "curta": "au-central"
+  },
+  "Dutch settlements": {
+   "pt": "Interior da Colônia do Cabo",
+   "curta": "cabo"
+  },
+  "Sindh": {
+   "pt": "Sind",
+   "curta": "sindh"
+  },
+  "Circars": {
+   "pt": "Circars do Norte",
+   "curta": "hyderabad"
+  },
+  "Mapuche": {
+   "pt": "Mapuches",
+   "curta": "mapuche"
+  },
+  "Nyanganyatjara": {
+   "pt": "Nyanganyatjara",
+   "curta": "au-deserto-ocidental"
+  },
+  "Mysore": {
+   "pt": "Reino de Mysore",
+   "curta": "mysore"
+  },
+  "Mossi States": {
+   "pt": "Reinos Mossi",
+   "curta": "mossi-songhai"
+  },
+  "Southern Paiute": {
+   "pt": "Southern Paiute",
+   "curta": "na-grande-bacia"
+  },
+  "Bidjara": {
+   "pt": "Bidjara",
+   "curta": "au-carnarvon"
+  },
+  "Mirning": {
+   "pt": "Mirning",
+   "curta": "au-nullarbor"
+  },
+  "Pawnee": {
+   "pt": "Pawnee",
+   "curta": "na-lavradores"
+  },
+  "Wadai": {
+   "pt": "Wadai",
+   "curta": "funj-darfur"
+  },
+  "Zulu": {
+   "pt": "Zulus",
+   "curta": "nguni",
+   "nota": "Neste século os zulus eram um pequeno clã; o reino de Shaka é do século XIX."
+  },
+  "Kalaamaya": {
+   "pt": "Kalaamaya",
+   "curta": "au-noongar",
+   "nota": "Vizinhos dos Noongar a nordeste, com língua própria; o texto é regional."
+  },
+  "Nyangumarda": {
+   "pt": "Nyangumarda",
+   "curta": "au-pilbara"
+  },
+  "Yavapai": {
+   "pt": "Yavapai",
+   "curta": "na-sonora"
+  },
+  "Kamilaroi": {
+   "pt": "Kamilaroi",
+   "curta": "au-rio-darling"
+  },
+  "Kong Empire": {
+   "pt": "Império de Kong",
+   "curta": "kong"
+  },
+  "Carnatic": {
+   "pt": "Carnático",
+   "curta": "carnatico"
+  },
+  "Tunis": {
+   "pt": "Túnis",
+   "curta": "magrebe"
+  },
+  "Yankontai": {
+   "pt": "Yanktonai (Dakota)",
+   "curta": "na-planicies"
+  },
+  "Assiniboin": {
+   "pt": "Assiniboine (Nakota)",
+   "curta": "na-planicies"
+  },
+  "Portugal": {
+   "pt": "Portugal",
+   "curta": "portugal"
+  },
+  "Kingdom of the Two Sicilies": {
+   "pt": "Nápoles e Sicília",
+   "curta": "italia",
+   "nota": "Nome oficial só de 1816; eram dois reinos com o mesmo rei."
+  },
+  "Warumungu": {
+   "pt": "Warumungu",
+   "curta": "au-central"
+  },
+  "Wawula": {
+   "pt": "Wawula",
+   "curta": "au-deserto-ocidental"
+  },
+  "Swabia": {
+   "pt": "Suábia",
+   "curta": "alemanha"
+  },
+  "Caddo": {
+   "pt": "Caddo",
+   "curta": "na-caddo"
+  },
+  "Wichita": {
+   "pt": "Wichita",
+   "curta": "na-caddo"
+  },
+  "Dahomey": {
+   "pt": "Reino do Daomé",
+   "ficha": "daome"
+  },
+  "Yankton": {
+   "pt": "Yankton (Dakota)",
+   "curta": "na-planicies"
+  },
+  "Blackfoot": {
+   "pt": "Blackfoot (Pés-Negros)",
+   "curta": "na-planicies"
+  },
+  "Kingdom of Ireland": {
+   "pt": "Irlanda",
+   "curta": "irlanda",
+   "nota": "Reino com coroa comum à britânica até 1801."
+  },
+  "Oman": {
+   "pt": "Omã",
+   "curta": "oma"
+  },
+  "Lozi": {
+   "pt": "Lozi",
+   "curta": "lozi",
+   "nota": "O mapa tem dois lugares com este nome; o correto é o do alto Zambeze, no oeste da atual Zâmbia."
+  },
+  "Iowa": {
+   "pt": "Iowa",
+   "curta": "na-lavradores"
+  },
+  "Cape Colony": {
+   "pt": "Colônia do Cabo",
+   "curta": "cabo"
+  },
+  "Wirangu": {
+   "pt": "Wirangu",
+   "curta": "au-nullarbor"
+  },
+  "Congo": {
+   "pt": "Reino do Congo",
+   "curta": "congo",
+   "nota": "Reino enfraquecido e dividido entre famílias rivais."
+  },
+  "Oyo": {
+   "pt": "Império de Oyó",
+   "curta": "oyo",
+   "nota": "O mapa desloca o território; o centro era o norte das terras iorubás."
+  },
+  "Suspiaq": {
+   "pt": "Sugpiaq (Alutiiq)",
+   "curta": "na-alasca-sul",
+   "nota": "O mapa base escreve este nome com erro; a posição indica os Sugpiaq, também chamados Alutiiq."
+  },
+  "Ngatatjara": {
+   "pt": "Ngatatjara",
+   "curta": "au-deserto-ocidental"
+  },
+  "Iningai": {
+   "pt": "Iningai",
+   "curta": "au-carnarvon"
+  },
+  "Ngaanyatjarra": {
+   "pt": "Ngaanyatjarra",
+   "curta": "au-deserto-ocidental"
+  },
+  "Spanish Guinea": {
+   "pt": "Bioko e Rio Muni",
+   "curta": "guine-espanhola",
+   "nota": "A Espanha recebeu estas terras de Portugal em 1778, mas quase não as ocupou."
+  },
+  "Yemen": {
+   "pt": "Iêmen",
+   "curta": "iemen"
+  },
+  "Mandjindja": {
+   "pt": "Mandjindja",
+   "curta": "au-deserto-ocidental"
+  },
+  "Illinois": {
+   "pt": "Illinois",
+   "curta": "na-grandes-lagos"
+  },
+  "Wangkangurru": {
+   "pt": "Wangkangurru",
+   "curta": "au-lago-eyre"
+  },
+  "Tripolitania": {
+   "pt": "Tripolitânia",
+   "curta": "magrebe"
+  },
+  "Luritja": {
+   "pt": "Luritja",
+   "curta": "au-deserto-ocidental"
+  },
+  "Kingdom of Sardinia": {
+   "pt": "Reino da Sardenha (Piemonte)",
+   "curta": "italia"
+  },
+  "Wangkathaa": {
+   "pt": "Wangkathaa",
+   "curta": "au-deserto-ocidental"
+  },
+  "Yankuntjatjara": {
+   "pt": "Yankuntjatjara",
+   "curta": "au-deserto-ocidental"
+  },
+  "Cheyenne": {
+   "pt": "Cheyenne",
+   "curta": "na-planicies"
+  },
+  "Songhai": {
+   "pt": "Império Songhai",
+   "curta": "mossi-songhai",
+   "nota": "O mapa mostra um império que caiu em 1591; restava o pequeno reino de Dendi."
+  },
+  "Pitjantjatjara": {
+   "pt": "Pitjantjatjara",
+   "curta": "au-deserto-ocidental"
+  },
+  "Nakako": {
+   "pt": "Nakako",
+   "curta": "au-deserto-ocidental"
+  },
+  "Kalaako/Malpa": {
+   "pt": "Kalaako/Malpa",
+   "curta": "au-noongar",
+   "nota": "Vizinhos dos Noongar a leste, com língua própria; o texto é regional."
+  },
+  "Gugu-Badhun": {
+   "pt": "Gugu-Badhun",
+   "curta": "au-savana-golfo"
+  },
+  "Ceylon (Dutch)": {
+   "pt": "Ceilão holandês",
+   "curta": "ceilao"
+  },
+  "Arakan": {
+   "pt": "Arakan",
+   "curta": "birmania"
+  },
+  "Alyawarre": {
+   "pt": "Alyawarre",
+   "curta": "au-central"
+  },
+  "Portuguese East Africa": {
+   "pt": "África Oriental Portuguesa (Moçambique)",
+   "curta": "mocambique"
+  },
+  "Kaytej": {
+   "pt": "Kaytej",
+   "curta": "au-central"
+  },
+  "Aboriginal Tasmanians": {
+   "pt": "Aborígenes da Tasmânia",
+   "curta": "au-tasmania"
+  },
+  "Eyaq": {
+   "pt": "Eyaq",
+   "curta": "na-alasca-sul",
+   "nota": "O mapa põe os Eyaq em área mais a leste, perto de Yakutat, de população também Tlingit."
+  },
+  "Wakaya": {
+   "pt": "Wakaya",
+   "curta": "au-mount-isa"
+  },
+  "Arabana": {
+   "pt": "Arabana",
+   "curta": "au-lago-eyre"
+  },
+  "Xhosa": {
+   "pt": "Xhosa",
+   "curta": "nguni"
+  },
+  "Banggarla": {
+   "pt": "Banggarla",
+   "curta": "au-adelaide"
+  },
+  "Dharawala": {
+   "pt": "Dharawala",
+   "curta": "au-carnarvon"
+  },
+  "Yulparitja": {
+   "pt": "Yulparitja",
+   "curta": "au-deserto-ocidental"
+  },
+  "Gros Ventre": {
+   "pt": "Gros Ventre (Aaniiih)",
+   "curta": "na-planicies"
+  },
+  "Ngarinyin": {
+   "pt": "Ngarinyin",
+   "curta": "au-kimberley"
+  },
+  "Antakarinja": {
+   "pt": "Antakarinja",
+   "curta": "au-deserto-ocidental"
+  },
+  "Cyrenaica": {
+   "pt": "Cirenaica",
+   "curta": "magrebe"
+  },
+  "Wudjari": {
+   "pt": "Wudjari",
+   "curta": "au-noongar"
+  },
+  "Wongaibon": {
+   "pt": "Wongaibon",
+   "curta": "au-rio-darling"
+  },
+  "Barundji": {
+   "pt": "Barundji",
+   "curta": "au-rio-darling"
+  },
+  "Pomo": {
+   "pt": "Pomo",
+   "curta": "na-california"
+  },
+  "Chiricahua": {
+   "pt": "Chiricahua",
+   "curta": "na-apache"
+  },
+  "Oudh": {
+   "pt": "Awadh (Oudh)",
+   "curta": "oudh"
+  },
+  "Bahawalpur": {
+   "pt": "Bahawalpur",
+   "curta": "sindh"
+  },
+  "Maiawali": {
+   "pt": "Maiawali",
+   "curta": "au-mount-isa"
+  },
+  "Miwok": {
+   "pt": "Miwok",
+   "curta": "na-california"
+  },
+  "Missouri": {
+   "pt": "Missouri",
+   "curta": "na-lavradores"
+  },
+  "Yirandali": {
+   "pt": "Yirandali",
+   "curta": "au-carnarvon"
+  },
+  "Bhutan": {
+   "pt": "Butão",
+   "curta": "butao"
+  },
+  "Kuwarra": {
+   "pt": "Kuwarra",
+   "curta": "au-deserto-ocidental"
+  },
+  "Kija": {
+   "pt": "Kija",
+   "curta": "au-kimberley"
+  },
+  "Sotho": {
+   "pt": "Delta do Níger e Benin",
+   "curta": "delta-niger",
+   "nota": "O mapa base erra: os Sotho vivem no sul da África. A área é a do delta do Níger e do reino do Benin."
+  },
+  "Kunjen": {
+   "pt": "Kunjen",
+   "curta": "au-savana-golfo"
+  },
+  "Tjupany": {
+   "pt": "Tjupany",
+   "curta": "au-deserto-ocidental"
+  },
+  "Nyamal": {
+   "pt": "Nyamal",
+   "curta": "au-pilbara"
+  },
+  "Ngarti": {
+   "pt": "Ngarti",
+   "curta": "au-central"
+  },
+  "Nyaki-nyaki": {
+   "pt": "Nyaki-nyaki",
+   "curta": "au-noongar"
+  },
+  "Barunggam": {
+   "pt": "Barunggam",
+   "curta": "au-bunya"
+  },
+  "Acadian Peninsula (UK)": {
+   "pt": "Acádia (Nova Escócia)",
+   "curta": "canada"
+  },
+  "Pitta-Pitta": {
+   "pt": "Pitta-Pitta",
+   "curta": "au-mount-isa"
+  },
+  "Ngalea": {
+   "pt": "Ngalea",
+   "curta": "au-deserto-ocidental"
+  },
+  "Papal States": {
+   "pt": "Estados Pontifícios",
+   "curta": "italia"
+  },
+  "Wergaia": {
+   "pt": "Wergaia",
+   "curta": "au-vitoria-oeste"
+  },
+  "Wunumara": {
+   "pt": "Wunumara",
+   "curta": "au-mount-isa"
+  },
+  "Birria": {
+   "pt": "Birria",
+   "curta": "au-lago-eyre"
+  },
+  "Wangkumara": {
+   "pt": "Wangkumara",
+   "curta": "au-lago-eyre"
+  },
+  "Quapaw": {
+   "pt": "Quapaw",
+   "curta": "na-mississipi"
+  },
+  "Gunggari": {
+   "pt": "Gunggari",
+   "curta": "au-carnarvon"
+  },
+  "Mangala": {
+   "pt": "Mangala",
+   "curta": "au-deserto-ocidental"
+  },
+  "Wailwan": {
+   "pt": "Wailwan",
+   "curta": "au-rio-darling"
+  },
+  "Jaru": {
+   "pt": "Jaru",
+   "curta": "au-kimberley"
+  },
+  "Mecklenburg-Strelitz": {
+   "pt": "Mecklemburgo-Strelitz",
+   "curta": "alemanha"
+  },
+  "Saxony": {
+   "pt": "Saxônia",
+   "curta": "alemanha"
+  },
+  "Yokuts": {
+   "pt": "Yokuts",
+   "curta": "na-california"
+  },
+  "Cochin China": {
+   "pt": "Cochinchina",
+   "curta": "vietna"
+  },
+  "Alawa": {
+   "pt": "Alawa",
+   "curta": "au-golfo"
+  },
+  "Wangkamana": {
+   "pt": "Wangkamana",
+   "curta": "au-mount-isa"
+  },
+  "Kansa": {
+   "pt": "Kansa (Kaw)",
+   "curta": "na-lavradores"
+  },
+  "Helvetic Republic": {
+   "pt": "República Helvética (Suíça)",
+   "curta": "suica",
+   "nota": "Criada pelos franceses só em 1798; antes havia a Confederação dos 13 cantões."
+  },
+  "Tjalkanti": {
+   "pt": "Tjalkanti",
+   "curta": "au-deserto-ocidental"
+  },
+  "Agwarmin": {
+   "pt": "Agwarmin",
+   "curta": "au-savana-golfo"
+  },
+  "Meru": {
+   "pt": "Meru",
+   "curta": "au-rio-murray"
+  },
+  "Kukatja": {
+   "pt": "Kukatja",
+   "curta": "au-deserto-ocidental"
+  },
+  "Warlmanpa": {
+   "pt": "Warlmanpa",
+   "curta": "au-central"
+  },
+  "Mudburra": {
+   "pt": "Mudburra",
+   "curta": "au-daly"
+  },
+  "Andyamathanha": {
+   "pt": "Andyamathanha",
+   "curta": "au-lago-eyre"
+  },
+  "Batavian Republic": {
+   "pt": "República Batava (Holanda)",
+   "curta": "paises-baixos",
+   "nota": "Criada em 1795; antes era a República Holandesa."
+  },
+  "Bavaria": {
+   "pt": "Baviera",
+   "curta": "alemanha"
+  },
+  "Danggali": {
+   "pt": "Danggali",
+   "curta": "au-rio-murray"
+  },
+  "Bigambul": {
+   "pt": "Bigambul",
+   "curta": "au-rio-darling",
+   "nota": "Povo do interior, entre os rios que alimentam o Darling; o texto é regional."
+  },
+  "Walmatjarri": {
+   "pt": "Walmatjarri",
+   "curta": "au-deserto-ocidental"
+  },
+  "Malyangaba": {
+   "pt": "Malyangaba",
+   "curta": "au-lago-eyre"
+  },
+  "Dhirari": {
+   "pt": "Dhirari",
+   "curta": "au-lago-eyre"
+  },
+  "Nana": {
+   "pt": "Nana",
+   "curta": "au-deserto-ocidental"
+  },
+  "Kooma": {
+   "pt": "Kooma",
+   "curta": "au-carnarvon"
+  },
+  "Dieri": {
+   "pt": "Dieri",
+   "curta": "au-lago-eyre"
+  },
+  "Gurindji": {
+   "pt": "Gurindji",
+   "curta": "au-daly"
+  },
+  "Karuwali": {
+   "pt": "Karuwali",
+   "curta": "au-lago-eyre"
+  },
+  "Kuyani": {
+   "pt": "Kuyani",
+   "curta": "au-lago-eyre"
+  },
+  "Palyku": {
+   "pt": "Palyku",
+   "curta": "au-pilbara"
+  },
+  "Kuungkari": {
+   "pt": "Kuungkari",
+   "curta": "au-carnarvon"
+  },
+  "Ngarigo": {
+   "pt": "Ngarigo",
+   "curta": "au-vitoria-alpes"
+  },
+  "Ngatjumay": {
+   "pt": "Ngatjumay",
+   "curta": "au-nullarbor"
+  },
+  "Nyikina": {
+   "pt": "Nyikina",
+   "curta": "au-kimberley"
+  },
+  "Badimaya": {
+   "pt": "Badimaya",
+   "curta": "au-shark-bay"
+  },
+  "Austrian Netherlands": {
+   "pt": "Países Baixos Austríacos (Bélgica)",
+   "curta": "belgica"
+  },
+  "Nawu": {
+   "pt": "Nawu",
+   "curta": "au-adelaide"
+  },
+  "Yandruwandha": {
+   "pt": "Yandruwandha",
+   "curta": "au-lago-eyre"
+  },
+  "Mescalero": {
+   "pt": "Mescalero",
+   "curta": "na-apache"
+  },
+  "Wakabunga": {
+   "pt": "Wakabunga",
+   "curta": "au-mount-isa"
+  },
+  "Ponca": {
+   "pt": "Ponca",
+   "curta": "na-lavradores"
+  },
+  "Barkindji": {
+   "pt": "Barkindji",
+   "curta": "au-rio-darling"
+  },
+  "Barindji": {
+   "pt": "Barindji",
+   "curta": "au-rio-darling"
+  },
+  "Ambur": {
+   "pt": "Ambur",
+   "curta": "carnatico"
+  },
+  "Ngargad": {
+   "pt": "Ngargad",
+   "curta": "au-rio-murray"
+  },
+  "Kwakwaka'wakw": {
+   "pt": "Kwakwaka'wakw",
+   "curta": "na-noroeste"
+  },
+  "Andegerebenha": {
+   "pt": "Andegerebenha",
+   "curta": "au-central"
+  },
+  "Amangu": {
+   "pt": "Amangu",
+   "curta": "au-noongar"
+  },
+  "Ngadjuri": {
+   "pt": "Ngadjuri",
+   "curta": "au-adelaide"
+  },
+  "Mayas": {
+   "pt": "Maias",
+   "curta": "maias"
+  },
+  "Venetia": {
+   "pt": "Vêneto",
+   "curta": "italia",
+   "nota": "A República de Veneza acabou em 1797."
+  },
+  "Margany": {
+   "pt": "Margany",
+   "curta": "au-carnarvon"
+  },
+  "Guwa": {
+   "pt": "Guwa",
+   "curta": "au-mount-isa"
+  },
+  "Bularnu": {
+   "pt": "Bularnu",
+   "curta": "au-mount-isa"
+  },
+  "Kurnai": {
+   "pt": "Kurnai",
+   "curta": "au-vitoria-alpes"
+  },
+  "Bandjigali": {
+   "pt": "Bandjigali",
+   "curta": "au-rio-darling"
+  },
+  "Bundjalung": {
+   "pt": "Bundjalung",
+   "curta": "au-bunya"
+  },
+  "Yawarawarka": {
+   "pt": "Yawarawarka",
+   "curta": "au-lago-eyre"
+  },
+  "Banjima": {
+   "pt": "Banjima",
+   "curta": "au-pilbara"
+  },
+  "Saint-Domingue": {
+   "pt": "São Domingos francesa (Haiti)",
+   "ficha": "saint-domingue"
+  },
+  "Ngamini": {
+   "pt": "Ngamini",
+   "curta": "au-lago-eyre"
+  },
+  "Kurrama": {
+   "pt": "Kurrama",
+   "curta": "au-pilbara"
+  },
+  "Ballardong": {
+   "pt": "Ballardong",
+   "curta": "au-noongar"
+  },
+  "Gangulu": {
+   "pt": "Gangulu",
+   "curta": "au-carnarvon"
+  },
+  "Wiljali": {
+   "pt": "Wiljali",
+   "curta": "au-rio-darling"
+  },
+  "Tuscany": {
+   "pt": "Toscana",
+   "curta": "italia"
+  },
+  "Kalkadoon": {
+   "pt": "Kalkadoon",
+   "curta": "au-mount-isa"
+  },
+  "Jawoyn": {
+   "pt": "Jawoyn",
+   "curta": "au-kakadu"
+  },
+  "Anmatyerre": {
+   "pt": "Anmatyerre",
+   "curta": "au-central"
+  },
+  "Tuʻi Tonga Empire": {
+   "pt": "Tonga e vizinhos",
+   "curta": "tonga",
+   "nota": "O mapa inclui Samoa e Fiji, ligadas a Tonga por casamentos e trocas, mas sem prova de governo único neste século."
+  },
+  "Yangman": {
+   "pt": "Yangman",
+   "curta": "au-daly"
+  },
+  "Biri": {
+   "pt": "Biri",
+   "curta": "au-carnarvon"
+  },
+  "Mayi-Kulan": {
+   "pt": "Mayi-Kulan",
+   "curta": "au-mount-isa"
+  },
+  "Yolngu": {
+   "pt": "Yolngu",
+   "curta": "au-arnhem"
+  },
+  "Ngawun": {
+   "pt": "Ngawun",
+   "curta": "au-mount-isa"
+  },
+  "Nhanta": {
+   "pt": "Nhanta",
+   "curta": "au-shark-bay"
+  },
+  "Kuku-yalanji": {
+   "pt": "Kuku-yalanji",
+   "curta": "au-floresta"
+  },
+  "Serano": {
+   "pt": "Serrano",
+   "curta": "na-california"
+  },
+  "Ngarinman": {
+   "pt": "Ngarinman",
+   "curta": "au-daly"
+  },
+  "Gayiri": {
+   "pt": "Gayiri",
+   "curta": "au-carnarvon"
+  },
+  "Jingili": {
+   "pt": "Jingili",
+   "curta": "au-central"
+  },
+  "Kandy": {
+   "pt": "Reino de Kandy",
+   "curta": "ceilao"
+  },
+  "Ngarabal": {
+   "pt": "Ngarabal",
+   "curta": "au-bunya"
+  },
+  "Muruwari": {
+   "pt": "Muruwari",
+   "curta": "au-rio-darling"
+  },
+  "Lombardy": {
+   "pt": "Lombardia",
+   "curta": "italia"
+  },
+  "Worla": {
+   "pt": "Worla",
+   "curta": "au-kimberley",
+   "nota": "Grupo pouco documentado; o texto descreve a região do Kimberley."
+  },
+  "Garawa": {
+   "pt": "Garawa",
+   "curta": "au-golfo"
+  },
+  "Mandandanji": {
+   "pt": "Mandandanji",
+   "curta": "au-carnarvon"
+  },
+  "Yinggarda": {
+   "pt": "Yinggarda",
+   "curta": "au-shark-bay"
+  },
+  "Wiilman": {
+   "pt": "Wiilman",
+   "curta": "au-noongar"
+  },
+  "Mbara": {
+   "pt": "Mbara",
+   "curta": "au-savana-golfo"
+  },
+  "Wik": {
+   "pt": "Wik",
+   "curta": "au-cabo-york"
+  },
+  "Kurtjar": {
+   "pt": "Kurtjar",
+   "curta": "au-savana-golfo"
+  },
+  "Waka Waka": {
+   "pt": "Waka Waka",
+   "curta": "au-bunya"
+  },
+  "Yuat": {
+   "pt": "Yuat",
+   "curta": "au-noongar"
+  },
+  "Wambaya": {
+   "pt": "Wambaya",
+   "curta": "au-golfo"
+  },
+  "Mayi-Yapi": {
+   "pt": "Mayi-Yapi",
+   "curta": "au-mount-isa"
+  },
+  "Taungurung": {
+   "pt": "Taungurung",
+   "curta": "au-vitoria-alpes"
+  },
+  "Minang": {
+   "pt": "Minang",
+   "curta": "au-noongar"
+  },
+  "Jardwadjali": {
+   "pt": "Jardwadjali",
+   "curta": "au-vitoria-oeste"
+  },
+  "Gureng Gureng": {
+   "pt": "Gureng Gureng",
+   "curta": "au-bunya"
+  },
+  "Kokowarra": {
+   "pt": "Kokowarra",
+   "curta": "au-cabo-york"
+  },
+  "Waanyi": {
+   "pt": "Waanyi",
+   "curta": "au-golfo"
+  },
+  "Walapai": {
+   "pt": "Walapai",
+   "curta": "na-sonora"
+  },
+  "Omaha": {
+   "pt": "Omaha",
+   "curta": "na-lavradores"
+  },
+  "Ngalawangka": {
+   "pt": "Ngalawangka",
+   "curta": "au-pilbara"
+  },
+  "Mayi-Kutuna": {
+   "pt": "Mayi-Kutuna",
+   "curta": "au-mount-isa"
+  },
+  "Wadigali": {
+   "pt": "Wadigali",
+   "curta": "au-lago-eyre"
+  },
+  "Doolboong/Miriwoong": {
+   "pt": "Doolboong/Miriwoong",
+   "curta": "au-kimberley"
+  },
+  "Kanara": {
+   "pt": "Kanara",
+   "curta": "mysore"
+  },
+  "Gumbainggir": {
+   "pt": "Gumbainggir",
+   "curta": "au-bunya"
+  },
+  "Yarluyandi": {
+   "pt": "Yarluyandi",
+   "curta": "au-lago-eyre"
+  },
+  "Mecklenburg-Schwerin": {
+   "pt": "Mecklemburgo-Schwerin",
+   "curta": "alemanha"
+  },
+  "Dja Dja Wurrung": {
+   "pt": "Dja Dja Wurrung",
+   "curta": "au-vitoria-alpes"
+  },
+  "Darumbal": {
+   "pt": "Darumbal",
+   "curta": "au-whitsunday"
+  },
+  "Yilba": {
+   "pt": "Yilba",
+   "curta": "au-carnarvon"
+  },
+  "Maya": {
+   "pt": "Maya",
+   "curta": "au-shark-bay"
+  },
+  "Ngandji": {
+   "pt": "Ngandji",
+   "curta": "au-golfo"
+  },
+  "Wurundjeri": {
+   "pt": "Wurundjeri",
+   "curta": "au-vitoria-alpes"
+  },
+  "Yagalingu": {
+   "pt": "Yagalingu",
+   "curta": "au-carnarvon"
+  },
+  "Wardaman": {
+   "pt": "Wardaman",
+   "curta": "au-daly"
+  },
+  "Dyungungoo (Gubbi Gubbi)": {
+   "pt": "Gubbi Gubbi (Kabi Kabi)",
+   "curta": "au-bunya"
+  },
+  "Havasupai": {
+   "pt": "Havasupai",
+   "curta": "na-sonora"
+  },
+  "Maiou": {
+   "pt": "Maidu",
+   "curta": "na-california",
+   "nota": "O mapa base escreve este nome com erro; a posição indica os Maidu."
+  },
+  "Kaniyang": {
+   "pt": "Kaniyang",
+   "curta": "au-noongar"
+  },
+  "Yindjibarndi": {
+   "pt": "Yindjibarndi",
+   "curta": "au-pilbara"
+  },
+  "Karenggapa": {
+   "pt": "Karenggapa",
+   "curta": "au-lago-eyre"
+  },
+  "Shuar": {
+   "pt": "Shuar",
+   "curta": "shuar"
+  },
+  "Yangga": {
+   "pt": "Yangga",
+   "curta": "au-carnarvon"
+  },
+  "Thiin": {
+   "pt": "Thiin",
+   "curta": "au-shark-bay"
+  },
+  "Senegal": {
+   "pt": "Senegâmbia",
+   "curta": "senegambia",
+   "nota": "Eram vários reinos; franceses e ingleses só tinham feitorias."
+  },
+  "Pima": {
+   "pt": "Akimel O'odham (Pima)",
+   "curta": "na-sonora"
+  },
+  "Yuin": {
+   "pt": "Yuin",
+   "curta": "au-sydney"
+  },
+  "Wagiman": {
+   "pt": "Wagiman",
+   "curta": "au-daly"
+  },
+  "Binbinga": {
+   "pt": "Binbinga",
+   "curta": "au-golfo"
+  },
+  "Gundungurra": {
+   "pt": "Gundungurra",
+   "curta": "au-sydney"
+  },
+  "Nguburinji": {
+   "pt": "Nguburinji",
+   "curta": "au-mount-isa"
+  },
+  "Modoc": {
+   "pt": "Modoc",
+   "curta": "na-planalto"
+  },
+  "Dharug": {
+   "pt": "Dharug",
+   "curta": "au-sydney"
+  },
+  "Africa": {
+   "pt": "Terras iorubás do sul",
+   "curta": "oyo",
+   "nota": "O mapa base deixou só a palavra África aqui; a área corresponde às terras iorubás do sul."
+  },
+  "Kunja": {
+   "pt": "Kunja",
+   "curta": "au-carnarvon"
+  },
+  "Walangama": {
+   "pt": "Walangama",
+   "curta": "au-savana-golfo"
+  },
+  "Kawahsu": {
+   "pt": "Kawaiisu",
+   "curta": "na-grande-bacia",
+   "nota": "O mapa base escreve este nome com erro; a posição indica os Kawaiisu da Califórnia."
+  },
+  "Polynesians": {
+   "pt": "Havaí e outras ilhas da Polinésia",
+   "ficha": "polinesia",
+   "nota": "O mapa junta ilhas distantes, como o Havaí e Rapa Nui, que nunca formaram um só Estado."
+  },
+  "Pirlatapa": {
+   "pt": "Pirlatapa",
+   "curta": "au-lago-eyre"
+  },
+  "Biripi": {
+   "pt": "Biripi",
+   "curta": "au-sydney"
+  },
+  "Baden": {
+   "pt": "Baden",
+   "curta": "alemanha"
+  },
+  "Oto": {
+   "pt": "Oto",
+   "curta": "na-lavradores"
+  },
+  "Nhuwala": {
+   "pt": "Nhuwala",
+   "curta": "au-pilbara"
+  },
+  "Goreng": {
+   "pt": "Goreng",
+   "curta": "au-noongar"
+  },
+  "Jaitmatang": {
+   "pt": "Jaitmatang",
+   "curta": "au-vitoria-alpes"
+  },
+  "Yinhawangka": {
+   "pt": "Yinhawangka",
+   "curta": "au-pilbara"
+  },
+  "Patwin": {
+   "pt": "Patwin",
+   "curta": "na-california"
+  },
+  "Unggumi": {
+   "pt": "Unggumi",
+   "curta": "au-kimberley"
+  },
+  "Cochin": {
+   "pt": "Cochim",
+   "curta": "malabar"
+  },
+  "Tharrgari": {
+   "pt": "Tharrgari",
+   "curta": "au-shark-bay"
+  },
+  "Yitha Yitha": {
+   "pt": "Yitha Yitha",
+   "curta": "au-rio-murray"
+  },
+  "Payungu": {
+   "pt": "Payungu",
+   "curta": "au-shark-bay"
+  },
+  "Ganggalida": {
+   "pt": "Ganggalida",
+   "curta": "au-golfo"
+  },
+  "Wathaurong": {
+   "pt": "Wathaurong",
+   "curta": "au-vitoria-alpes"
+  },
+  "Geawegal": {
+   "pt": "Geawegal",
+   "curta": "au-sydney"
+  },
+  "Travancore": {
+   "pt": "Travancore",
+   "curta": "malabar"
+  },
+  "Nganyaywana": {
+   "pt": "Nganyaywana",
+   "curta": "au-bunya"
+  },
+  "Gunindiri": {
+   "pt": "Gunindiri",
+   "curta": "au-golfo"
+  },
+  "Bahamas": {
+   "pt": "Bahamas",
+   "curta": "caribe-colonial"
+  },
+  "Finnmark": {
+   "pt": "Finnmark (terra dos Sámi)",
+   "curta": "sami"
+  },
+  "Württemberg": {
+   "pt": "Württemberg",
+   "curta": "alemanha"
+  },
+  "Ngarrindjeri": {
+   "pt": "Ngarrindjeri",
+   "curta": "au-rio-murray"
+  },
+  "Yiman": {
+   "pt": "Yiman",
+   "curta": "au-carnarvon"
+  },
+  "Kariyarra": {
+   "pt": "Kariyarra",
+   "curta": "au-pilbara"
+  },
+  "Warluwarra": {
+   "pt": "Warluwarra",
+   "curta": "au-mount-isa"
+  },
+  "Mithaka": {
+   "pt": "Mithaka",
+   "curta": "au-lago-eyre"
+  },
+  "Warriyangga": {
+   "pt": "Warriyangga",
+   "curta": "au-shark-bay"
+  },
+  "Waveroo": {
+   "pt": "Waveroo",
+   "curta": "au-vitoria-alpes"
+  },
+  "Gabalbara": {
+   "pt": "Gabalbara",
+   "curta": "au-carnarvon"
+  },
+  "Baraba Baraba": {
+   "pt": "Baraba Baraba",
+   "curta": "au-rio-murray"
+  },
+  "Jaminjung": {
+   "pt": "Jaminjung",
+   "curta": "au-daly"
+  },
+  "Ngunawal": {
+   "pt": "Ngunawal",
+   "curta": "au-vitoria-alpes"
+  },
+  "Mayi-Thakurti": {
+   "pt": "Mayi-Thakurti",
+   "curta": "au-mount-isa"
+  },
+  "Nguri": {
+   "pt": "Nguri",
+   "curta": "au-carnarvon"
+  },
+  "Ngalakan": {
+   "pt": "Ngalakan",
+   "curta": "au-kakadu"
+  },
+  "Kullilla": {
+   "pt": "Kullilla",
+   "curta": "au-lago-eyre"
+  },
+  "Thalanyji": {
+   "pt": "Thalanyji",
+   "curta": "au-shark-bay"
+  },
+  "Takalak": {
+   "pt": "Takalak",
+   "curta": "au-savana-golfo"
+  },
+  "Miyan": {
+   "pt": "Miyan",
+   "curta": "au-carnarvon"
+  },
+  "Gooniyandi": {
+   "pt": "Gooniyandi",
+   "curta": "au-kimberley"
+  },
+  "Malabar": {
+   "pt": "Malabar",
+   "curta": "malabar"
+  },
+  "Wadjigu": {
+   "pt": "Wadjigu",
+   "curta": "au-carnarvon"
+  },
+  "Bidwell": {
+   "pt": "Bidawal",
+   "curta": "au-vitoria-alpes",
+   "nota": "O mapa base escreve este nome com erro; a posição indica provavelmente os Bidawal."
+  },
+  "Bakanh": {
+   "pt": "Bakanh",
+   "curta": "au-cabo-york"
+  },
+  "Budjari": {
+   "pt": "Budjari",
+   "curta": "au-carnarvon"
+  },
+  "Yanga": {
+   "pt": "Yanga",
+   "curta": "au-savana-golfo",
+   "nota": "Povo do interior de Queensland pouco documentado; o texto é sobre a região."
+  },
+  "Bibbulman": {
+   "pt": "Bibbulman",
+   "curta": "au-noongar"
+  },
+  "Wonnarua": {
+   "pt": "Wonnarua",
+   "curta": "au-sydney"
+  },
+  "Papago": {
+   "pt": "Tohono O'odham (Papago)",
+   "curta": "na-sonora"
+  },
+  "Kukatj": {
+   "pt": "Kukatj",
+   "curta": "au-savana-golfo"
+  },
+  "Purduna": {
+   "pt": "Purduna",
+   "curta": "au-shark-bay"
+  },
+  "Yuma": {
+   "pt": "Quechan (Yuma)",
+   "curta": "na-sonora"
+  },
+  "Wajuk": {
+   "pt": "Wajuk",
+   "curta": "au-noongar"
+  },
+  "Gunditjmara": {
+   "pt": "Gunditjmara",
+   "curta": "au-vitoria-oeste"
+  },
+  "Mara": {
+   "pt": "Mara",
+   "curta": "au-golfo"
+  },
+  "Gunu": {
+   "pt": "Gunu",
+   "curta": "au-rio-darling"
+  },
+  "Barna": {
+   "pt": "Barna",
+   "curta": "au-carnarvon"
+  },
+  "Worora": {
+   "pt": "Worora",
+   "curta": "au-kimberley"
+  },
+  "Malkana": {
+   "pt": "Malgana",
+   "curta": "au-shark-bay"
+  },
+  "Ngambri": {
+   "pt": "Ngambri",
+   "curta": "au-vitoria-alpes"
+  },
+  "Madi Madi": {
+   "pt": "Madi Madi",
+   "curta": "au-rio-murray"
+  },
+  "Modena": {
+   "pt": "Módena",
+   "curta": "italia"
+  },
+  "Gungabula": {
+   "pt": "Gungabula",
+   "curta": "au-carnarvon"
+  },
+  "Rembarnga": {
+   "pt": "Rembarnga",
+   "curta": "au-kakadu"
+  },
+  "Karangpurru": {
+   "pt": "Karangpurru",
+   "curta": "au-daly"
+  },
+  "Boonwurrung": {
+   "pt": "Boonwurrung",
+   "curta": "au-vitoria-alpes"
+  },
+  "Karajarri": {
+   "pt": "Karajarri",
+   "curta": "au-kimberley"
+  },
+  "Guanches": {
+   "pt": "Ilhas Canárias (Guanches)",
+   "curta": "guanches",
+   "nota": "O mapa mostra os Guanches como independentes, mas a conquista espanhola das Canárias terminou em 1496."
+  },
+  "Garingbal": {
+   "pt": "Garingbal",
+   "curta": "au-carnarvon"
+  },
+  "Yambina": {
+   "pt": "Yambina",
+   "curta": "au-carnarvon"
+  },
+  "Dainggatti": {
+   "pt": "Dainggatti",
+   "curta": "au-bunya"
+  },
+  "Bilinara": {
+   "pt": "Bilinara",
+   "curta": "au-daly"
+  },
+  "Kokomini": {
+   "pt": "Kokomini",
+   "curta": "au-savana-golfo"
+  },
+  "Darkinung": {
+   "pt": "Darkinung",
+   "curta": "au-sydney"
+  },
+  "Holstein": {
+   "pt": "Holstein",
+   "curta": "alemanha"
+  },
+  "Kureinji": {
+   "pt": "Kureinji",
+   "curta": "au-rio-murray"
+  },
+  "Kaantju": {
+   "pt": "Kaantju",
+   "curta": "au-cabo-york"
+  },
+  "Wunambul": {
+   "pt": "Wunambul",
+   "curta": "au-kimberley"
+  },
+  "Warray": {
+   "pt": "Warray",
+   "curta": "au-kakadu"
+  },
+  "Ngalkbun": {
+   "pt": "Ngalkbun",
+   "curta": "au-kakadu"
+  },
+  "Wemba Wemba": {
+   "pt": "Wemba Wemba",
+   "curta": "au-rio-murray"
+  },
+  "Yalarrnga": {
+   "pt": "Yalarrnga",
+   "curta": "au-mount-isa"
+  },
+  "Jiwarli": {
+   "pt": "Jiwarli",
+   "curta": "au-shark-bay"
+  },
+  "Wuli-wuli": {
+   "pt": "Wuli-wuli",
+   "curta": "au-bunya"
+  },
+  "Yorta Yorta": {
+   "pt": "Yorta Yorta",
+   "curta": "au-rio-murray"
+  },
+  "Kaurna Pangkarra": {
+   "pt": "Kaurna",
+   "curta": "au-adelaide"
+  },
+  "Zuni": {
+   "pt": "Zuni",
+   "curta": "na-pueblo"
+  },
+  "Delagoa Bay": {
+   "pt": "Baía de Delagoa",
+   "curta": "delagoa"
+  },
+  "Wangan": {
+   "pt": "Wangan",
+   "curta": "au-carnarvon"
+  },
+  "Djabwurung": {
+   "pt": "Djabwurung",
+   "curta": "au-vitoria-oeste"
+  },
+  "Gunwinggu": {
+   "pt": "Gunwinggu",
+   "curta": "au-kakadu"
+  },
+  "Anggamudi": {
+   "pt": "Anggamudi",
+   "curta": "au-cabo-york"
+  },
+  "Latje Latje": {
+   "pt": "Latje Latje",
+   "curta": "au-rio-murray"
+  },
+  "Djirbalngan": {
+   "pt": "Djirbalngan",
+   "curta": "au-floresta"
+  },
+  "Baradha": {
+   "pt": "Baradha",
+   "curta": "au-carnarvon"
+  },
+  "Dangbon": {
+   "pt": "Dangbon",
+   "curta": "au-kakadu"
+  },
+  "Brunei": {
+   "pt": "Sultanato de Brunei",
+   "curta": "malaios"
+  },
+  "Yanda": {
+   "pt": "Yanda",
+   "curta": "au-mount-isa"
+  },
+  "Kungarakany": {
+   "pt": "Kungarakany",
+   "curta": "au-daly"
+  },
+  "Narangga": {
+   "pt": "Narangga",
+   "curta": "au-adelaide"
+  },
+  "Riro": {
+   "pt": "Piro",
+   "curta": "na-pueblo",
+   "nota": "O mapa base escreve este nome com erro; a posição indica os Piro do Novo México."
+  },
+  "Kwini": {
+   "pt": "Kwini",
+   "curta": "au-kimberley"
+  },
+  "Worimi": {
+   "pt": "Worimi",
+   "curta": "au-sydney"
+  },
+  "Jurruru": {
+   "pt": "Jurruru",
+   "curta": "au-shark-bay"
+  },
+  "Buandig": {
+   "pt": "Buandig",
+   "curta": "au-vitoria-oeste"
+  },
+  "Yugambeh": {
+   "pt": "Yugambeh",
+   "curta": "au-bunya"
+  },
+  "Parma": {
+   "pt": "Parma",
+   "curta": "italia"
+  },
+  "Cahulia": {
+   "pt": "Cahuilla",
+   "curta": "na-california"
+  },
+  "Guwinmal": {
+   "pt": "Guwinmal",
+   "curta": "au-whitsunday"
+  },
+  "Gooty": {
+   "pt": "Gooty",
+   "curta": "mysore"
+  },
+  "Portuguese Guinea": {
+   "pt": "Guiné Portuguesa",
+   "curta": "senegambia"
+  },
+  "Ngan’giwumirri": {
+   "pt": "Ngan’giwumirri",
+   "curta": "au-daly"
+  },
+  "Nukunu": {
+   "pt": "Nukunu",
+   "curta": "au-adelaide"
+  },
+  "Kadjerong": {
+   "pt": "Kadjerong",
+   "curta": "au-daly"
+  },
+  "Wandjiwalgu": {
+   "pt": "Wandjiwalgu",
+   "curta": "au-rio-darling"
+  },
+  "Punuba": {
+   "pt": "Punuba",
+   "curta": "au-kimberley"
+  },
+  "Nari Nari": {
+   "pt": "Nari Nari",
+   "curta": "au-rio-murray"
+  },
+  "Pinikura": {
+   "pt": "Pinikura",
+   "curta": "au-pilbara"
+  },
+  "Koknar": {
+   "pt": "Koknar",
+   "curta": "au-savana-golfo"
+  },
+  "Bindjali": {
+   "pt": "Bindjali",
+   "curta": "au-vitoria-oeste"
+  },
+  "Nimanburu": {
+   "pt": "Nimanburu",
+   "curta": "au-kimberley"
+  },
+  "Kuril Islands": {
+   "pt": "Ilhas Curilas",
+   "curta": "ainu",
+   "nota": "Terra dos Ainu, disputada por russos e japoneses."
+  },
+  "Luthigh": {
+   "pt": "Luthigh",
+   "curta": "au-cabo-york"
+  },
+  "Tharawal": {
+   "pt": "Tharawal",
+   "curta": "au-sydney"
+  },
+  "Nyawaygi": {
+   "pt": "Nyawaygi",
+   "curta": "au-floresta"
+  },
+  "Ngandi": {
+   "pt": "Ngandi",
+   "curta": "au-arnhem"
+  },
+  "Mangarayi": {
+   "pt": "Mangarayi",
+   "curta": "au-kakadu"
+  },
+  "Yanyuwa": {
+   "pt": "Yanyuwa",
+   "curta": "au-golfo"
+  },
+  "Wadi Wadi": {
+   "pt": "Wadi Wadi",
+   "curta": "au-rio-murray"
+  },
+  "Wuningangk": {
+   "pt": "Wuningangk",
+   "curta": "au-kakadu"
+  },
+  "Karangura": {
+   "pt": "Karangura",
+   "curta": "au-lago-eyre"
+  },
+  "Mandan": {
+   "pt": "Mandan",
+   "curta": "na-lavradores"
+  },
+  "Guugu-Yimidhirr": {
+   "pt": "Guugu-Yimidhirr",
+   "curta": "au-cabo-york"
+  },
+  "Ngarluma": {
+   "pt": "Ngarluma",
+   "curta": "au-pilbara"
+  },
+  "Ngurraiillam": {
+   "pt": "Ngurraiillam",
+   "curta": "au-vitoria-alpes"
+  },
+  "Lamalama": {
+   "pt": "Lamalama",
+   "curta": "au-cabo-york"
+  },
+  "Oldenburg": {
+   "pt": "Oldemburgo",
+   "curta": "alemanha"
+  },
+  "Madras": {
+   "pt": "Madras (Chennai)",
+   "curta": "carnatico"
+  },
+  "Martuthunira": {
+   "pt": "Martuthunira",
+   "curta": "au-pilbara"
+  },
+  "Barranbinya": {
+   "pt": "Barranbinya",
+   "curta": "au-rio-darling"
+  },
+  "Nunggubuyu": {
+   "pt": "Nunggubuyu",
+   "curta": "au-arnhem"
+  },
+  "Giraiwurung": {
+   "pt": "Giraiwurung",
+   "curta": "au-vitoria-oeste"
+  },
+  "Warwa": {
+   "pt": "Warwa",
+   "curta": "au-kimberley"
+  },
+  "Malak malak": {
+   "pt": "Malak malak",
+   "curta": "au-daly"
+  },
+  "Yawuru": {
+   "pt": "Yawuru",
+   "curta": "au-kimberley"
+  },
+  "Ngaliwuru": {
+   "pt": "Ngaliwuru",
+   "curta": "au-daly"
+  },
+  "Limilngan": {
+   "pt": "Limilngan",
+   "curta": "au-kakadu"
+  },
+  "Peramangk": {
+   "pt": "Peramangk",
+   "curta": "au-adelaide"
+  },
+  "Woolna": {
+   "pt": "Woolna",
+   "curta": "au-daly"
+  },
+  "Miwa": {
+   "pt": "Miwa",
+   "curta": "au-kimberley"
+  },
+  "Yuggera": {
+   "pt": "Yuggera",
+   "curta": "au-bunya"
+  },
+  "Ngumbarl": {
+   "pt": "Ngumbarl",
+   "curta": "au-kimberley"
+  },
+  "Wardandi": {
+   "pt": "Wardandi",
+   "curta": "au-noongar"
+  },
+  "Nungali": {
+   "pt": "Nungali",
+   "curta": "au-daly"
+  },
+  "Wargamaygan": {
+   "pt": "Wargamaygan",
+   "curta": "au-floresta"
+  },
+  "Gamberre": {
+   "pt": "Gamberre",
+   "curta": "au-kimberley"
+  },
+  "Larrakia": {
+   "pt": "Larrakia",
+   "curta": "au-daly"
+  },
+  "Murrinh-patha": {
+   "pt": "Murrinh-patha",
+   "curta": "au-daly"
+  },
+  "Mpalitjanh": {
+   "pt": "Mpalitjanh",
+   "curta": "au-cabo-york"
+  },
+  "Thaayorre": {
+   "pt": "Thaayorre",
+   "curta": "au-cabo-york"
+  },
+  "Ngarla": {
+   "pt": "Ngarla",
+   "curta": "au-pilbara"
+  },
+  "Gulidjan": {
+   "pt": "Gulidjan",
+   "curta": "au-vitoria-oeste"
+  },
+  "Umida": {
+   "pt": "Umida",
+   "curta": "au-kimberley"
+  },
+  "Yuwi": {
+   "pt": "Yuwi",
+   "curta": "au-whitsunday"
+  },
+  "Thuringia": {
+   "pt": "Turíngia",
+   "curta": "alemanha"
+  },
+  "Winda Winda": {
+   "pt": "Winda Winda",
+   "curta": "au-cabo-york"
+  },
+  "Jabirrjabirr": {
+   "pt": "Jabirrjabirr",
+   "curta": "au-kimberley"
+  },
+  "Gadubanud": {
+   "pt": "Gadubanud",
+   "curta": "au-vitoria-oeste"
+  },
+  "Anhalt": {
+   "pt": "Anhalt",
+   "curta": "alemanha"
+  },
+  "Yiiji": {
+   "pt": "Yiiji",
+   "curta": "au-kimberley"
+  },
+  "Luxembourg": {
+   "pt": "Luxemburgo",
+   "curta": "belgica"
+  },
+  "Djabuganjdji": {
+   "pt": "Djabuganjdji",
+   "curta": "au-floresta"
+  },
+  "Bayali": {
+   "pt": "Bayali",
+   "curta": "au-whitsunday"
+  },
+  "Thul Garrie Waja (Bindal)": {
+   "pt": "Bindal",
+   "curta": "au-whitsunday"
+  },
+  "Djargurdwurung": {
+   "pt": "Djargurdwurung",
+   "curta": "au-vitoria-oeste"
+  },
+  "Yinwum": {
+   "pt": "Yinwum",
+   "curta": "au-cabo-york"
+  },
+  "Giya": {
+   "pt": "Giya",
+   "curta": "au-whitsunday"
+  },
+  "Iwaidja": {
+   "pt": "Iwaidja",
+   "curta": "au-arnhem"
+  },
+  "Mutumui": {
+   "pt": "Mutumui",
+   "curta": "au-cabo-york"
+  },
+  "Guringai": {
+   "pt": "Guringai",
+   "curta": "au-sydney"
+  },
+  "Kuuku-ya’u": {
+   "pt": "Kuuku-ya’u",
+   "curta": "au-cabo-york"
+  },
+  "Amarak": {
+   "pt": "Amarak",
+   "curta": "au-arnhem"
+  },
+  "Costanoan": {
+   "pt": "Ohlone (Costanoan)",
+   "curta": "na-california"
+  },
+  "Badtjala": {
+   "pt": "Badtjala",
+   "curta": "au-bunya"
+  },
+  "Tunica": {
+   "pt": "Tunica",
+   "curta": "na-mississipi"
+  },
+  "Unggarangi": {
+   "pt": "Unggarangi",
+   "curta": "au-kimberley"
+  },
+  "Wuthathi": {
+   "pt": "Wuthathi",
+   "curta": "au-cabo-york"
+  },
+  "Marrithiyel": {
+   "pt": "Marrithiyel",
+   "curta": "au-daly"
+  },
+  "Pinjarup": {
+   "pt": "Pinjarup",
+   "curta": "au-noongar"
+  },
+  "Jukun": {
+   "pt": "Jukun",
+   "curta": "au-kimberley"
+  },
+  "Gagudju": {
+   "pt": "Gagudju",
+   "curta": "au-kakadu"
+  },
+  "Koko-bera": {
+   "pt": "Koko-bera",
+   "curta": "au-cabo-york"
+  },
+  "Wulgurukaba": {
+   "pt": "Wulgurukaba",
+   "curta": "au-whitsunday"
+  },
+  "Awabakal": {
+   "pt": "Awabakal",
+   "curta": "au-sydney"
+  },
+  "Kundjey’mi": {
+   "pt": "Kundjey’mi",
+   "curta": "au-kakadu"
+  },
+  "Anguthimri": {
+   "pt": "Anguthimri",
+   "curta": "au-cabo-york"
+  },
+  "Lucca": {
+   "pt": "Lucca",
+   "curta": "italia"
+  },
+  "Mbeiwum": {
+   "pt": "Mbeiwum",
+   "curta": "au-cabo-york"
+  },
+  "Goa": {
+   "pt": "Goa",
+   "curta": "goa"
+  },
+  "Mbabaram": {
+   "pt": "Mbabaram",
+   "curta": "au-floresta"
+  },
+  "Hanover": {
+   "pt": "Hanôver",
+   "curta": "alemanha"
+  },
+  "Nyul Nyul": {
+   "pt": "Nyul Nyul",
+   "curta": "au-kimberley"
+  },
+  "Mingin": {
+   "pt": "Mingin",
+   "curta": "au-golfo"
+  },
+  "Hong Kong": {
+   "pt": "Hong Kong",
+   "curta": "hong-kong",
+   "nota": "O mapa separa Hong Kong cedo demais: era parte da China até 1841."
+  },
+  "Marringarr": {
+   "pt": "Marringarr",
+   "curta": "au-daly"
+  },
+  "Konbudj": {
+   "pt": "Konbudj",
+   "curta": "au-kakadu",
+   "nota": "Mais escrito Gonbudj; povo pouco documentado da região de Kakadu."
+  },
+  "Yidinjdji": {
+   "pt": "Yidinjdji",
+   "curta": "au-floresta"
+  },
+  "Lippe-Detmold": {
+   "pt": "Lippe-Detmold",
+   "curta": "alemanha"
+  },
+  "Uutaalnganu": {
+   "pt": "Uutaalnganu",
+   "curta": "au-cabo-york"
+  },
+  "Brunswick": {
+   "pt": "Brunsvique",
+   "curta": "alemanha"
+  },
+  "Dadi Dadi": {
+   "pt": "Dadi Dadi",
+   "curta": "au-rio-murray"
+  },
+  "Mbukarla": {
+   "pt": "Mbukarla",
+   "curta": "au-kakadu"
+  },
+  "Awngthim": {
+   "pt": "Awngthim",
+   "curta": "au-cabo-york"
+  },
+  "Kuthant": {
+   "pt": "Kuthant",
+   "curta": "au-savana-golfo"
+  },
+  "Ngombur": {
+   "pt": "Ngombur",
+   "curta": "au-kakadu"
+  },
+  "Yuru": {
+   "pt": "Yuru",
+   "curta": "au-whitsunday"
+  },
+  "Yadhaigana": {
+   "pt": "Yadhaigana",
+   "curta": "au-cabo-york"
+  },
+  "Waldeck": {
+   "pt": "Waldeck",
+   "curta": "alemanha"
+  },
+  "Pewa": {
+   "pt": "Tewa e outros Pueblo do Rio Grande",
+   "curta": "na-pueblo",
+   "nota": "O mapa base escreve este nome com erro; a posição indica os Tewa e outros povos Pueblo do Rio Grande."
+  },
+  "Umbindhamu": {
+   "pt": "Umbindhamu",
+   "curta": "au-cabo-york"
+  },
+  "Netherlands Antilles": {
+   "pt": "Antilhas Holandesas (Curaçao e vizinhas)",
+   "curta": "caribe-colonial",
+   "nota": "Nome criado em 1954; eram ilhas da Companhia das Índias Ocidentais."
+  },
+  "Kuuku-yani": {
+   "pt": "Kuuku-yani",
+   "curta": "au-cabo-york"
+  },
+  "Eora": {
+   "pt": "Eora",
+   "ficha": "eora"
+  },
+  "Maranunggu": {
+   "pt": "Maranunggu",
+   "curta": "au-daly"
+  },
+  "Dominica": {
+   "pt": "Dominica",
+   "curta": "caribe-colonial"
+  },
+  "Ngan’gikurunggurr": {
+   "pt": "Ngan’gikurunggurr",
+   "curta": "au-daly"
+  },
+  "Umpila": {
+   "pt": "Umpila",
+   "curta": "au-cabo-york"
+  },
+  "Pontremoli": {
+   "pt": "Pontremoli",
+   "curta": "italia"
+  },
+  "Turrbal": {
+   "pt": "Turrbal",
+   "curta": "au-bunya"
+  },
+  "Gunbalang": {
+   "pt": "Gunbalang",
+   "curta": "au-arnhem"
+  },
+  "Gungurugoni": {
+   "pt": "Gungurugoni",
+   "curta": "au-arnhem"
+  },
+  "Teppathiggi": {
+   "pt": "Teppathiggi",
+   "curta": "au-cabo-york"
+  },
+  "Laos": {
+   "pt": "Laos",
+   "curta": "laos",
+   "nota": "Dividido em três reinos desde 1707, sob influência do Sião."
+  },
+  "Hohenzollern": {
+   "pt": "Hohenzollern",
+   "curta": "alemanha"
+  },
+  "Maung": {
+   "pt": "Maung",
+   "curta": "au-arnhem"
+  },
+  "Siam": {
+   "pt": "Sião",
+   "curta": "siao",
+   "nota": "O mapa separa partes do reino de Bangkok."
+  },
+  "Turks and Caicos Islands": {
+   "pt": "Ilhas Turks e Caicos",
+   "curta": "caribe-colonial"
+  },
+  "Bukurnidja": {
+   "pt": "Bukurnidja",
+   "curta": "au-kakadu"
+  },
+  "Marramaninjsji": {
+   "pt": "Marramaninjsji",
+   "curta": "au-daly"
+  },
+  "Gunibidji": {
+   "pt": "Gunibidji",
+   "curta": "au-arnhem"
+  },
+  "Kuwema": {
+   "pt": "Kuwema",
+   "curta": "au-daly"
+  },
+  "Hamburg": {
+   "pt": "Hamburgo",
+   "curta": "alemanha"
+  },
+  "Bardi": {
+   "pt": "Bardi",
+   "curta": "au-kimberley"
+  },
+  "Massa": {
+   "pt": "Massa",
+   "curta": "italia"
+  },
+  "Lübeck": {
+   "pt": "Lübeck",
+   "curta": "alemanha"
+  },
+  "Yir Yoront": {
+   "pt": "Yir Yoront",
+   "curta": "au-cabo-york"
+  },
+  "Fivizzano": {
+   "pt": "Fivizzano",
+   "curta": "italia"
+  },
+  "Schaumburg-Lippe": {
+   "pt": "Schaumburg-Lippe",
+   "curta": "alemanha"
+  },
+  "Burarra": {
+   "pt": "Burarra",
+   "curta": "au-arnhem"
+  },
+  "Bremen": {
+   "pt": "Bremen",
+   "curta": "alemanha"
+  },
+  "Yupangathi": {
+   "pt": "Yupangathi",
+   "curta": "au-cabo-york"
+  },
+  "Nakara": {
+   "pt": "Nakara",
+   "curta": "au-arnhem"
+  },
+  "Anguilla": {
+   "pt": "Anguilla",
+   "curta": "caribe-colonial"
+  },
+  "Tjerratj": {
+   "pt": "Tjerratj",
+   "curta": "au-daly"
+  },
+  "Saint Martin": {
+   "pt": "São Martinho",
+   "curta": "caribe-colonial"
+  },
+  "Saint Barthelemy": {
+   "pt": "São Bartolomeu",
+   "curta": "caribe-colonial",
+   "nota": "Francesa até 1784, sueca depois."
+  },
+  "Tjungundji": {
+   "pt": "Tjungundji",
+   "curta": "au-cabo-york"
+  },
+  "Gananggalinda": {
+   "pt": "Gananggalinda",
+   "curta": "au-golfo"
+  },
+  "Cuxhaven": {
+   "pt": "Cuxhaven",
+   "curta": "alemanha"
+  },
+  "Jaburrara": {
+   "pt": "Jaburrara",
+   "curta": "au-pilbara"
+  }
+ },
+ "pontos": [
+  {
+   "pt": "Missões Guarani (São Miguel)",
+   "lat": -28.55,
+   "lon": -54.55,
+   "curta": "missoes"
+  },
+  {
+   "pt": "Haida Gwaii (SGang Gwaay)",
+   "lat": 52.1,
+   "lon": -131.2,
+   "curta": "haida"
+  },
+  {
+   "pt": "Reino Kuba",
+   "lat": -5.0,
+   "lon": 21.4,
+   "curta": "kuba"
+  },
+  {
+   "pt": "Reino do Benin",
+   "lat": 6.33,
+   "lon": 5.62,
+   "curta": "delta-niger"
+  },
+  {
+   "pt": "Orchha (Bundelkhand)",
+   "lat": 25.35,
+   "lon": 78.64,
+   "curta": "india-central"
+  }
+ ],
+ "fichas": {
+  "qing": {
+   "titulo": "China da dinastia Qing",
+   "periodo": "1636 a 1912 (neste século, 1701 a 1800)",
+   "resumo": "No longo reinado de Qianlong, de 1735 a 1796, o império chegou ao maior tamanho. A população, que não passava de uns 150 milhões por volta de 1700, chegou perto de 300 milhões em 1800.",
+   "povos": [
+    {
+     "texto": "Chineses han eram a maioria; manchus, mongóis, tibetanos, uigures, miao e muitos outros também viviam no império.",
+     "base": "txt"
+    },
+    {
+     "texto": "A corte escrevia em várias línguas, como chinês, manchu, mongol e tibetano.",
+     "base": "txt"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Milho e batata-doce, vindos das Américas, permitiram plantar em encostas e alimentar mais gente.",
+     "base": "txt"
+    },
+    {
+     "texto": "Homens usavam a trança manchu, sinal de obediência à dinastia.",
+     "base": "txt"
+    },
+    {
+     "texto": "Porcelana, seda e móveis laqueados enchiam palácios e casas ricas, e parte era feita só para vender à Europa.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Casas de chá, óperas locais e romances como O Sonho da Câmara Vermelha animavam a vida urbana.",
+     "base": "txt"
+    }
+   ],
+   "governo": "O imperador lia e respondia relatórios secretos de todo o país. Os cargos vinham dos exames, mas os manchus tinham lugares reservados.",
+   "economia": "Arroz, chá, seda e algodão. Desde 1757 os navios europeus só podiam negociar em Cantão, e pagavam com prata.",
+   "evidencias": [
+    {
+     "achado": "Palácio imperial de Shenyang",
+     "mostra": "Foi ampliado no tempo de Qianlong e guarda objetos da corte."
+    },
+    {
+     "achado": "Registros de população e impostos",
+     "mostra": "Permitem calcular o grande crescimento, mesmo com falhas de contagem."
+    }
+   ],
+   "fronteira": "O contorno serve para o fim do século; o Turquestão Oriental só foi conquistado em 1759, com o massacre dos jungares.",
+   "confianca": "alta",
+   "confianca_motivo": "O governo deixou enorme arquivo, além de palácios e objetos.",
+   "fontes": [
+    {
+     "titulo": "EBSCO, Qianlong",
+     "url": "https://www.ebsco.com/research-starters/history/qianlong"
+    },
+    {
+     "titulo": "Lumen, sociedade Qing",
+     "url": "https://courses.lumenlearning.com/suny-worldhistory/chapter/27-1-2-society-under-the-qing/"
+    },
+    {
+     "titulo": "LSE, história econômica da China",
+     "url": "https://researchonline.lse.ac.uk/id/eprint/64492"
+    }
+   ]
+  },
+  "maratas": {
+   "titulo": "Confederação Marata",
+   "periodo": "1674 a 1818 (neste século, 1701 a 1800)",
+   "resumo": "Os maratas saíram das montanhas do oeste da Índia e dominaram grande parte do subcontinente. Em 1761, perderam uma batalha enorme em Panipat para o afegão Ahmad Shah Durrani.",
+   "povos": [
+    {
+     "texto": "O núcleo falava marata e era sobretudo hindu, com camponeses, soldados, brâmanes e mercadores.",
+     "base": "txt"
+    },
+    {
+     "texto": "Famílias de chefes como Scindia, Holkar, Gaekwad e Bhonsle governavam regiões diferentes.",
+     "base": "txt"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Fortes em montanhas, ilhas e planícies tinham cisternas, celeiros, templos e casas.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Cavaleiros leves se moviam depressa e cobravam uma parte dos impostos das terras vizinhas.",
+     "base": "txt"
+    },
+    {
+     "texto": "Peregrinos caminhavam cantando até Pandharpur, costume que ainda existe.",
+     "base": "txt"
+    },
+    {
+     "texto": "Pão de sorgo ou painço, lentilhas, legumes e leite eram comida comum.",
+     "base": "txt"
+    }
+   ],
+   "governo": "O descendente do rei Shivaji mantinha o título, mas quem governava em Pune era o peshwa, o primeiro-ministro.",
+   "economia": "Agricultura, impostos e serviço militar, com banqueiros que emprestavam ao governo.",
+   "evidencias": [
+    {
+     "achado": "Doze fortes maratas reconhecidos pela UNESCO",
+     "mostra": "Mostram como o relevo foi usado para defesa."
+    },
+    {
+     "achado": "Arquivos do peshwa, em Pune",
+     "mostra": "Contas e cartas descrevem impostos, guerras e festas."
+    }
+   ],
+   "fronteira": "O mapa junta territórios de chefes quase independentes; a área real mudava a cada campanha.",
+   "confianca": "alta",
+   "confianca_motivo": "Fortes e arquivos são abundantes.",
+   "fontes": [
+    {
+     "titulo": "UNESCO, paisagens militares maratas",
+     "url": "https://whc.unesco.org/ES/list/1739"
+    },
+    {
+     "titulo": "Governo da Índia, fortes maratas",
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2152148"
+    }
+   ]
+  },
+  "russia": {
+   "titulo": "Império Russo",
+   "periodo": "1721 a 1917 (neste século, 1701 a 1800)",
+   "resumo": "Pedro I fundou São Petersburgo em 1703 e fez dela a capital de um império voltado para o mar Báltico. Catarina II, de 1762 a 1796, conquistou terras ao sul, tomou a Crimeia em 1783 e partes da Polônia.",
+   "povos": [
+    {
+     "texto": "Russos, ucranianos, tártaros, bálticos, finlandeses, povos do Volga e da Sibéria viviam sob o mesmo governo.",
+     "base": "txt"
+    },
+    {
+     "texto": "Mais da metade dos camponeses russos era de servos de nobres ou presa a terras do Estado.",
+     "base": "txt"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "São Petersburgo foi erguida sobre terreno alagado, com canais e palácios, por milhares de trabalhadores obrigados.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Pedro mandou nobres rasparem a barba e usarem roupas ocidentais, sob pena de imposto.",
+     "base": "txt"
+    },
+    {
+     "texto": "No campo, pão de centeio, sopa de repolho, mingau e banho de vapor faziam a rotina.",
+     "base": "txt"
+    },
+    {
+     "texto": "Festas da igreja ortodoxa marcavam o ano, e muitos camponeses seguiam ritos antigos.",
+     "base": "txt"
+    }
+   ],
+   "governo": "O imperador ou a imperatriz mandava sem Parlamento. Entre 1773 e 1775, Pugachev liderou uma grande revolta de cossacos, camponeses e povos do Volga.",
+   "economia": "Grãos, peles, ferro dos Urais e madeira. O trabalho servil sustentava a nobreza.",
+   "evidencias": [
+    {
+     "achado": "Centro histórico de São Petersburgo",
+     "mostra": "Fortaleza, palácios e canais mostram o plano da nova capital."
+    },
+    {
+     "achado": "Palácio dos cãs em Sheki, no Cáucaso, de 1797",
+     "mostra": "Lembra que as margens do Cáucaso ainda tinham governantes próprios."
+    }
+   ],
+   "fronteira": "Na Sibéria e no Extremo Oriente, o controle russo se limitava a fortes, rios e cobrança de tributo.",
+   "confianca": "alta",
+   "confianca_motivo": "Cidades, arquivos e censos se confirmam.",
+   "fontes": [
+    {
+     "titulo": "UNESCO, São Petersburgo",
+     "url": "https://whc.unesco.org/en/list/540"
+    },
+    {
+     "titulo": "EBSCO, fundação de São Petersburgo",
+     "url": "https://ebsco.com/research-starters/history/st-petersburg-founded"
+    },
+    {
+     "titulo": "UNESCO, Sheki",
+     "url": "https://whc.unesco.org/en/list/1549"
+    }
+   ]
+  },
+  "otomano": {
+   "titulo": "Império Otomano",
+   "periodo": "c. 1299 a 1922 (neste século, 1701 a 1800)",
+   "resumo": "Istambul viveu um período de jardins, fontes e festas no reinado de Ahmed III, de 1703 a 1730. Ao mesmo tempo, governadores de província ganharam autonomia e guerras com a Rússia custaram terras.",
+   "povos": [
+    {
+     "texto": "Turcos, árabes, gregos, armênios, curdos, judeus, eslavos, albaneses e egípcios faziam parte do império.",
+     "base": "txt"
+    },
+    {
+     "texto": "Nas cidades, mercadores e artesãos se uniam em corporações, às vezes com membros de religiões diferentes.",
+     "base": "txt"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Tulipas viraram moda entre os ricos, e bulbos raros custavam fortunas.",
+     "base": "txt"
+    },
+    {
+     "texto": "Fontes públicas ricamente esculpidas, como a de Ahmed III, de 1728, davam água a quem passava.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Café, tabaco, contadores de histórias e teatro de sombras reuniam homens nas casas de café.",
+     "base": "txt"
+    },
+    {
+     "texto": "Banhos públicos eram espaço de conversa e festa para mulheres antes de casamentos.",
+     "base": "txt"
+    }
+   ],
+   "governo": "O sultão reinava com o grão-vizir, mas os janízaros e chefes locais podiam derrubar ministros e até sultões.",
+   "economia": "Trigo, algodão, café, seda e tecidos, com cada vez mais comércio nas mãos de franceses e outros europeus.",
+   "evidencias": [
+    {
+     "achado": "Fonte de Ahmed III, em Istambul",
+     "mostra": "Mostra o gosto novo por flores e curvas na arte da corte."
+    },
+    {
+     "achado": "Livros da oficina de Ibrahim Müteferrika",
+     "mostra": "A tipografia, aberta em 1727, imprimiu dicionários, mapas e história em turco otomano."
+    }
+   ],
+   "fronteira": "No Egito, na Arábia e em partes dos Bálcãs, o poder do sultão era muitas vezes só no nome.",
+   "confianca": "alta",
+   "confianca_motivo": "Construções, livros e arquivos se confirmam.",
+   "fontes": [
+    {
+     "titulo": "EBSCO, era das tulipas",
+     "url": "https://www.ebsco.com/research-starters/arts-and-entertainment/tulip-age"
+    },
+    {
+     "titulo": "EBSCO, Ahmed III",
+     "url": "https://ebsco.com/research-starters/history/ahmed-iii"
+    },
+    {
+     "titulo": "History of Information, tipografia de Müteferrika",
+     "url": "https://historyofinformation.com/detail.php?id=410"
+    }
+   ]
+  },
+  "franca": {
+   "titulo": "França: do rei à Revolução",
+   "periodo": "1701 a 1800",
+   "resumo": "A França tinha mais de 20 milhões de habitantes e uma corte luxuosa em Versalhes. Dívidas, pão caro e uma sociedade desigual levaram à Revolução de 1789 e à execução do rei em 1793.",
+   "povos": [
+    {
+     "texto": "A grande maioria era de camponeses; muitos falavam occitano, bretão, basco ou outros idiomas, e não o francês.",
+     "base": "txt"
+    },
+    {
+     "texto": "Nas cidades viviam artesãos, criados, advogados e comerciantes.",
+     "base": "txt"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Versalhes tinha jardins, teatro, espelhos e milhares de moradores, de nobres a cozinheiros.",
+     "base": "ambos"
+    },
+    {
+     "texto": "O pão consumia grande parte do salário; em outubro de 1789, mulheres de Paris marcharam até Versalhes para exigi-lo.",
+     "base": "txt"
+    },
+    {
+     "texto": "Cafés, jornais e salões discutiam livros de Voltaire e Rousseau e a Enciclopédia.",
+     "base": "txt"
+    },
+    {
+     "texto": "Durante a Revolução houve um calendário novo, e muitas igrejas foram fechadas.",
+     "base": "txt"
+    }
+   ],
+   "governo": "O rei mandava sem Parlamento permanente até 1789. Depois vieram assembleias, a república em 1792, o Terror e o golpe de Napoleão em 1799.",
+   "economia": "Agricultura, vinho, seda e tecidos. Açúcar e café das colônias, feitos por pessoas escravizadas, enriqueceram portos como Nantes e Bordeaux.",
+   "evidencias": [
+    {
+     "achado": "Palácio de Versalhes",
+     "mostra": "Mostra a vida da corte e os lugares dos primeiros atos da Revolução."
+    },
+    {
+     "achado": "Cadernos de queixas de 1789",
+     "mostra": "Milhares de listas feitas nas aldeias registram o que as pessoas pediam."
+    }
+   ],
+   "fronteira": "Em 1800 a França já tinha anexado terras vizinhas, como a Bélgica, que o mapa mostra em separado.",
+   "confianca": "alta",
+   "confianca_motivo": "É um dos períodos mais documentados da história.",
+   "fontes": [
+    {
+     "titulo": "UNESCO, Versalhes",
+     "url": "https://whc.unesco.org/fr/list/83/"
+    },
+    {
+     "titulo": "Palácio de Versalhes, da Revolução ao século XX",
+     "url": "https://en.chateauversailles.fr/discover/resources/versailles-french-revolution-interwar-period"
+    }
+   ]
+  },
+  "reino-unido": {
+   "titulo": "Grã-Bretanha e o começo da indústria",
+   "periodo": "1707 a 1800",
+   "resumo": "Inglaterra e Escócia se uniram em 1707. Carvão, ferro e máquinas de fiar mudaram o trabalho, e o país virou uma potência naval e colonial.",
+   "povos": [
+    {
+     "texto": "Falava-se inglês, scots, galês e gaélico. A maioria ainda morava no campo, mas as cidades cresciam depressa.",
+     "base": "txt"
+    },
+    {
+     "texto": "Havia também milhares de negros em Londres e em portos, livres ou escravizados.",
+     "base": "txt"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Em Coalbrookdale, o ferro era feito com coque de carvão, e em 1779 ficou pronta ali a primeira grande ponte de ferro do mundo.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Chá com açúcar virou bebida popular, e a batata entrou no prato dos pobres.",
+     "base": "txt"
+    },
+    {
+     "texto": "Cafés, clubes, jornais e feiras espalhavam notícias e modas.",
+     "base": "txt"
+    },
+    {
+     "texto": "Pregadores metodistas falavam ao ar livre para multidões de trabalhadores.",
+     "base": "txt"
+    }
+   ],
+   "governo": "O Parlamento mandava mais que o rei, mas poucos homens podiam votar. Depois da revolta de 1745, o governo reprimiu os clãs das Terras Altas da Escócia.",
+   "economia": "Lã, algodão, carvão, ferro e navios. Mercadores britânicos foram os maiores traficantes de escravizados do século, o que gerou uma campanha pela abolição.",
+   "evidencias": [
+    {
+     "achado": "Ironbridge e Coalbrookdale",
+     "mostra": "Fornos, minas e ponte mostram os primeiros passos da indústria."
+    },
+    {
+     "achado": "Relatos do levante jacobita de 1745",
+     "mostra": "Mostram a última guerra dentro da ilha e suas consequências."
+    }
+   ],
+   "fronteira": "A Grã-Bretanha é bem representada; a Irlanda era outro reino com o mesmo rei, até a união que valeu em 1801.",
+   "confianca": "alta",
+   "confianca_motivo": "Fábricas, casas e documentos são muito numerosos.",
+   "fontes": [
+    {
+     "titulo": "UNESCO, Ironbridge",
+     "url": "https://whc.unesco.org/en/list/371/.htm"
+    },
+    {
+     "titulo": "English Heritage, Iron Bridge",
+     "url": "https://english-heritage.org.uk/visit/places/iron-bridge/history"
+    },
+    {
+     "titulo": "Wikipedia, levante jacobita de 1745",
+     "url": "https://en.wikipedia.org/wiki/Jacobite_rising_of_1745"
+    }
+   ]
+  },
+  "eua": {
+   "titulo": "Estados Unidos",
+   "periodo": "De colônias (1701) à república (1776 a 1800)",
+   "resumo": "Treze colônias britânicas da costa se declararam independentes em 1776 e venceram a guerra em 1783. O país falava em liberdade, mas em 1790 tinha cerca de 700 mil pessoas escravizadas.",
+   "povos": [
+    {
+     "texto": "Descendentes de ingleses, alemães, escoceses e irlandeses viviam ao lado de africanos e seus filhos, quase um quinto da população.",
+     "base": "txt"
+    },
+    {
+     "texto": "Muitas nações indígenas continuavam donas de terras a oeste e lutavam contra a invasão dos colonos.",
+     "base": "txt"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Em Mount Vernon, sementes e ossos achados na casa das famílias escravizadas mostram que elas também plantavam, pescavam e caçavam para completar a comida.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Em Monticello, a rua chamada Mulberry Row reunia oficinas, casas de escravizados e cozinha.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Milho, porco, feijão e pão eram comuns; a sidra era bebida de todo dia.",
+     "base": "txt"
+    },
+    {
+     "texto": "Reuniões de cidade, igrejas e jornais eram centros da vida pública.",
+     "base": "txt"
+    }
+   ],
+   "governo": "A Constituição de 1787 criou presidente, Congresso e tribunais. George Washington foi o primeiro presidente, de 1789 a 1797.",
+   "economia": "Trigo, tabaco, arroz, peixe e navios. No sul, grandes fazendas dependiam de trabalho escravo.",
+   "evidencias": [
+    {
+     "achado": "Casa das famílias escravizadas de Mount Vernon",
+     "mostra": "Contas, louça, sementes e ossos de c. 1760 a 1793 mostram o cotidiano que os textos dos donos escondem."
+    },
+    {
+     "achado": "Mulberry Row, em Monticello",
+     "mostra": "Escavações revelam trabalho, moradia e objetos dos escravizados de Thomas Jefferson."
+    }
+   ],
+   "fronteira": "A fronteira a oeste era de papel: grande parte das terras até o Mississippi era indígena.",
+   "confianca": "alta",
+   "confianca_motivo": "Escavações e documentos se completam.",
+   "fontes": [
+    {
+     "titulo": "Mount Vernon, House for Families",
+     "url": "https://www.mountvernon.org/digital-encyclopedia/article/house-for-families"
+    },
+    {
+     "titulo": "Mount Vernon, arqueologia e vida colonial",
+     "url": "https://www.mountvernon.org/education/secondary-sources/colonial-life-mount-vernon/archaeology-and-colonial-life"
+    },
+    {
+     "titulo": "Monticello, reavaliação de Mulberry Row",
+     "url": "https://www.monticello.org/archaeology/recent-research/mulberry-row-reassessment"
+    }
+   ]
+  },
+  "saint-domingue": {
+   "titulo": "Saint-Domingue, o futuro Haiti",
+   "periodo": "Colônia francesa de 1697 a 1804",
+   "resumo": "Era a colônia mais rica do Caribe, com açúcar e café feitos por uma enorme maioria de escravizados. Em agosto de 1791 eles se revoltaram, e a França reconheceu a abolição da escravidão em 1794.",
+   "povos": [
+    {
+     "texto": "Em 1779, um censo contou 32.650 brancos e 249.098 escravizados, além de milhares de pessoas livres de cor; o total de escravizados cresceu muito nos dez anos seguintes.",
+     "base": "txt"
+    },
+    {
+     "texto": "A maior parte dos escravizados havia nascido na África, sobretudo no Congo e na costa do atual Benin.",
+     "base": "txt"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "A língua crioula nasceu do contato entre francês e línguas africanas.",
+     "base": "txt"
+    },
+    {
+     "texto": "O vodu juntou crenças da África Ocidental e Central com santos católicos e uniu pessoas antes da revolta.",
+     "base": "txt"
+    },
+    {
+     "texto": "Aos domingos, escravizados vendiam legumes de pequenas roças nos mercados.",
+     "base": "txt"
+    },
+    {
+     "texto": "Quem fugia formava grupos nas montanhas, os marrons.",
+     "base": "txt"
+    }
+   ],
+   "governo": "Um governador francês mandava até a revolta. No fim do século, Toussaint Louverture, que tinha sido escravizado, controlava quase toda a colônia.",
+   "economia": "Por volta de 1789 havia cerca de 730 engenhos de açúcar e mais de 3 mil fazendas de café. As mortes por exaustão e doença eram tantas que o tráfico não parava.",
+   "evidencias": [
+    {
+     "achado": "Censos e listas de fazendas",
+     "mostra": "Registram, com frieza, a população e o trabalho nas plantações."
+    },
+    {
+     "achado": "Jornais, cartas e decretos da revolução",
+     "mostra": "Permitem seguir a revolta desde 1791 e a abolição."
+    }
+   ],
+   "fronteira": "O mapa mostra a parte oeste da ilha; o leste era a colônia espanhola de Santo Domingo.",
+   "confianca": "alta",
+   "confianca_motivo": "Há muitos documentos, quase todos escritos por colonos ou autoridades.",
+   "fontes": [
+    {
+     "titulo": "Wiley, revolução haitiana (excerto)",
+     "url": "https://catalogimages.wiley.com/images/db/pdf/9781405198202.excerpt.pdf"
+    },
+    {
+     "titulo": "Yale, Saint-Domingue",
+     "url": "https://teachersinstitute.yale.edu/curriculum/units/2022/2/22.02.03/2"
+    }
+   ]
+  },
+  "brasil": {
+   "titulo": "Brasil do ouro e das vilas",
+   "periodo": "1701 a 1800",
+   "resumo": "O ouro e os diamantes levaram multidões para Minas Gerais, Goiás e Mato Grosso. Em 1763 a capital passou de Salvador ao Rio de Janeiro, porto mais próximo das minas.",
+   "povos": [
+    {
+     "texto": "O mapa oficial de Minas de 1776 contou 319.769 habitantes, e os negros eram o maior grupo, seguidos por pardos e brancos.",
+     "base": "txt"
+    },
+    {
+     "texto": "Povos indígenas continuavam no controle de vastas áreas, e muitos foram atacados ou levados para aldeamentos.",
+     "base": "txt"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Ouro Preto se encheu de ladeiras, chafarizes e igrejas, com esculturas de Aleijadinho e pinturas de Mestre Ataíde.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Irmandades de negros, pardos e brancos construíam igrejas, enterravam seus mortos e faziam festas com música.",
+     "base": "txt"
+    },
+    {
+     "texto": "Feijão, milho, toucinho, farinha e couve sustentavam a gente das minas; tropas de mulas levavam o resto.",
+     "base": "txt"
+    },
+    {
+     "texto": "Mulheres negras, muitas já livres, vendiam comida nas ruas com seus tabuleiros.",
+     "base": "txt"
+    }
+   ],
+   "governo": "O rei cobrava o quinto, um quinto do ouro. Em 1789, uma conspiração em Minas foi descoberta, e Tiradentes foi enforcado em 1792; em 1798, a Conjuração Baiana reuniu soldados e artesãos negros e pardos.",
+   "economia": "Ouro, diamantes, açúcar, tabaco, algodão do Maranhão e carne-seca do sul. O país foi o maior destino do tráfico: de cada dez africanos levados às Américas, cerca de quatro vieram para cá ao longo de toda a época do tráfico.",
+   "evidencias": [
+    {
+     "achado": "Cidade histórica de Ouro Preto",
+     "mostra": "Casas, igrejas, pontes e minas mostram a riqueza e o trabalho do século do ouro."
+    },
+    {
+     "achado": "Mapas de população de Minas",
+     "mostra": "A contagem de 1776 separava as pessoas por sexo e pela cor que o governo lhes dava."
+    }
+   ],
+   "fronteira": "A mancha do mapa segue o limite que Portugal reivindicava, parecido com o tratado de 1750, e não a área realmente ocupada.",
+   "confianca": "alta",
+   "confianca_motivo": "Cidades preservadas e muitos documentos se apoiam.",
+   "fontes": [
+    {
+     "titulo": "UNESCO, Ouro Preto",
+     "url": "https://whc.unesco.org/ES/list/124"
+    },
+    {
+     "titulo": "Angelus Novus (USP), Ouro Preto",
+     "url": "https://revistas.usp.br/ran/article/download/200560/195052/630585"
+    },
+    {
+     "titulo": "Associação Brasileira de Estudos Populacionais, população de Minas",
+     "url": "https://rebep.org.br/revista/article/download/1003/pdf/4968"
+    },
+    {
+     "titulo": "História: Questões e Debates (UFPR), tráfico para o Brasil",
+     "url": "https://revistas.ufpr.br/historia/article/download/19985/13171/71350"
+    }
+   ]
+  },
+  "asante": {
+   "titulo": "Império Asante",
+   "periodo": "c. 1701 a 1901 (neste século, 1701 a 1800)",
+   "resumo": "Com capital em Kumasi, na atual Gana, os Asante venceram Denkyira em 1701 e dominaram a região das minas de ouro. O trono de ouro, segundo a tradição, guardava a alma do povo.",
+   "povos": [
+    {
+     "texto": "Falavam twi, uma língua akan, e o império incluía povos vizinhos que pagavam tributo.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Mercadores muçulmanos do norte viviam em Kumasi e serviam como escribas.",
+     "base": "txt"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Santuários de terra, madeira e palha tinham paredes com relevos de animais e desenhos com significado.",
+     "base": "ambos"
+    },
+    {
+     "texto": "A família seguia a linha da mãe: herança e lugar no clã vinham por ela.",
+     "base": "txt"
+    },
+    {
+     "texto": "Pequenos pesos de latão, com formas de bichos, provérbios e objetos, serviam para pesar ouro em pó.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Inhame, banana-da-terra, óleo de palma e sopas eram comuns, e a colheita do inhame tinha grande festa.",
+     "base": "txt"
+    }
+   ],
+   "governo": "O asantehene, o rei, governava com chefes e com a rainha-mãe, que ajudava a escolher o sucessor.",
+   "economia": "Ouro, noz-de-cola e tecidos. Guerras alimentavam a venda de cativos aos fortes da costa.",
+   "evidencias": [
+    {
+     "achado": "Santuários Asante perto de Kumasi",
+     "mostra": "São os últimos exemplos da arquitetura tradicional do império; os que restam foram refeitos ao longo do tempo."
+    },
+    {
+     "achado": "Fortes europeus da costa de Gana",
+     "mostra": "Mostram o outro lado do comércio de ouro e de pessoas."
+    }
+   ],
+   "fronteira": "O centro é seguro; as províncias do norte pagavam tributo e se revoltavam.",
+   "confianca": "media",
+   "confianca_motivo": "Há objetos, tradição oral forte e textos da costa, mas poucos relatos escritos do interior neste século.",
+   "fontes": [
+    {
+     "titulo": "UNESCO, construções tradicionais Asante",
+     "url": "https://whc.unesco.org/en/list/35"
+    },
+    {
+     "titulo": "World Monuments Fund, arquitetura Asante",
+     "url": "https://artsandculture.google.com/story/architecture-of-the-asante-world-monuments-fund/1QWhwY4M1MccdQ?hl=en"
+    },
+    {
+     "titulo": "UNESCO, fortes e castelos de Gana",
+     "url": "https://whc.unesco.org/ES/list/34"
+    }
+   ]
+  },
+  "daome": {
+   "titulo": "Reino do Daomé",
+   "periodo": "c. 1600 a 1894 (neste século, 1701 a 1800)",
+   "resumo": "A partir de Abomey, no atual Benim, o rei Agaja tomou Allada em 1724 e o porto de Ouidah em 1727. O Daomé virou um dos maiores vendedores de cativos da costa, embora pagasse tributo a Oyó.",
+   "povos": [
+    {
+     "texto": "O povo principal era o Fon, com Aja, iorubás e outros grupos conquistados.",
+     "base": "txt"
+    },
+    {
+     "texto": "Em Ouidah viviam também portugueses, brasileiros, franceses e ingleses ligados ao comércio.",
+     "base": "txt"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Cada rei construía seu palácio de terra em Abomey, com relevos coloridos que contavam vitórias e símbolos.",
+     "base": "ambos"
+    },
+    {
+     "texto": "O vodum, culto a forças da natureza e a antepassados, organizava templos, danças e iniciações; ele atravessou o mar e vive no Brasil e no Haiti.",
+     "base": "txt"
+    },
+    {
+     "texto": "Mulheres viviam aos milhares no palácio, como esposas, funcionárias e guardas armadas.",
+     "base": "txt"
+    },
+    {
+     "texto": "Nas festas anuais do rei havia presentes, desfiles e sacrifícios humanos em honra dos reis mortos.",
+     "base": "txt"
+    }
+   ],
+   "governo": "O rei nomeava ministros e controlava de perto as terras. A mãe do rei, a kpojito, tinha cargo e influência.",
+   "economia": "Milho, inhame e óleo de palma no campo. A venda de prisioneiros trazia armas, tecidos, búzios e tabaco da Bahia.",
+   "evidencias": [
+    {
+     "achado": "Palácios reais de Abomey",
+     "mostra": "Muros, pátios e relevos confirmam a riqueza e a ordem dos reinados."
+    },
+    {
+     "achado": "Relatos de comerciantes em Ouidah",
+     "mostra": "Descrevem as cerimônias e o tráfico, com os preconceitos de seus autores."
+    }
+   ],
+   "fronteira": "O contorno é aproximado, mas a ligação entre Abomey e a costa é certa.",
+   "confianca": "alta",
+   "confianca_motivo": "Palácios, tradição e documentos da costa se confirmam.",
+   "fontes": [
+    {
+     "titulo": "UNESCO, palácios reais de Abomey",
+     "url": "https://whc.unesco.org/en/list/323"
+    },
+    {
+     "titulo": "Wikipedia, Daomé",
+     "url": "https://en.wikipedia.org/wiki/Dahomey"
+    }
+   ]
+  },
+  "polinesia": {
+   "titulo": "Havaí e as ilhas polinésias",
+   "periodo": "Neste século, 1701 a 1800",
+   "resumo": "As ilhas do Havaí tinham reinos rivais, com agricultura muito organizada. James Cook chegou em 1778, e o chefe Kamehameha dominou quase todas as ilhas em 1795.",
+   "povos": [
+    {
+     "texto": "Os polinésios descendiam de navegadores que povoaram ilhas separadas por milhares de quilômetros.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Em Rapa Nui, a Ilha de Páscoa, viviam talvez cerca de 3 mil pessoas quando os holandeses chegaram, em 1722.",
+     "base": "ambos"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Tanques de pedra no litoral, com comportas, criavam peixes para os chefes.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Templos de pedra, os heiau, serviam a deuses da chuva, da colheita e da guerra.",
+     "base": "ambos"
+    },
+    {
+     "texto": "O sistema kapu dizia o que cada um podia fazer; homens e mulheres comiam separados.",
+     "base": "txt"
+    },
+    {
+     "texto": "Em Rapa Nui, roças cobertas de pedras guardavam umidade e adubavam batata-doce.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Surfe, dança hula, tatuagem e tecidos de casca de árvore eram parte da vida havaiana.",
+     "base": "txt"
+    }
+   ],
+   "governo": "Chefes de alta linhagem, os aliʻi, dividiam cada ilha em faixas da montanha ao mar e recebiam parte da produção.",
+   "economia": "Taro, batata-doce, peixe, porcos e trocas entre famílias. Depois de 1778, navios trocavam ferro e armas por comida.",
+   "evidencias": [
+    {
+     "achado": "Tanques de peixe e templos de Kona",
+     "mostra": "Sítios preservados mostram trabalho coletivo e religião."
+    },
+    {
+     "achado": "Jardins de pedra de Rapa Nui",
+     "mostra": "Imagens de satélite e trabalho de campo sugerem população pequena e estável, contra a ideia de um colapso antes dos europeus."
+    }
+   ],
+   "fronteira": "O mapa só marca algumas ilhas; dezenas de arquipélagos polinésios, como Taiti e Marquesas, tinham governos próprios.",
+   "confianca": "alta",
+   "confianca_motivo": "Sítios, tradição oral e diários de viagem se completam.",
+   "fontes": [
+    {
+     "titulo": "National Park Service, Kona e o Havaí antigo",
+     "url": "https://www.nps.gov/parkhistory/online_books/kona/history1e.htm"
+    },
+    {
+     "titulo": "National Park Service, tanques de peixe de Kona",
+     "url": "https://www.nps.gov/parkhistory/online_books/kona/history8d.htm"
+    },
+    {
+     "titulo": "Wikipedia, Reino do Havaí",
+     "url": "https://en.wikipedia.org/wiki/Hawaiian_Kingdom"
+    },
+    {
+     "titulo": "Universidade do Arizona, estudo sobre Rapa Nui",
+     "url": "https://news.arizona.edu/news/study-challenges-popular-idea-easter-islanders-committed-ecocide"
+    },
+    {
+     "titulo": "Universidade de Binghamton, resiliência em Rapa Nui",
+     "url": "https://www.binghamton.edu/news/story/3155/resilience-not-collapse-what-the-easter-island-myth-gets-wrong"
+    }
+   ]
+  },
+  "eora": {
+   "titulo": "Os povos de Sydney",
+   "periodo": "Neste século, 1701 a 1800",
+   "resumo": "Clãs como os Gadigal, os Wangal e os Cammeraygal viviam em volta da baía de Sydney havia milhares de anos. Em janeiro de 1788, uma frota britânica trouxe condenados e soldados e fundou ali uma colônia.",
+   "povos": [
+    {
+     "texto": "Calcula-se que mais de 1.500 pessoas viviam na região costeira em 1788.",
+     "base": "ambos"
+    },
+    {
+     "texto": "O nome Eora, usado hoje para esses clãs, vem de uma palavra local anotada pelos ingleses que quer dizer gente.",
+     "base": "txt"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Mulheres pescavam em canoas de casca de árvore, com linhas e anzóis de concha, e levavam um fogo aceso no barco.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Homens usavam lanças de várias pontas para peixes; mariscos, frutas e raízes completavam a comida.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Desenhos de baleias, peixes, cangurus e seres ancestrais foram gravados na pedra arenosa.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Cerimônias de iniciação reuniam vários clãs, e um dente da frente podia ser retirado dos rapazes.",
+     "base": "txt"
+    }
+   ],
+   "governo": "Cada clã tinha seu território, e os mais velhos orientavam casamentos, rituais e brigas. Não havia rei.",
+   "economia": "Pesca, coleta e caça, com trocas de pedras e objetos entre clãs.",
+   "evidencias": [
+    {
+     "achado": "Montes de conchas e gravuras rupestres da região de Sydney",
+     "mostra": "Mostram uma presença longa e o peso do mar na alimentação."
+    },
+    {
+     "achado": "Diários dos oficiais da Primeira Frota",
+     "mostra": "Descrevem a epidemia de varíola de abril de 1789, que matou grande parte dos moradores, e o sequestro de Bennelong naquele ano."
+    }
+   ],
+   "fronteira": "O mapa marca uma área geral; os limites entre clãs eram conhecidos por eles, mas não formavam uma linha única.",
+   "confianca": "alta",
+   "confianca_motivo": "Sítios e diários se confirmam; o tamanho da população é uma estimativa.",
+   "fontes": [
+    {
+     "titulo": "State Library of New South Wales, Eora",
+     "url": "https://www.sl.nsw.gov.au/stories/eora/eora-intro"
+    },
+    {
+     "titulo": "Australian Museum, povos de Sydney",
+     "url": "https://australian.museum/learn/cultures/first-nations-collections/sydney/"
+    },
+    {
+     "titulo": "National Museum of Australia, epidemia de varíola de 1789",
+     "url": "https://www.nma.gov.au/defining-moments/resources/smallpox-epidemic"
+    },
+    {
+     "titulo": "UNSW, estudo sobre a varíola de 1789",
+     "url": "https://www.unsw.edu.au/newsroom/news/2026/07/sydneys-1789-smallpox-epidemic-came-from-first-fleet-killed-up-to-220000-indigenous-australians-new-research"
+    }
+   ]
+  },
+  "comanche": {
+   "titulo": "Comanches",
+   "periodo": "Neste século, 1701 a 1800",
+   "resumo": "Vindos das montanhas do norte, separados dos Shoshone, os Comanches adotaram o cavalo e se mudaram para as planícies do sul. Viraram a maior força entre o Novo México e o Texas.",
+   "povos": [
+    {
+     "texto": "Chamavam a si mesmos de Numunu, o povo, e falavam uma língua da família uto-asteca.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Muitos cativos de outros povos e mexicanos foram adotados ou mantidos como servos.",
+     "base": "txt"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "O cavalo mudou tudo: crianças aprendiam cedo a montar, e a riqueza se contava em animais.",
+     "base": "txt"
+    },
+    {
+     "texto": "Moravam em tendas de pele de bisão, os tipis, fáceis de desmontar e levar.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Carne de bisão fresca ou seca era a comida principal, trocada por milho e pão.",
+     "base": "txt"
+    },
+    {
+     "texto": "Nas feiras de Taos, trocavam peles, cavalos e cativos por milho, facas e tecidos.",
+     "base": "txt"
+    }
+   ],
+   "governo": "Os grupos eram independentes, e cada um seguia chefes escolhidos pela coragem e pela generosidade.",
+   "economia": "Caça ao bisão, criação e captura de cavalos, comércio e ataques a povoados.",
+   "evidencias": [
+    {
+     "achado": "Tratado de paz de 1786 com o Novo México",
+     "mostra": "Negociado pelo chefe Ecueracapa, mostra a força política do grupo."
+    },
+    {
+     "achado": "Registros das feiras de Taos",
+     "mostra": "Textos espanhóis descrevem o comércio e a violência da fronteira."
+    }
+   ],
+   "fronteira": "O contorno mostra a área do fim do século; no começo dele os Comanches ainda estavam chegando.",
+   "confianca": "media",
+   "confianca_motivo": "Há bons textos espanhóis, mas acampamentos móveis deixam poucos vestígios.",
+   "fontes": [
+    {
+     "titulo": "National Park Service, comanches e cavalos",
+     "url": "https://nps.gov/articles/comanches-and-horses.htm"
+    },
+    {
+     "titulo": "Encyclopedia of the Great Plains, Ecueracapa",
+     "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.na.027.html"
+    },
+    {
+     "titulo": "Encyclopedia of the Great Plains, Comanches",
+     "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.na.020.html"
+    },
+    {
+     "titulo": "National Park Service, tratado ute-comanche de 1786",
+     "url": "https://nps.gov/articles/000/indigenous-diplomacy-the-ute-comanche-treaty-of-1786.htm"
+    }
+   ]
+  }
+ },
+ "curtas": {
+  "na-artico": {
+   "texto": "Focas, morsas, baleias, caribus e salmão sustentavam a vida, com caiaques, trenós e roupas de pele costuradas com capricho. O comércio russo crescia mais ao sul do Alasca, e mercadorias de metal chegavam aqui por trocas entre vizinhos.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Universidade de Aberdeen, Nunalleq",
+     "url": "https://www.abdn.ac.uk/news/8318/"
+    },
+    {
+     "titulo": "NLM, Native Voices: ataque russo de 1784",
+     "url": "https://www.nlm.nih.gov/nativevoices/timeline/237.html"
+    }
+   ]
+  },
+  "na-alasca-sul": {
+   "texto": "Caçadores russos chegaram em busca de peles de lontra. Em agosto de 1784, os homens de Shelikhov atacaram centenas de Sugpiaq refugiados em um rochedo de Kodiak, e depois comunidades inteiras foram obrigadas a caçar para eles. Os Eyaq também sofreram com doenças e disputas do comércio de peles.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "NLM, Native Voices: ataque russo de 1784",
+     "url": "https://www.nlm.nih.gov/nativevoices/timeline/237.html"
+    },
+    {
+     "titulo": "tDAR, arqueologia Sugpiaq em Kodiak",
+     "url": "https://core.tdar.org/document/449723/sugpiaqalutiiq-history-and-community-archaeology-in-old-harbor-kodiak-island-alaska"
+    }
+   ]
+  },
+  "na-dene": {
+   "texto": "Os T'atsaot'ine, ou facas-amarelas, viviam entre o Grande Lago do Escravo e o Ártico, seguindo o caribu e usando cobre nativo em facas e pontas. O comércio de peles trouxe armas e panelas, e uma varíola devastadora atingiu os povos Dene na década de 1780.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Enciclopédia Canadense, Dene",
+     "url": "https://thecanadianencyclopedia.ca/article/dene/"
+    },
+    {
+     "titulo": "Enciclopédia Canadense, povos do subártico",
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/aboriginal-people-subarctic"
+    }
+   ]
+  },
+  "na-innu-cree": {
+   "texto": "Este nome é da concessão dada em 1670 à Companhia da Baía de Hudson, mas quem vivia e mandava na terra eram os Cree, os Dene e outros povos. Muitos Cree levavam peles aos fortes e traziam armas, panelas e cobertores. A varíola de 1781 e 1782 matou grande parte das comunidades do interior.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Enciclopédia Canadense, Cree",
+     "url": "https://thecanadianencyclopedia.ca/en/article/cree"
+    },
+    {
+     "titulo": "Enciclopédia Canadense, povos do subártico",
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/aboriginal-people-subarctic"
+    }
+   ]
+  },
+  "na-grandes-lagos": {
+   "texto": "Os Illinois eram um conjunto de povos aliados dos franceses, que plantavam milho e caçavam bisões perto do Mississippi. Doenças e guerras com vizinhos reduziram muito sua população neste século, e aldeias se juntaram para sobreviver.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia, Shawnee",
+     "url": "https://en.wikipedia.org/wiki/Shawnee"
+    },
+    {
+     "titulo": "Encyclopedia of the Great Plains, Ojibwas",
+     "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.na.076.html"
+    }
+   ]
+  },
+  "na-mississipi": {
+   "texto": "Os Quapaw, na foz do rio Arkansas, e os Tunica, mais ao sul, plantavam milho e comerciavam sal, cavalos e peles com os franceses, de quem eram aliados. Em 1729 os vizinhos Natchez se revoltaram contra a tomada de suas terras e foram derrotados e dispersos. Epidemias reduziram muito todos eles.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Biblioteca Nacional da França, Nova Orleans 1718 a 1769",
+     "url": "https://heritage.bnf.fr/france-ameriques/en/new-orleans-1718-1769"
+    }
+   ]
+  },
+  "na-caddo": {
+   "texto": "Os Caddo e os Wichita eram agricultores que moravam em casas altas e redondas cobertas de capim. Ficavam entre os franceses da Luisiana e os espanhóis do Texas e trocavam cavalos, couros, armas e milho com os dois. As epidemias reduziram e juntaram aldeias.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Texas Beyond History, os Caddo",
+     "url": "https://texasbeyondhistory.net/tejas/fundamentals/who.html"
+    },
+    {
+     "titulo": "Texas Beyond History, casas de capim Wichita",
+     "url": "https://texasbeyondhistory.net/kids/houses/grass.html"
+    }
+   ]
+  },
+  "na-lavradores": {
+   "texto": "Em casas grandes de madeira cobertas de terra, ou em casas compridas no caso dos Osage, estes povos plantavam milho e saíam duas vezes por ano para caçar bisões a cavalo. As aldeias Mandan eram um enorme ponto de troca. A varíola de 1780 a 1782 matou grande parte dos moradores e juntou aldeias.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "National Park Service, povos do rio Knife",
+     "url": "https://www.nps.gov/knri/learn/historyculture/kniferiverpeople.htm"
+    },
+    {
+     "titulo": "Encyclopedia of the Great Plains, Pawnees",
+     "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.na.082.html"
+    },
+    {
+     "titulo": "Encyclopedia of the Great Plains, Omahas",
+     "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.na.077.html"
+    },
+    {
+     "titulo": "Encyclopedia of the Great Plains, Kaws",
+     "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.na.054.html"
+    }
+   ]
+  },
+  "na-planicies": {
+   "texto": "O cavalo mudou tudo: as caçadas ao bisão ficaram mais rápidas, as tendas maiores e as viagens mais longas. Os Blackfoot tinham cavalos e armas em meados do século; os Lakota avançavam para oeste do Missouri. A posição de cada povo mudou muito nestes cem anos, e a varíola da década de 1780 atingiu vários deles.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Encyclopedia of the Great Plains, Blackfoot",
+     "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.na.014.html"
+    },
+    {
+     "titulo": "Encyclopedia of the Great Plains, Arapahos",
+     "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.na.005.html"
+    },
+    {
+     "titulo": "Encyclopedia of the Great Plains, Kiowas",
+     "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.na.055.html"
+    },
+    {
+     "titulo": "Encyclopedia of the Great Plains, Sioux",
+     "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.na.107.html"
+    }
+   ]
+  },
+  "na-apache": {
+   "texto": "Os Navajo plantavam milho, criavam ovelhas e teciam lã; a contagem de anéis de árvores data suas casas e pequenas torres de pedra, chamadas pueblitos. Os Mescalero e os Chiricahua caçavam e assavam o miolo do agave em fornos de terra. Empurrados pelos Comanche, viveram guerras e acordos com os espanhóis.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Universidade do Arizona, datação de sítios navajos",
+     "url": "https://ltrr.arizona.edu/node/580"
+    },
+    {
+     "titulo": "Encyclopedia of the Great Plains, Apaches",
+     "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.na.004.html"
+    }
+   ]
+  },
+  "na-pueblo": {
+   "texto": "As aldeias Pueblo mantinham kivas, danças e roças de milho, ao lado de igrejas católicas. Depois da revolta de 1680, os espanhóis passaram a tolerar mais seus costumes, e os Zuni se juntaram em uma só aldeia grande. Eram também aliados contra ataques de Comanche e Apache.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "National Park Service, Hawikku e as aldeias Zuni",
+     "url": "https://www.nps.gov/places/hawikuh-and-zuni-cibola-complex-nm.htm"
+    },
+    {
+     "titulo": "SAH Archipedia, Zuni",
+     "url": "https://sah-archipedia.org/node/16344"
+    }
+   ]
+  },
+  "na-sonora": {
+   "texto": "No deserto de Sonora e no rio Colorado, os O'odham (Papago e Pima) e os povos yumanos plantavam milho, feijão e abóbora nas cheias dos rios ou junto a canais, e colhiam o fruto do saguaro e vagens de mezquite. O trigo e o gado das missões entraram na rotina. Em 1781 os Quechan, chamados de Yuma, destruíram as colônias espanholas instaladas em sua travessia do rio Colorado.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Arizona State Museum, os O'odham",
+     "url": "https://statemuseum.arizona.edu/sites/default/files/Oodham_Background_Information.pdf"
+    },
+    {
+     "titulo": "Encyclopedia.com, povos Yuman",
+     "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/yuman"
+    }
+   ]
+  },
+  "na-grande-bacia": {
+   "texto": "Entre as Montanhas Rochosas e a Sierra Nevada, famílias pequenas seguiam as estações: sementes e raízes no verão, pinhões no outono, coelhos caçados em rede. Os cestos eram tão bem trançados que serviam para carregar água e cozinhar. Os Ute e os Shoshoni do leste já caçavam bisões a cavalo, enquanto os Paiute seguiam a pé e sofriam com a captura de pessoas para escravização.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "National Park Service, povos da Grande Bacia",
+     "url": "https://www.nps.gov/grba/learn/historyculture/historic-tribes-of-the-great-basin.htm"
+    },
+    {
+     "titulo": "National Park Service, tratado ute-comanche de 1786",
+     "url": "https://nps.gov/articles/000/indigenous-diplomacy-the-ute-comanche-treaty-of-1786.htm"
+    }
+   ]
+  },
+  "na-california": {
+   "texto": "A Califórnia tinha dezenas de línguas e muitas aldeias. A farinha de bolota, lavada para tirar o amargor, era a base da comida, junto com peixe, sementes e caça, e os cestos estavam entre os mais finos do mundo. A partir de 1769, missões espanholas foram erguidas no litoral. Nelas, o trabalho forçado, os castigos e as doenças mataram muita gente, enquanto povos do interior receberam fugitivos.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Calisphere, Califórnia antes da colonização",
+     "url": "https://calisphere.org/exhibitions/essay/1/pre-columbian/"
+    },
+    {
+     "titulo": "Museu Hearst, alimentos e cultura da Califórnia",
+     "url": "https://hearstmuseum.berkeley.edu/wp-content/uploads/TeachingKit_CaliforniaIndianFoodAndCulture-1.pdf"
+    }
+   ]
+  },
+  "na-planalto": {
+   "texto": "Os Modoc viviam entre lagos na divisa da Califórnia com o Oregon, em casas de inverno meio enterradas. Colhiam raízes e sementes de nenúfar em canoas, pescavam e caçavam aves. Cavalos se espalharam pelos vizinhos do norte por volta de 1730 e mudaram trocas e guerras.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Oregon History Project, planalto do Columbia",
+     "url": "https://oregonhistoryproject.org/narratives/the-world-rushed-in-northeastern-oregon/continuity-and-change/peopling-the-columbia-plateau"
+    },
+    {
+     "titulo": "National Park Service, povos da Grande Bacia",
+     "url": "https://www.nps.gov/grba/learn/historyculture/historic-tribes-of-the-great-basin.htm"
+    }
+   ]
+  },
+  "na-noroeste": {
+   "texto": "Na costa do Pacífico, os Kwakwaka'wakw viviam em grandes casas de tábuas de cedro, com famílias nobres, gente comum e cativos. Salmão, mariscos de jardins de pedra construídos na praia e óleo de peixe garantiam fartura. No fim do século, navios europeus e americanos vieram comprar peles de lontra, e o ferro trocado ajudou a esculpir mais madeira. A varíola também chegou.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Enciclopédia Canadense, povos da costa noroeste",
+     "url": "https://thecanadianencyclopedia.ca/en/article/aboriginal-people-northwest-coast"
+    },
+    {
+     "titulo": "OpenTextBC, sociedades indígenas no século XVIII",
+     "url": "https://opentextbc.ca/preconfederation/chapter/13-2-aboriginal-societies-in-the-18th-century/"
+    }
+   ]
+  },
+  "maias": {
+   "texto": "Os maias de Yucatán e das terras baixas plantavam milho, feijão, algodão e cacau, criavam perus e abelhas e teciam. Viviam em aldeias com igreja e conselho próprio, pagando tributo aos espanhóis, e continuavam a escrever em maia com letras latinas. Em 1761 houve em Cisteil, no Yucatán, uma revolta chefiada por Jacinto Canek. No Petén, famílias viviam livres na mata.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Penn Museum, Expedition: os maias do Petén",
+     "url": "https://penn.museum/sites/expedition/?p=1616"
+    },
+    {
+     "titulo": "Ministério da Cultura da Guatemala, Nojpetén",
+     "url": "https://mcd.gob.gt/?p=5069"
+    }
+   ]
+  },
+  "caribe-colonial": {
+   "texto": "Nestas pequenas ilhas, a maioria dos moradores era de africanos escravizados e seus descendentes, que extraíam sal, plantavam, pescavam e criavam línguas novas, como o papiamento de Curaçao. Em Dominica, os Kalinago mantiveram aldeias próprias mesmo depois que a ilha passou aos britânicos, em 1763.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia, Kalinago",
+     "url": "https://en.wikipedia.org/wiki/Kalinago"
+    },
+    {
+     "titulo": "Wikipedia, Curaçao",
+     "url": "https://en.wikipedia.org/wiki/Cura%C3%A7ao"
+    },
+    {
+     "titulo": "Smithsonian Magazine, cemitério de Newton em Barbados",
+     "url": "https://www.smithsonianmag.com/smart-news/barbados-announces-new-heritage-district-documenting-slavery-180979175/"
+    }
+   ]
+  },
+  "florida": {
+   "texto": "Ataques e capturas quase esvaziaram as aldeias antigas, e os últimos Calusa se dispersaram neste século. Grupos Creek se mudaram para o norte da Flórida e formaram, com outros, os Seminole. A colônia passou da Espanha para a Grã-Bretanha em 1763 e voltou em 1783.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Museu da Flórida, os Calusa",
+     "url": "https://www.floridamuseum.ufl.edu/science/investigating-the-calusa/"
+    },
+    {
+     "titulo": "Wikipedia, Muscogee",
+     "url": "https://en.wikipedia.org/wiki/Muscogee"
+    }
+   ]
+  },
+  "canada": {
+   "texto": "No Quebec, lavradores católicos de língua francesa viviam em fazendas junto ao São Lourenço e comiam pão, sopa de ervilha e porco. A partir de 1755, os britânicos expulsaram milhares de acadianos de suas terras na atual Nova Escócia, também lar dos Mi'kmaq. Com a paz de 1763, a França entregou o Canadá à Grã-Bretanha.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "OpenTextBC, Canadá de 1663 a 1763",
+     "url": "https://opentextbc.ca/preconfederation2e/chapter/4-6-canada-1663-1763/"
+    },
+    {
+     "titulo": "Museu Canadense de História, mulheres da Nova França",
+     "url": "https://www.historymuseum.ca/teachers-zone/women-of-new-france"
+    }
+   ]
+  },
+  "luisiana": {
+   "texto": "Fora de Nova Orleans, fundada em 1718, quase todo este espaço era de povos indígenas. Na cidade, o cemitério de St. Peter guardava africanos, europeus e indígenas, e a cerâmica mistura as três tradições. A colônia passou da França para a Espanha na década de 1760.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "New Orleans Historical, cemitério St. Peter",
+     "url": "https://neworleanshistorical.org/items/show/1591"
+    },
+    {
+     "titulo": "Biblioteca Nacional da França, Nova Orleans 1718 a 1769",
+     "url": "https://heritage.bnf.fr/france-ameriques/en/new-orleans-1718-1769"
+    }
+   ]
+  },
+  "shuar": {
+   "texto": "No sopé dos Andes, hoje entre Equador e Peru, os Shuar moravam em casas grandes e afastadas umas das outras, com roças de mandioca, caça e cerveja de mandioca feita pelas mulheres. Continuavam fora do controle espanhol, trocando com vizinhos e recebendo poucos missionários.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "eHRAF, os Shuar",
+     "url": "https://ehrafworldcultures.yale.edu/cultures/sd09/summary"
+    },
+    {
+     "titulo": "ReVista (Harvard), território Shuar",
+     "url": "https://revista.drclas.harvard.edu/territory-of-the-shuar-people"
+    }
+   ]
+  },
+  "pampas": {
+   "texto": "Os Tehuelche e os povos do Pampa viajavam a cavalo, caçavam guanacos com boleadeiras e moravam em toldos de couro. Trocavam gado, sal, ponchos e plumas com os mapuches e com os colonos de Buenos Aires, entre períodos de paz e de ataque.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Cavalos na Patagônia antes da colonização (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10708174"
+    },
+    {
+     "titulo": "Pesquisa FAPESP, cavalos na Patagônia",
+     "url": "https://revistapesquisa.fapesp.br/cavalos-na-patagonia-antes-dos-europeus/"
+    }
+   ]
+  },
+  "mapuche": {
+   "texto": "Ao sul do rio Biobío, os mapuches seguiam livres e se reuniam com autoridades espanholas em grandes parlamentos. Teciam ponchos muito procurados, criavam gado e cavalos e atravessavam os Andes para comerciar. As machis, líderes espirituais, cuidavam de curas e cerimônias.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Memoria Chilena, guerra de Arauco",
+     "url": "https://www.memoriachilena.gob.cl/602/w3-article-691.html"
+    },
+    {
+     "titulo": "Americas Quarterly, os mapuches e os espanhóis",
+     "url": "https://www.americasquarterly.org/article/when-chiles-indigenous-made-the-spanish-back-down/"
+    }
+   ]
+  },
+  "canoeiros": {
+   "texto": "Nos canais do extremo sul, os Kawésqar e os Yagan viviam em canoas de casca, com o fogo sempre aceso a bordo. As mulheres mergulhavam atrás de mariscos, e os homens caçavam lobos-marinhos com arpões de osso. Navegadores europeus passaram a descrevê-los com mais frequência, em geral sem entender sua vida bem adaptada ao frio.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Universidade do Chile, os yaganes",
+     "url": "https://www.uchile.cl/cultura/lenguas/yaganes/3a.html"
+    },
+    {
+     "titulo": "Museu Chileno de Arte Pré-Colombiana",
+     "url": "https://chileprecolombino.cl/en/?p=195"
+    }
+   ]
+  },
+  "guianas": {
+   "texto": "As plantações de açúcar, café e algodão da costa dependiam de africanos escravizados. No interior do Suriname, quilombolas obrigaram os holandeses a assinar a paz: os Ndyuka em 1760 e os Saramaka em 1762. Arawak e Kalina mantinham aldeias nos rios.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Museu digital Saramaka, a paz de 1762",
+     "url": "https://creolica.net/Saramaka/saramakaPC.htm"
+    },
+    {
+     "titulo": "Universidade de Amsterdã, tratados de paz no Suriname",
+     "url": "https://dare.uva.nl/id/9f292675-2984-4ba7-956e-6644c8e60b12"
+    }
+   ]
+  },
+  "nova-granada": {
+   "texto": "O vice-reino juntava o que hoje são Colômbia, Equador, Panamá e Venezuela. Cartagena, cercada de muralhas, era um dos maiores portos de chegada de africanos escravizados, e em San Basilio um palenque de fugitivos conservou língua e música próprias. Nas terras altas, descendentes dos Muisca plantavam batata e milho.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO, Cartagena",
+     "url": "https://whc.unesco.org/ES/list/285"
+    },
+    {
+     "titulo": "UNESCO, Palenque de San Basilio",
+     "url": "https://ich.unesco.org/es/RL/espacio-cultural-de-palenque-de-san-basilio-00102"
+    }
+   ]
+  },
+  "rio-da-prata": {
+   "texto": "Criado em 1776, este vice-reino ia de Buenos Aires até a prata de Potosí. No campo, couro e carne sustentavam a economia, e o mate era a bebida de todos. Colônia do Sacramento, fundada por portugueses em 1680, mudou de dono várias vezes até ficar com a Espanha em 1777.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO, Colônia do Sacramento",
+     "url": "https://whc.unesco.org/ES/list/747"
+    },
+    {
+     "titulo": "UNESCO, missões jesuíticas dos guaranis",
+     "url": "https://whc.unesco.org/en/list/275/lother=ja"
+    }
+   ]
+  },
+  "missoes": {
+   "texto": "Nos Sete Povos, no atual Rio Grande do Sul, milhares de guaranis viviam em missões jesuíticas com praça, igreja, oficinas, gado e erva-mate. O tratado de 1750 entregou essas terras a Portugal, e os guaranis resistiram até a derrota de 1756. As ruínas de São Miguel ainda estão de pé.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO, Colônia do Sacramento",
+     "url": "https://whc.unesco.org/ES/list/747"
+    },
+    {
+     "titulo": "UFFS, jesuítas e bandeirantes no Guairá",
+     "url": "https://portaleventos.uffs.edu.br/index.php/FSR/article/download/23467/18910/106623"
+    }
+   ]
+  },
+  "haida": {
+   "texto": "Os Haida viviam em grandes casas de tábuas de cedro no arquipélago de Haida Gwaii. Em aldeias como SGang Gwaay, postes esculpidos contavam a história das famílias. Usavam enormes canoas para pescar, negociar e guerrear, e a partir da década de 1770 trocaram peles de lontra com europeus.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Enciclopédia Canadense, povos da costa noroeste",
+     "url": "https://thecanadianencyclopedia.ca/en/article/aboriginal-people-northwest-coast"
+    }
+   ]
+  },
+  "au-tasmania": {
+   "texto": "Os povos da Tasmânia viviam separados do continente havia milhares de anos, em cabanas de casca, caçando cangurus e aves e recolhendo mariscos. As mulheres furavam conchinhas para fazer colares, arte atestada por achados de pelo menos 1.800 anos. Navios europeus passaram a parar na costa no fim do século; a colônia britânica só viria em 1803.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "National Museum of Australia, colares de conchas da Tasmânia",
+     "url": "https://www.nma.gov.au/explore/collection/highlights/tasmanian-aboriginal-shell-necklaces"
+    },
+    {
+     "titulo": "Universidade da Tasmânia, Shell necklaces",
+     "url": "https://utas.edu.au/library/companion_to_tasmanian_history/S/Shell%20necklaces.htm"
+    }
+   ]
+  },
+  "au-vitoria-oeste": {
+   "texto": "No oeste de Victoria, os Gunditjmara e seus vizinhos viviam entre lagos, rios e campos de lava. Em Budj Bim, canais e barragens de pedra com mais de 6 mil anos guiavam enguias até cestos trançados. A pesca de enguias continuava no século XVIII, quando a varíola talvez já tivesse chegado à região vinda do leste.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO, Paisagem Cultural Budj Bim",
+     "url": "https://whc.unesco.org/en/list/1577/"
+    },
+    {
+     "titulo": "National Museum of Australia, Budj Bim",
+     "url": "https://nma.gov.au/defining-moments/resources/budj-bim-cultural-landscape"
+    },
+    {
+     "titulo": "National Museum of Australia, epidemia de varíola de 1789",
+     "url": "https://www.nma.gov.au/defining-moments/resources/smallpox-epidemic"
+    }
+   ]
+  },
+  "au-vitoria-alpes": {
+   "texto": "Entre a baía de Melbourne e os Alpes australianos, cada povo tinha rios e campos próprios e se encontrava com os vizinhos em cerimônias. Uma pedra de moer da caverna Cloggs guarda restos de mariposas bogong, petisco gorduroso colhido nas serras havia uns 2 mil anos. Mantos de pele de gambá aqueciam no inverno. No fim do século, a varíola pode ter se espalhado por aqui a partir de Sydney.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Mariposas bogong na caverna Cloggs (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7747710"
+    },
+    {
+     "titulo": "AIATSIS, manto de pele de gambá",
+     "url": "https://aiatsis.gov.au/explore/possum-skin-cloak"
+    },
+    {
+     "titulo": "UNSW, estudo sobre a varíola de 1789",
+     "url": "https://www.unsw.edu.au/newsroom/news/2026/07/sydneys-1789-smallpox-epidemic-came-from-first-fleet-killed-up-to-220000-indigenous-australians-new-research"
+    }
+   ]
+  },
+  "au-rio-murray": {
+   "texto": "Ao longo do rio Murray, as famílias voltavam sempre aos mesmos lugares. Restos de casas e fornos de terra acumulados viraram montículos, e as árvores ainda mostram a cicatriz da casca tirada para fazer canoas. Peixes, mexilhões e raízes aquáticas eram a base da comida. Um estudo de 2026 propõe que a varíola de 1789 desceu também por este rio.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Australian Museum, montículos do rio Murray",
+     "url": "https://australian.museum/learn/news/blog/this-month-in-archaeology-aboriginal-heritage-as-ecological-proxy-in-south-eastern-australia/"
+    },
+    {
+     "titulo": "Universidade Flinders, arqueologia do Riverland",
+     "url": "https://www.flinders.edu.au/research/articles/riverland-story"
+    },
+    {
+     "titulo": "UNSW, estudo sobre a varíola de 1789",
+     "url": "https://www.unsw.edu.au/newsroom/news/2026/07/sydneys-1789-smallpox-epidemic-came-from-first-fleet-killed-up-to-220000-indigenous-australians-new-research"
+    }
+   ]
+  },
+  "au-rio-darling": {
+   "texto": "Nos rios Darling, Barwon e nas planícies do interior, os povos pescavam, moíam sementes e caçavam emas e cangurus. Em Brewarrina, os Ngemba cuidavam de um longo conjunto de armadilhas de pedra no rio, dividido entre famílias e ligado ao criador Baiame. Na época da fartura de peixes, vários povos se juntavam ali para festas e trocas.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Heritage NSW, armadilhas de pesca de Brewarrina",
+     "url": "https://apps.environment.nsw.gov.au/dpcheritageapp/ViewHeritageItemDetails.aspx?ID=5051305"
+    },
+    {
+     "titulo": "Australian Museum, montículos do rio Murray",
+     "url": "https://australian.museum/learn/news/blog/this-month-in-archaeology-aboriginal-heritage-as-ecological-proxy-in-south-eastern-australia/"
+    }
+   ]
+  },
+  "au-sydney": {
+   "texto": "No litoral de Sydney, as mulheres pescavam em canoas de casca com anzóis de concha, e os homens, com lanças. Sambaquis mostram que os anzóis de concha eram usados ali havia cerca de 900 anos. Desde janeiro de 1788 estes vizinhos dos Eora viram chegar a colônia britânica, e a varíola de 1789 matou muita gente antes mesmo do contato direto.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Australian Museum, povos de Sydney",
+     "url": "https://australian.museum/learn/cultures/first-nations-collections/sydney/"
+    },
+    {
+     "titulo": "State Library of New South Wales, Eora",
+     "url": "https://www.sl.nsw.gov.au/stories/eora/eora-intro"
+    },
+    {
+     "titulo": "National Museum of Australia, epidemia de varíola de 1789",
+     "url": "https://www.nma.gov.au/defining-moments/resources/smallpox-epidemic"
+    }
+   ]
+  },
+  "au-bunya": {
+   "texto": "Neste litoral de florestas e nas serras próximas, pescava-se tainha, caçava-se e colhiam-se raízes. Mais ou menos de três em três anos, as pinhas gigantes do bunya amadureciam nas montanhas do atual Queensland e atraíam centenas de convidados. Nas reuniões havia comida, casamentos, trocas e solução de brigas. Os detalhes vêm da tradição oral e de relatos do século XIX.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Queensland Museum, a pinha gigante do bunya",
+     "url": "https://www.museum.qld.gov.au/learn-and-discover/ask-an-expert/question-of-the-month/giant-pine-nut/"
+    },
+    {
+     "titulo": "ORIC, reuniões do bunya",
+     "url": "https://www.oric.gov.au/spotlight/bunya-governance"
+    }
+   ]
+  },
+  "au-carnarvon": {
+   "texto": "Nas serras de arenito e planícies do centro de Queensland, os grupos se moviam entre nascentes. Na garganta de Carnarvon, uma parede de 62 metros reúne cerca de 2 mil gravuras e muitas mãos em estêncil, obra de antepassados de povos como os Bidjara e os Karingbal. Era lugar de cerimônia, e não de moradia comum. Para muitos povos vizinhos quase não há escavações publicadas.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Parques de Queensland, galeria de arte de Carnarvon",
+     "url": "https://parks.desi.qld.gov.au/parks/carnarvon-gorge/journeys/art-gallery-walk"
+    }
+   ]
+  },
+  "au-whitsunday": {
+   "texto": "No litoral central de Queensland e nas ilhas Whitsunday, o mar era a despensa: conchas, caranguejos e peixes aparecem no abrigo de Nara Inlet, ocupado desde uns 9 mil anos atrás. As paredes do abrigo têm pinturas. Em 1770 o navio de James Cook passou por esta costa, mas o modo de vida continuou sem colonos até o século seguinte.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Queensland Archaeological Research, Nara Inlet 1",
+     "url": "https://journals.jcu.edu.au/qar/article/view/137/0"
+    },
+    {
+     "titulo": "Parques de Queensland, sítio cultural Ngaro",
+     "url": "https://parks.qld.gov.au/parks/whitsunday-islands/journeys/ngaro-cultural-site-track"
+    }
+   ]
+  },
+  "au-floresta": {
+   "texto": "Na floresta tropical do nordeste de Queensland, as pessoas viviam em clareiras e perto dos rios. Escavações mostram o uso de nozes tóxicas havia pelo menos 5 mil anos: era preciso assar, ralar e lavar por dias antes de comer. A técnica permitia morar na mata mesmo na estação das chuvas.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "ANU Press, arqueologia da floresta úmida",
+     "url": "https://press.anu.edu.au/publications/series/terra-australis/journeys-rainforest"
+    },
+    {
+     "titulo": "Instituto Max Planck, florestas da Austrália",
+     "url": "https://shh.mpg.de/1960162/roberts-rainforests-in-australia"
+    }
+   ]
+  },
+  "au-savana-golfo": {
+   "texto": "Nas savanas e rios que descem para o sudeste do golfo de Carpentária, os povos seguiam a cheia e a seca, com peixes, conchas, cangurus e raízes. Montes de conchas em várias partes do golfo mostram pescarias repetidas por gerações. Faltam escavações para vários destes povos, por isso o quadro é geral.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Universidade James Cook, conchas do golfo de Carpentária",
+     "url": "https://portfolio.jcu.edu.au/publications/JCU148091"
+    }
+   ]
+  },
+  "au-cabo-york": {
+   "texto": "Os povos de Cape York viviam de pesca, dugongos, tartarugas e inhames, com contatos pelo estreito de Torres. Em 1770, o navio de Cook passou semanas em conserto em terra dos Guugu-Yimidhirr, de quem os ingleses anotaram a palavra canguru. Nenhum colono ficou neste século.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "National Museum of Australia, viagem de Janszoon",
+     "url": "https://www.nma.gov.au/defining-moments/resources/janszoon-maps-northern-australian-coast"
+    },
+    {
+     "titulo": "Australian National Maritime Museum, contato de 1606",
+     "url": "https://sea.museum/1606-contact-at-cape-keerweer"
+    }
+   ]
+  },
+  "au-golfo": {
+   "texto": "No sudoeste do golfo de Carpentária, povos do mar como os Yanyuwa caçavam dugongos e tartarugas com arpão em canoas, e os do interior seguiam os rios. Fogueiras escavadas de cerca de 1750 mostram a visita de marinheiros de Makassar, na atual Indonésia, que vinham buscar pepino-do-mar e trocavam metal e tecido.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "The Conversation, fogueiras de marinheiros indonésios em terra Yanyuwa",
+     "url": "https://theconversation.com/we-excavated-fireplaces-deep-in-the-gulf-of-carpentaria-and-found-evidence-of-indonesian-seafarers-from-275-years-ago-298733"
+    },
+    {
+     "titulo": "Australian National Maritime Museum, caça ao dugongo e à tartaruga",
+     "url": "https://collections.sea.museum/objects/142927/dugong-and-turtle-hunting"
+    }
+   ]
+  },
+  "au-mount-isa": {
+   "texto": "Na região de Mount Isa e do rio Georgina, os Kalkadoon e vizinhos tiravam pedra boa para machados, com oficinas em Lake Moondarra. Os machados viajavam centenas de quilômetros por rotas de troca. Um conjunto de 60 lâminas enterrado perto de Boulia mostra que ferramentas eram feitas também para trocar.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Universidade James Cook, machados de Lake Moondarra",
+     "url": "https://researchonline.jcu.edu.au/1255/"
+    },
+    {
+     "titulo": "NITV, conjunto de ferramentas de Boulia",
+     "url": "https://www.sbs.com.au/nitv/article/we-found-a-cache-of-rare-aboriginal-artefacts-telling-a-story-of-trade-and-ingenuity/14qrrkxbq"
+    }
+   ]
+  },
+  "au-lago-eyre": {
+   "texto": "Em volta do lago Eyre e dos rios que só correm de vez em quando, viviam povos como os Dieri e os Mithaka. Pedreiras enormes de pedras de moer mostram a importância do pão de sementes e das trocas. Relatos posteriores falam de longas viagens a pé para buscar ocre vermelho, usado em cerimônias.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Antiquity, paisagem arqueológica Mithaka",
+     "url": "https://www.cambridge.org/core/journals/antiquity/article/hidden-in-plain-sight-the-archaeological-landscape-of-mithaka-country-southwest-queensland/9661E7F90EB7ED535012484DC35FB01A"
+    },
+    {
+     "titulo": "South Australian Museum, Dieri",
+     "url": "https://www.samuseum.sa.gov.au/collection/archives/language_groups/dieri"
+    }
+   ]
+  },
+  "au-adelaide": {
+   "texto": "Nas planícies de Adelaide e nas penínsulas próximas, os Kaurna e vizinhos pescavam no litoral no verão e iam para as serras no inverno. Usavam mantos de pele, redes e fogo controlado para renovar o capim. Os detalhes vêm de registros do século XIX e da memória dos descendentes.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "SA History Hub, povo Kaurna",
+     "url": "https://sahistoryhub.history.sa.gov.au/subject/kaurna-people/"
+    },
+    {
+     "titulo": "AIATSIS, manto de pele de gambá",
+     "url": "https://aiatsis.gov.au/explore/possum-skin-cloak"
+    }
+   ]
+  },
+  "au-nullarbor": {
+   "texto": "Na planície seca de Nullarbor não há rios, e a água vinha de poças e cavernas. A caverna Koonalda, em terra Mirning, guarda sulcos de dedos nas paredes e minas de sílex muito mais antigas que este século. Sobre a vida cotidiana neste século há pouquíssima evidência direta.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "World Archaeology, caverna Koonalda",
+     "url": "https://the-past.com/world-archaeology/133/feature/koonalda-cave-a-place-of-ancient-engravings-and-flint-mining/"
+    }
+   ]
+  },
+  "au-deserto-ocidental": {
+   "texto": "No Deserto Ocidental, pequenas famílias falavam línguas aparentadas e percorriam enormes distâncias entre poços e nascentes. Comiam sementes moídas, frutas, lagartos e cangurus, e sabiam de cor o caminho da água. A lei do Tjukurpa, contada em cantos, pinturas e lugares como Uluru, ensinava a cuidar da terra e das pessoas.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Governo da Austrália, Uluru-Kata Tjuta",
+     "url": "https://www.dcceew.gov.au/parks-heritage/heritage/places/world/uluru"
+    },
+    {
+     "titulo": "Governo da Austrália, águas do deserto",
+     "url": "https://www.agriculture.gov.au/sites/default/files/documents/waters-australian-deserts.pdf"
+    },
+    {
+     "titulo": "Universidade da Austrália Ocidental, arte rupestre no deserto",
+     "url": "https://uwa.edu.au/news/article/2024/july/rock-art-connects-desert-communities-to-country"
+    }
+   ]
+  },
+  "au-central": {
+   "texto": "No centro da Austrália, povos como os Arrernte e os Warlpiri viviam entre serras, leitos de rio secos e nascentes. Escavações mostram mais acampamentos e mais pedras de moer sementes no último milênio. Grandes cerimônias reuniam gente de longe quando havia chuva e comida.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "ANU Press, arqueologia da Austrália Central",
+     "url": "https://press-files.anu.edu.au/downloads/press/n10414/pdf/ch08.pdf"
+    }
+   ]
+  },
+  "au-noongar": {
+   "texto": "No sudoeste da Austrália, os Noongar dividiam o ano em seis estações, que diziam quando pescar, caçar, colher raízes ou queimar o mato aos poucos. No frio usavam mantos de pele de canguru, chamados booka. O calendário é conhecido pela tradição viva e por registros posteriores.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Bureau of Meteorology, calendário Nyoongar",
+     "url": "https://www.bom.gov.au/resources/indigenous-weather-knowledge/indigenous-seasonal-calendars/nyoongar-calendar"
+    }
+   ]
+  },
+  "au-shark-bay": {
+   "texto": "Entre a baía de Shark e o rio Gascoyne, os Malgana, os Nhanda e vizinhos comiam peixes, mariscos, tartarugas e dugongos no litoral, como mostram os sambaquis. Em 1712 o navio holandês Zuytdorp naufragou nesta costa, e a tradição Malgana guardou a memória dos sobreviventes.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Shark Bay World Heritage, herança aborígene",
+     "url": "https://www.sharkbay.org/culture-history/aboriginal-heritage/"
+    },
+    {
+     "titulo": "Western Australian Museum, cabanas da Terra de Eendracht",
+     "url": "https://museum.wa.gov.au/fc/aos/sk"
+    }
+   ]
+  },
+  "au-pilbara": {
+   "texto": "No Pilbara, os povos viviam entre costa, rios sazonais e serras vermelhas. Em Murujuga, na península Burrup, há mais de 1 milhão de gravuras em pedra feitas ao longo de milênios, com animais, pessoas e sinais. As gravuras continuam ligadas à lei e às histórias dos guardiões da região.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Parques da Austrália Ocidental, Murujuga",
+     "url": "https://exploreparks.dbca.wa.gov.au/park/murujuga"
+    },
+    {
+     "titulo": "UNESCO, decisão sobre Murujuga",
+     "url": "https://whc.unesco.org/en/decisions/?id_decision=8947"
+    }
+   ]
+  },
+  "au-kimberley": {
+   "texto": "No Kimberley, povos do litoral pescavam com balsas de madeira e armadilhas de maré, e os do interior viviam junto a rios e gargantas. No norte, os Worrora, Ngarinyin e Wunambal cuidavam das pinturas Wanjina, seres da chuva e das nuvens. Repintar as figuras fazia parte do dever com a terra; as datações ligam este estilo aos últimos milhares de anos.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Datação de pinturas do Kimberley (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7002160"
+    }
+   ]
+  },
+  "au-arnhem": {
+   "texto": "Na costa da Terra de Arnhem, os Yolngu, os Maung e vizinhos pescavam, caçavam tartarugas e pintavam em casca e rocha. Marinheiros de Makassar vinham todo ano secar pepino-do-mar para vender à China e deixaram fornos, cacos de cerâmica e tamarindeiros. Os Yolngu desenharam em pedra seus barcos e casas.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "ANU, datação de barcos asiáticos pintados em Djulirri",
+     "url": "https://researchportalplus.anu.edu.au/en/publications/a-minimum-age-for-early-depictions-of-southeast-asian-praus-in-th/"
+    },
+    {
+     "titulo": "Governo da Austrália, sítio de Wurrwurrwuy",
+     "url": "https://www.agriculture.gov.au/sites/default/files/documents/wurrwurrwuy.pdf"
+    }
+   ]
+  },
+  "au-kakadu": {
+   "texto": "Nos paredões e várzeas da região de Kakadu e do planalto de Arnhem, os povos mudavam de acampamento conforme as cheias. Pinturas em abrigos mostram peixes em estilo raio X, com espinha e órgãos. Comiam-se peixes, gansos, inhames e nenúfares, e pintar também era ensinar.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Parks Australia, arte rupestre de Kakadu",
+     "url": "https://parksaustralia.gov.au/kakadu/do/rock-art"
+    }
+   ]
+  },
+  "au-daly": {
+   "texto": "Entre Darwin, o rio Daly e o rio Victoria, os povos viviam de pesca, inhames, lírios e caça. Em terra Wardaman, o abrigo de Yiwarlarlay tem as figuras dos Irmãos Relâmpago, ligados às chuvas. As escavações indicam que este conjunto de pinturas é dos últimos séculos. Em outras partes da região há pouca pesquisa publicada.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Antiquity, Irmãos Relâmpago e datação",
+     "url": "https://resolve.cambridge.org/core/journals/antiquity/article/of-lightning-brothers-and-white-cockatoos-dating-the-antiquity-of-signifying-systems-in-the-northern-territory-australia/76AF39DF6DF1B2334E72840AD349EE68"
+    }
+   ]
+  },
+  "maori": {
+   "texto": "Os maoris viviam em tribos com aldeias fortificadas, roças de kūmara e grandes canoas de guerra. James Cook deu a volta nas ilhas em 1769 e 1770, com o tradutor taitiano Tupaia. No fim do século chegaram caçadores de focas e baleeiros, com ferro, batatas e doenças.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Te Ara, escavação de Kohika",
+     "url": "https://teara.govt.nz/en/photograph/14284/kohika-excavation-site"
+    },
+    {
+     "titulo": "Te Ara, plantas da Polinésia",
+     "url": "https://teara.govt.nz/en/nga-tupu-mai-i-hawaiki-plants-from-polynesia/print"
+    },
+    {
+     "titulo": "LEARNZ, vestígios de pā",
+     "url": "https://www.learnz.org.nz/otumoetai251/archaeological-remains-of-pa"
+    }
+   ]
+  },
+  "tonga": {
+   "texto": "Em Tonga, chefes sagrados e chefes políticos dividiam o poder, e os mortos ilustres eram enterrados em tumbas de pedra. Cook passou ali na década de 1770 e foi recebido com danças, inhames e porcos. Uma longa guerra civil começou em 1799. Samoa e Fiji tinham seus próprios governos.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "ANU, tumbas langi de Lapaha",
+     "url": "https://openresearch-repository.anu.edu.au/items/19d8aae3-f0a4-4c72-8b28-c03f6c1d1a75"
+    },
+    {
+     "titulo": "ANU, memória social e tumbas reais de Lapaha",
+     "url": "https://researchportalplus.anu.edu.au/en/publications/social-memory-and-the-langi-royal-tombs-of-lapaha-tonga/"
+    }
+   ]
+  },
+  "papuas": {
+   "texto": "Na Nova Guiné, centenas de povos plantavam taro, inhame e banana e criavam porcos. Nas terras altas, a batata-doce, chegada havia pouco, permitiu colheitas em lugares mais frios e mais porcos para as festas. Aldeias trocavam conchas, machados de pedra e penas, e quase não havia contato com europeus.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "ANU, agricultura nas terras altas da Nova Guiné",
+     "url": "https://openresearch-repository.anu.edu.au/items/09f068f5-37bf-493b-a2ef-9aef45fef04c"
+    }
+   ]
+  },
+  "madagascar": {
+   "texto": "Nas terras altas, o rei Andrianampoinimerina, a partir da década de 1780, uniu os Merina desde a colina fortificada de Ambohimanga. Outros reinos, como os Sakalava do oeste e os Betsimisaraka do leste, controlavam portos. Arroz, gado zebu e túmulos familiares estavam no centro da vida.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO, Ambohimanga",
+     "url": "https://whc.unesco.org/ES/list/950"
+    },
+    {
+     "titulo": "Museu Metropolitano, Ambohimanga",
+     "url": "https://www.metmuseum.org/fr/perspectives/ambohimanga"
+    }
+   ]
+  },
+  "congo": {
+   "texto": "O reino do Congo tinha se reunido em 1709, em parte pela ação de grupos cristãos como o da profetisa Beatriz Kimpa Vita, queimada em 1706. O rei reinava, mas chefes de província mandavam de fato. Portos ao norte e Luanda enviavam mais cativos para as Américas do que quase qualquer outra região.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO, Mbanza Kongo",
+     "url": "https://whc.unesco.org/en/list/1511"
+    },
+    {
+     "titulo": "Museu Metropolitano, crucifixo do Congo",
+     "url": "https://www.metmuseum.org/art/collection/search/632122"
+    },
+    {
+     "titulo": "Ciência e Saúde Coletiva, tráfico de africanos para o Brasil",
+     "url": "https://www.scielo.br/j/csc/a/xS9Qj3ZsRN7ysbD5SJnfNHB/?lang=en"
+    }
+   ]
+  },
+  "lunda-luba": {
+   "texto": "Os Lunda formaram um grande Estado, e parentes do rei fundaram reinos como o de Kazembe. Os Luba usavam a lukasa, prancha com contas e conchas que ajudava especialistas a lembrar reis, lugares e leis. Mandioca e milho, vindos das Américas, já eram plantados.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Smarthistory, lukasa dos Luba",
+     "url": "https://smarthistory.org/lukasa-memory-board-luba-peoples"
+    },
+    {
+     "titulo": "Wikipedia, império Lunda",
+     "url": "https://en.wikipedia.org/wiki/Lunda_Kingdom"
+    }
+   ]
+  },
+  "lozi": {
+   "texto": "Os Lozi viviam na planície do alto Zambeze, que se enche de água todo ano. Mudavam-se de canoa para terras altas na cheia e voltavam com a vazante para plantar e criar gado. O rei tinha o título de litunga; muito do que se sabe vem da tradição oral.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia, povo Lozi",
+     "url": "https://en.wikipedia.org/wiki/Lozi_people"
+    }
+   ]
+  },
+  "kuba": {
+   "texto": "Entre rios da floresta do sul do Congo, o reino Kuba tinha rei, conselho e artistas da corte. Tecidos de ráfia bordados, máscaras e copos de madeira mostravam posição social. As estátuas de reis chamadas ndop começaram a ser feitas neste século, com símbolos de cada governante.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Museu Metropolitano, reino Kuba",
+     "url": "https://www.metmuseum.org/en/essays/kingdoms-of-the-savanna-the-kuba-kingdom"
+    }
+   ]
+  },
+  "mocambique": {
+   "texto": "A Ilha de Moçambique era a capital portuguesa da costa, com fortaleza, igrejas e moradores africanos, indianos e portugueses. Ouro, marfim e, cada vez mais, pessoas escravizadas saíam pelos portos, e muitos foram para ilhas francesas e para o Brasil. No interior do Zambeze mandavam donos de terras com exércitos próprios.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO, Ilha de Moçambique",
+     "url": "https://whc.unesco.org/ES/list/599"
+    },
+    {
+     "titulo": "Wikipedia, Forte Jesus",
+     "url": "https://en.wikipedia.org/wiki/Fort_Jesus"
+    }
+   ]
+  },
+  "zanzibar": {
+   "texto": "Zanzibar e a costa suaíli estavam sob influência de Omã depois da tomada do Forte Jesus, em Mombaça, em 1698. Os moradores falavam suaíli, eram muçulmanos e viviam de pesca, coco, arroz e comércio. A cidade de pedra famosa e as fazendas de cravo cresceriam mais tarde.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Archaeology, escavação em Zanzibar",
+     "url": "https://archaeology.org/news/2017/08/11/170811-zanzibar-colonial-excavation"
+    },
+    {
+     "titulo": "Wikipedia, Forte Jesus",
+     "url": "https://en.wikipedia.org/wiki/Fort_Jesus"
+    },
+    {
+     "titulo": "National Geographic Education, o povo da costa",
+     "url": "https://education.nationalgeographic.org/resource/people-coast/"
+    }
+   ]
+  },
+  "grandes-lagos": {
+   "texto": "Na região dos Grandes Lagos, Buganda cresceu às custas dos vizinhos, com um rei chamado kabaka e chefes nomeados. A banana era a base da comida, e batia-se casca de árvore para fazer tecido. Ruanda, Burundi e Bunyoro também tinham reis, tambores sagrados e muito gado; os túmulos reais guardavam a memória.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO, tumbas dos reis de Buganda",
+     "url": "https://whc.unesco.org/ES/list/1022"
+    },
+    {
+     "titulo": "Museu Metropolitano, tumbas de Buganda",
+     "url": "https://www.metmuseum.org/pt/perspectives/tombs-buganda-kings"
+    }
+   ]
+  },
+  "cabo": {
+   "texto": "A colônia holandesa do Cabo, fundada em 1652, avançou sobre terras dos Khoikhoi, criadores de gado, e dos San, caçadores e coletores. A varíola de 1713 matou grande parte dos Khoikhoi. Escravizados vindos da Índia, da Indonésia, de Madagascar e de Moçambique faziam o trabalho; escavações no alojamento da companhia mostram parte de sua vida.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Museus Iziko, moradores do Slave Lodge",
+     "url": "https://slavery.iziko.org.za/inhabitantsofthelodge/"
+    },
+    {
+     "titulo": "EBSCO, colonização holandesa do sul da África",
+     "url": "https://ebsco.com/research-starters/history/dutch-colonization-southern-africa"
+    }
+   ]
+  },
+  "nguni": {
+   "texto": "Povos nguni, como Xhosa e os antepassados dos Zulu, viviam em aldeias de casas em forma de colmeia em volta do curral. O gado pagava casamentos e honrava antepassados, e milho e sorgo davam papa e cerveja. Os Zulu ainda eram um pequeno grupo neste século. A partir de 1779, os Xhosa lutaram contra colonos do Cabo.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Maggs, Mgoduyanuka e aldeias nguni",
+     "url": "https://emandulo.apc.uct.ac.za/collection/FHYA%20Depot/Journals_newspapers_and_magazines/Maggs_1982_Mgoduyanuka_terminal_iron_age_settlement.pdf"
+    }
+   ]
+  },
+  "rozwi": {
+   "texto": "Os Rozwi governavam boa parte do planalto do atual Zimbábue, com o título de changamire. Usavam centros com muros de pedra decorados, como Danangombe, e recebiam gado e marfim como tributo. No fim do século, secas e disputas internas começaram a enfraquecer o reino.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "African History Extra, reino Rozvi",
+     "url": "https://www.africanhistoryextra.com/p/a-history-of-the-rozvi-kingdom-1680"
+    },
+    {
+     "titulo": "Historical Archaeology, estado Rozvi",
+     "url": "https://link.springer.com/article/10.1007/s41636-020-00259-z"
+    },
+    {
+     "titulo": "Universidade de Pretória, estudo sobre os Rozvi",
+     "url": "https://repository.up.ac.za/items/473bfd74-de64-46dd-96fe-9100433345a8"
+    }
+   ]
+  },
+  "delagoa": {
+   "texto": "A baía de Delagoa, onde hoje fica Maputo, era disputada por holandeses, austríacos e portugueses. Chefes tsonga controlavam o marfim que vinha do interior e o trocavam por contas, panos e latão. Milho, sorgo, peixe e gado alimentavam as aldeias.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Maggs, Mgoduyanuka e aldeias nguni",
+     "url": "https://emandulo.apc.uct.ac.za/collection/FHYA%20Depot/Journals_newspapers_and_magazines/Maggs_1982_Mgoduyanuka_terminal_iron_age_settlement.pdf"
+    },
+    {
+     "titulo": "UNESCO, Ilha de Moçambique",
+     "url": "https://whc.unesco.org/ES/list/599"
+    }
+   ]
+  },
+  "etiopia": {
+   "texto": "Gondar continuou capital, e a imperatriz Mentewab mandou construir palácios e igrejas em meados do século. A partir de 1769, chefes de província passaram a controlar imperadores fracos. O escocês James Bruce descreveu a corte, os banquetes e as pinturas. A vida seguia com teff, jejuns e festas da igreja.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO, Fasil Ghebbi, Gondar",
+     "url": "https://whc.unesco.org/ES/list/19"
+    },
+    {
+     "titulo": "Wikipedia, Fasil Ghebbi",
+     "url": "https://wikipedia.com/wiki/Fasil_Ghebbi"
+    }
+   ]
+  },
+  "oromo": {
+   "texto": "Os Oromo ocupavam enorme área da atual Etiópia e do norte do Quênia. Muitos grupos mantinham o gadaa, em que homens do mesmo grupo de idade governavam por oito anos. Outros criaram reinos ou serviram na corte de Gondar. Gado, café, cevada e leite faziam parte da vida diária.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO, sistema Gadaa dos Oromo",
+     "url": "https://ich.unesco.org/en/RL/gadaa-system-01164"
+    }
+   ]
+  },
+  "afar": {
+   "texto": "No deserto dos Afar, um novo sultanato de Aussa nasceu na década de 1730, em volta das águas do rio Awash. Pastores criavam camelos e cabras e cortavam sal, usado como dinheiro nas terras altas. Harar, cidade murada, tinha emires, mesquitas, moeda própria e mercado de café.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia, sultanato de Aussa",
+     "url": "https://en.wikipedia.org/wiki/Awsa_Sultanate"
+    },
+    {
+     "titulo": "UNESCO, Harar",
+     "url": "https://whc.unesco.org/en/list/1189"
+    }
+   ]
+  },
+  "funj-darfur": {
+   "texto": "No Sudão, os sultões Funj governavam de Sennar, com cavaleiros, santos muçulmanos e mercadores. Darfur ganhou força e fixou a capital em El Fasher na década de 1790, e Wadai disputava com ele. Caravanas levavam ao Egito camelos, marfim, penas e pessoas escravizadas.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Sudan Archaeological Research Society, Darfur",
+     "url": "https://www.sudarchrs.org.uk/wp-content/uploads/2019/03/SARS_SN15_McGregor_opt.pdf"
+    },
+    {
+     "titulo": "EBSCO, sultanato de Darfur",
+     "url": "https://www.ebsco.com/research-starters/ethnic-and-cultural-studies/darfur-sultanate"
+    },
+    {
+     "titulo": "Wikipedia, Wadai",
+     "url": "https://en.wikipedia.org/wiki/Wadai_Empire"
+    }
+   ]
+  },
+  "hauca-bornu": {
+   "texto": "Kano, Katsina e outras cidades hauçás viviam de tecidos tingidos, couro e comércio pelo deserto, dentro de muralhas de barro. O Bornu perdia poder, e Bagirmi vendia cativos. No fim do século, o pregador fula Usman dan Fodio reunia seguidores e criticava os reis; sua guerra começou só em 1804.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "World History Encyclopedia, terra hauçá",
+     "url": "https://www.worldhistory.org/Hausaland"
+    },
+    {
+     "titulo": "African History Extra, história de Kano",
+     "url": "https://www.africanhistoryextra.com/p/the-complete-history-of-kano-999"
+    },
+    {
+     "titulo": "Wikipedia, sultanato de Bagirmi",
+     "url": "https://en.wikipedia.org/wiki/Sultanate_of_Bagirmi"
+    }
+   ]
+  },
+  "tuaregues": {
+   "texto": "No maciço de Aïr, tuaregues criavam camelos e guiavam caravanas de sal, tâmaras e grãos. Agadez, cidade de casas de barro com uma mesquita de torre alta cheia de estacas, tinha um sultão escolhido pelas tribos. Homens usavam véu azul, e as mulheres tinham bastante liberdade e posse de tendas.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO, Agadez",
+     "url": "https://whc.unesco.org/en/list/1268/"
+    }
+   ]
+  },
+  "mossi-songhai": {
+   "texto": "Os reinos Mossi, com chefes cavaleiros, governavam aldeias de milhete e sorgo; Ouagadougou e Yatenga eram os mais fortes. No Níger, os Songhai já não tinham império desde 1591, apenas pequenos Estados e aldeias. Tuaregues dominaram Timbuktu e Gao durante boa parte do século.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Universalis, reino de Ouagadougou",
+     "url": "https://www.universalis.fr/encyclopedie/royaume-de-ouagadougou/"
+    },
+    {
+     "titulo": "Encyclopedia.com, Mossi",
+     "url": "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/mossi"
+    },
+    {
+     "titulo": "UNESCO, Tumba dos Askia",
+     "url": "https://whc.unesco.org/ES/list/1139"
+    }
+   ]
+  },
+  "bambara": {
+   "texto": "Os reinos bamanas de Segu e Kaarta cresceram no médio Níger. Mamari Biton Coulibaly formou em Segu um exército de jovens e cativos, e Ngolo Diarra ampliou o reino depois dele. Agricultores de milhete faziam máscaras e estátuas para sociedades de iniciação, e mercadores muçulmanos viviam em cidades próprias.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Museu Metropolitano, estado bamana de Segu",
+     "url": "https://www.metmuseum.org/en/essays/the-bamana-segou-state"
+    }
+   ]
+  },
+  "kong": {
+   "texto": "Kong, no norte da atual Costa do Marfim, foi fundada por volta de 1710 pelo chefe Seku Watara. A cidade era centro de mercadores diúlas, muçulmanos que levavam noz-de-cola, ouro e tecidos pela savana. Tinha escolas do Alcorão e mesquitas de barro, em meio a aldeias de outras religiões.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia, império de Kong",
+     "url": "https://en.wikipedia.org/wiki/Kong_Empire"
+    }
+   ]
+  },
+  "oyo": {
+   "texto": "Oyó chegou ao seu auge, com cavalaria, tributos do Daomé e controle de rotas até a costa, mas crises entre o rei e seus nobres o enfraqueceram perto do fim do século. Outras cidades iorubás, como Ifé e Ijebu, tinham reis próprios. Muitos iorubás escravizados levariam seus orixás ao Brasil e a Cuba.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "tDAR, o império de Oyó",
+     "url": "https://core.tdar.org/document/498024/the-oyo-empire-ca-15701840-the-art-of-being-a-compositional-state"
+    },
+    {
+     "titulo": "Wikipedia, reino de Ijebu",
+     "url": "https://en.wikipedia.org/wiki/Ijebu_Kingdom"
+    }
+   ]
+  },
+  "delta-niger": {
+   "texto": "No delta do Níger, cidades ijó e efik, como Bonny e Calabar, controlavam a entrada dos navios e venderam grande número de cativos, muitos deles igbos. Pescava-se, fazia-se sal e trocavam-se inhames com o interior. A noroeste, o reino do Benin ainda tinha oba, palácio e arte em latão e marfim.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Archaeology, as raízes de um reino africano",
+     "url": "https://archaeology.org/issues/july-august-2024/letters-from/a-west-african-kingdoms-roots/"
+    },
+    {
+     "titulo": "UNESCO, fortes e castelos de Gana",
+     "url": "https://whc.unesco.org/ES/list/34"
+    }
+   ]
+  },
+  "guine-espanhola": {
+   "texto": "A Espanha recebeu de Portugal em 1778 as ilhas de Fernando Pó e Ano Bom, mas quase não as ocupou. Em Fernando Pó, atual Bioko, os Bubi viviam em aldeias, plantavam inhame e evitavam os navios de escravizadores. No continente, povos fang, benga e outros eram independentes.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "UNESCO, fortes e castelos de Gana",
+     "url": "https://whc.unesco.org/ES/list/34"
+    }
+   ]
+  },
+  "senegambia": {
+   "texto": "Reinos wolof como Kayor e Waalo viviam entre guerras, comércio de goma e tráfico de pessoas. Em Futa Toro, uma revolução muçulmana criou em 1776 um governo de religiosos que barrou a venda de muçulmanos. Franceses e mulheres comerciantes africanas, as signares, davam vida a Saint-Louis e Gorée; portugueses ficavam em Bissau e Cacheu.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "World History Encyclopedia, império Wolof",
+     "url": "https://www.worldhistory.org/Wolof_Empire/"
+    }
+   ]
+  },
+  "marrocos": {
+   "texto": "A dinastia alauita governava o Marrocos. Depois da morte de Ismail, em 1727, vieram anos de guerra entre herdeiros, até que Mohammed III restaurou a ordem e fundou o porto de Essaouira na década de 1760. Cidades de muralhas ocre, aldeias berberes, cuscuz, chá e festas de santos marcavam o país.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "History Hit, tumbas saadianas",
+     "url": "https://www.historyhit.com/locations/the-saadian-tombs/"
+    }
+   ]
+  },
+  "magrebe": {
+   "texto": "Argel, Túnis e Trípoli eram parte do Império Otomano, mas tinham governantes próprios. Corsários capturavam navios e pediam resgate por prisioneiros, enquanto cativos cristãos trabalhavam nas cidades. No interior, tribos árabes e berberes criavam ovelhas e plantavam trigo, oliveiras e tâmaras.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "EBSCO, domínio otomano no Magrebe",
+     "url": "https://ebsco.com/research-starters/history/ottoman-suzerainty"
+    },
+    {
+     "titulo": "Cambridge, cativeiro em Argel e Túnis",
+     "url": "https://cambridge.org/core/books/consuls-and-captives/captivity-and-diplomacy-in-algiers-and-tunis/F700B73C093EFE84187B3368C45F272B"
+    }
+   ]
+  },
+  "guanches": {
+   "texto": "Neste século não havia mais um povo Guanche separado. Desde a conquista, terminada em 1496, os descendentes se misturaram aos colonos, e o DNA dos canários ainda mostra essa origem. As ilhas exportavam vinho e mandavam famílias para a América, e viajantes levavam múmias para coleções europeias.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "DNA antigo das Canárias (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6426200"
+    }
+   ]
+  },
+  "negede": {
+   "texto": "No centro da Arábia, cidades de oásis como Diriyah tinham casas de barro, palmeirais e poços. Por volta de 1744, o pregador Muhammad ibn Abd al-Wahhab se aliou à família Saud, e os dois criaram um Estado com regras religiosas rígidas. Beduínos seguiam com camelos, poesia e tâmaras.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO, Diriyah",
+     "url": "https://whc.unesco.org/en/list/1329/lother=ja"
+    }
+   ]
+  },
+  "iemen": {
+   "texto": "Imãs zaiditas governavam as montanhas do Iêmen, com terraços de café, casas altas e mercados de prata e tecidos. Moca enriqueceu vendendo café, mas perdeu espaço quando holandeses e franceses passaram a plantá-lo em suas colônias. Shibam e outras cidades do leste mantinham torres de barro.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "JSTOR Daily, o café de Moca",
+     "url": "https://daily.jstor.org/why-coffee-is-sometimes-called-mocha/"
+    },
+    {
+     "titulo": "Project MUSE, o porto de Moca",
+     "url": "https://muse.jhu.edu/book/11357"
+    },
+    {
+     "titulo": "UNESCO, Shibam",
+     "url": "https://whc.unesco.org/es/list/192"
+    }
+   ]
+  },
+  "oma": {
+   "texto": "Omã vivia do mar e de tâmaras regadas por canais antigos, os aflaj. Na década de 1740, Ahmad bin Said expulsou tropas persas e fundou a dinastia que reina até hoje. Mascate negociava com Índia e África, e muitos moradores seguiam o ramo ibadita do islã.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO, sítios de Omã",
+     "url": "https://whc.unesco.org/en/statesparties/OM"
+    },
+    {
+     "titulo": "Archaeology, escavação em Zanzibar",
+     "url": "https://archaeology.org/news/2017/08/11/170811-zanzibar-colonial-excavation"
+    }
+   ]
+  },
+  "persia": {
+   "texto": "Em 1722, afegãos tomaram Isfahan e acabaram com o poder safávida. Nader Shah reuniu o país e saqueou Délhi em 1739, e Karim Khan Zand trouxe anos de paz a Shiraz, com bazar e jardins. No fim do século, os Qajar venceram e fizeram de Teerã a capital.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Museu Metropolitano, xá Abás e as artes de Isfahan",
+     "url": "https://www.metmuseum.org/essays/shah-cabbas-and-the-arts-of-isfahan"
+    },
+    {
+     "titulo": "Wikipedia, dinastia Zand",
+     "url": "https://en.wikipedia.org/wiki/Zand_dynasty"
+    }
+   ]
+  },
+  "afeganistao": {
+   "texto": "Em 1747, Ahmad Shah Durrani uniu tribos pashtuns em Kandahar e criou um império que ia do leste da Pérsia ao norte da Índia. Pashtuns, tadjiques, hazaras e uzbeques viviam de trigo, frutas, ovelhas e caravanas. Assembleias de tribo, hospitalidade e honra guiavam a vida social.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia, império Durrani",
+     "url": "https://en.wikipedia.org/wiki/Durrani_Empire"
+    }
+   ]
+  },
+  "asia-central": {
+   "texto": "Khiva, Bukhara e Kokand eram Estados uzbeques com muralhas, escolas religiosas, algodão irrigado e mercados de escravizados. Os cazaques criavam cavalos nas estepes; depois dos ataques jungares da década de 1720, alguns chefes aceitaram a proteção russa. Tendas de feltro, tapetes e poetas cantores eram comuns.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO, Khiva",
+     "url": "https://whc.unesco.org/en/list/543/"
+    },
+    {
+     "titulo": "UNESCO, Bukhara",
+     "url": "https://whc.unesco.org/ES/list/602"
+    },
+    {
+     "titulo": "UNESCO Rotas da Seda, mausoléu de Yasawi",
+     "url": "https://en.unesco.org/silkroad/silk-road-themes/world-heritage-sites/mausoleum-khoja-ahmed-yasawi"
+    }
+   ]
+  },
+  "sikhs": {
+   "texto": "No Punjab, doze grupos guerreiros sikhs, os misls, dividiam terras e se juntavam contra invasores afegãos. O centro da fé era Amritsar, onde o templo foi destruído e reconstruído na década de 1760. Todos comiam juntos na cozinha comunitária, sem distinção de casta. Em 1799, Ranjit Singh tomou Lahore.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia, confederação sikh",
+     "url": "https://en.wikipedia.org/wiki/Sikh_Confederacy"
+    },
+    {
+     "titulo": "Wikipedia, império Durrani",
+     "url": "https://en.wikipedia.org/wiki/Durrani_Empire"
+    }
+   ]
+  },
+  "sindh": {
+   "texto": "No vale do baixo Indo, os Kalhora governaram até 1783, abriram canais e deixaram túmulos com azulejos em Khudabad; depois vieram os Talpur. O poeta sufi Shah Abdul Latif escreveu versos ainda cantados. Bahawalpur, mais ao norte, nasceu como principado próprio. Trigo, peixe de rio e camelos sustentavam a região.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia, dinastia Kalhora",
+     "url": "https://en.wikipedia.org/wiki/Kalhora_dynasty"
+    }
+   ]
+  },
+  "rajputes": {
+   "texto": "Os principados rajputes, livres do controle mogol, pagavam muitas vezes tributo aos maratas. Em 1727, Jai Singh fundou Jaipur, cidade planejada com ruas largas e observatório de astronomia. Fortes, palácios pintados, poços em degraus e canções sobre heróis faziam parte da cultura.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO, fortes do Rajastão",
+     "url": "https://whc.unesco.org/ES/list/247"
+    },
+    {
+     "titulo": "UNESCO, paisagens militares maratas",
+     "url": "https://whc.unesco.org/ES/list/1739"
+    }
+   ]
+  },
+  "oudh": {
+   "texto": "Oudh, no vale do Ganges, foi governado por nababos xiitas de origem persa. Faizabad e depois Lucknow, capital a partir de 1775, ficaram famosas por música, dança, bordado e cozinha refinada. Em 1784, durante uma fome, começou a obra do grande Imambara, que deu trabalho a muitos pobres.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia, Oudh",
+     "url": "https://en.wikipedia.org/wiki/Oudh_State"
+    }
+   ]
+  },
+  "bengala": {
+   "texto": "Bengala, no leste, era rica em arroz e tecidos. Depois da batalha de Plassey, em 1757, a Companhia Inglesa das Índias Orientais passou a mandar. A fome de 1769 e 1770, agravada por impostos e estoques mal cuidados, matou milhões; a estimativa antiga de dez milhões é discutida.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia, fome de Bengala de 1770",
+     "url": "https://en.wikipedia.org/wiki/Great_Bengal_famine_of_1770"
+    },
+    {
+     "titulo": "Wikipedia, sultanato de Bengala",
+     "url": "https://en.wikipedia.org/wiki/Bengal_Sultanate"
+    }
+   ]
+  },
+  "india-central": {
+   "texto": "Em Bundelkhand, no centro da Índia, chefes bundelas governavam de fortes e palácios como os de Orchha e Datia. Chhatrasal lutou contra os mogóis e se aliou aos maratas nas primeiras décadas do século. Aldeias plantavam trigo e lentilhas e guardavam água em lagos artificiais.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO, paisagens militares maratas",
+     "url": "https://whc.unesco.org/ES/list/1739"
+    },
+    {
+     "titulo": "UNESCO, fortes do Rajastão",
+     "url": "https://whc.unesco.org/ES/list/247"
+    }
+   ]
+  },
+  "nepal": {
+   "texto": "No vale de Katmandu, três reinos Malla construíam templos e praças de madeira e tijolo e faziam grandes festas com carros. Em 1768 e 1769, o rei de Gorkha, Prithvi Narayan Shah, conquistou o vale e começou a unir o Nepal. Hinduísmo e budismo conviviam nas mesmas ruas.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia, unificação do Nepal",
+     "url": "https://en.wikipedia.org/wiki/Unification_of_Nepal"
+    }
+   ]
+  },
+  "butao": {
+   "texto": "O Butão tinha governo dividido entre um chefe religioso e um chefe civil. Os dzongs, fortalezas de paredes brancas, eram mosteiro, depósito e sede do governo. Famílias cultivavam arroz vermelho e trigo-sarraceno, criavam iaques e iam a festivais de danças com máscaras.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO, dzongs do Butão",
+     "url": "https://whc.unesco.org/en/tentativelists/5695"
+    }
+   ]
+  },
+  "hyderabad": {
+   "texto": "Em 1724, o governador mogol do Decão se tornou independente na prática, com o título de Nizam. Hyderabad reunia muçulmanos, hindus de língua telugu, soldados estrangeiros e banqueiros, com cozinha de arroz e carnes muito temperada. A faixa costeira dos Circars passou à companhia inglesa na década de 1760.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia, Hyderabad",
+     "url": "https://en.wikipedia.org/wiki/Hyderabad_State"
+    },
+    {
+     "titulo": "UNESCO, monumentos dos sultanatos do Decão",
+     "url": "https://whc.unesco.org/fr/listesindicatives/5887"
+    },
+    {
+     "titulo": "Wikipedia, guerras carnáticas",
+     "url": "https://en.wikipedia.org/wiki/Carnatic_wars"
+    }
+   ]
+  },
+  "mysore": {
+   "texto": "No sul, Haidar Ali e seu filho Tipu Sultan tomaram o poder em Mysore e fizeram quatro guerras contra os ingleses, com foguetes de tubo de ferro. Tipu morreu em 1799, na queda de Srirangapatna. Seda, arroz e sândalo eram riquezas locais; Gooty e Kanara passaram por mãos maratas e de Mysore.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia, reino de Mysore",
+     "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mysore"
+    },
+    {
+     "titulo": "Wikipedia, guerras anglo-mysore",
+     "url": "https://en.wikipedia.org/wiki/Anglo-Mysore_Wars"
+    }
+   ]
+  },
+  "carnatico": {
+   "texto": "Na costa sudeste, o nababo do Carnático virou peça da disputa entre franceses de Pondicherry e ingleses de Madras, que venceram. Tecelões de aldeia faziam algodões pintados vendidos no mundo inteiro. Templos hindus eram centro de festas, música e dança, em língua tâmil.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia, guerras carnáticas",
+     "url": "https://en.wikipedia.org/wiki/Carnatic_wars"
+    },
+    {
+     "titulo": "Wikipedia, dinastia Nayak de Madurai",
+     "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+    }
+   ]
+  },
+  "malabar": {
+   "texto": "Na costa do Malabar, casas entre coqueiros, arrozais e pimenteiras formavam pequenos reinos. Marthanda Varma fortaleceu Travancore a partir de 1729 e derrotou os holandeses em Colachel, em 1741. Hindus, cristãos antigos, muçulmanos e judeus conviviam em Cochim, com família pela linha da mãe em alguns grupos.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia, Travancore",
+     "url": "https://en.wikipedia.org/wiki/Travancore"
+    },
+    {
+     "titulo": "World History Encyclopedia, Índia portuguesa",
+     "url": "https://www.worldhistory.org/Portuguese_India/"
+    }
+   ]
+  },
+  "goa": {
+   "texto": "Goa era portuguesa desde 1510. Grandes igrejas de laterita e cal guardavam altares dourados feitos por artistas indianos, e a velha capital era abandonada por causa de febres. A maioria falava concani; católicos e hindus dividiam aldeias, com caril de peixe, coco e arroz.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO, igrejas e conventos de Goa",
+     "url": "https://whc.unesco.org/en/list/234"
+    },
+    {
+     "titulo": "World History Encyclopedia, Índia portuguesa",
+     "url": "https://www.worldhistory.org/Portuguese_India/"
+    }
+   ]
+  },
+  "ceilao": {
+   "texto": "Os holandeses controlavam a costa do Sri Lanka e a canela, e em 1796 perderam tudo para os ingleses. No interior, Kandy continuava livre, com reis de origem do sul da Índia desde 1739. A procissão da relíquia do dente do Buda, com elefantes e tambores, unia o reino.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO, Kandy",
+     "url": "https://whc.unesco.org/en/list/450/"
+    }
+   ]
+  },
+  "birmania": {
+   "texto": "Alaungpaya fundou em 1752 a dinastia Konbaung, reuniu a Birmânia e derrotou o reino mon do sul. Seus sucessores destruíram Ayutthaya em 1767, enfrentaram invasões chinesas e conquistaram Arakan entre 1784 e 1785. Arroz, pagodes, teatro de bonecos e escolas de mosteiro faziam parte da vida.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "New World Encyclopedia, dinastia Konbaung",
+     "url": "https://www.newworldencyclopedia.org/entry/konbaung_dynasty"
+    },
+    {
+     "titulo": "UNESCO, Mrauk-U",
+     "url": "https://whc.unesco.org/en/tentativelists/824"
+    }
+   ]
+  },
+  "siao": {
+   "texto": "Em 1767 os birmaneses arrasaram Ayutthaya. O general Taksin expulsou os invasores e reinou em Thonburi, e em 1782 Rama I fundou Bangkok do outro lado do rio, com o Grande Palácio. Casas sobre estacas, mercados em barcos, arroz com peixe e mosteiros marcaram a nova capital, com muitos imigrantes chineses.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO Rotas da Seda, Ayutthaya",
+     "url": "https://en.unesco.org/silkroad/silk-road-themes/world-heritage-sites/historic-city-ayutthaya"
+    },
+    {
+     "titulo": "New World Encyclopedia, dinastia Konbaung",
+     "url": "https://www.newworldencyclopedia.org/entry/konbaung_dynasty"
+    }
+   ]
+  },
+  "laos": {
+   "texto": "Em 1707, Lan Xang se dividiu em Luang Prabang, Vientiane e, pouco depois, Champasak. Os três caíram sob domínio siamês no fim da década de 1770. Arroz glutinoso, casas sobre estacas, tecidos de seda e doações de comida aos monges no começo da manhã eram costumes comuns.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia, Lan Xang",
+     "url": "https://en.wikipedia.org/wiki/Lan_Xang"
+    },
+    {
+     "titulo": "UNESCO, Luang Prabang",
+     "url": "https://whc.unesco.org/en/list/479/.htm"
+    }
+   ]
+  },
+  "camboja": {
+   "texto": "O Camboja perdeu o delta do Mekong para os senhores Nguyễn e viveu entre as pressões do Sião e do Vietnã. A corte ficava em Oudong. A maioria era de camponeses budistas que plantavam arroz e pescavam no grande lago Tonle Sap; muçulmanos cham e chineses viviam nos portos.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Archaeology, a capital Longvek",
+     "url": "https://archaeology.org/news/2016/01/12/160112-cambodia-capital-longvek/"
+    }
+   ]
+  },
+  "vietna": {
+   "texto": "Em 1771, três irmãos de Tây Sơn iniciaram uma revolta de camponeses que derrubou os senhores Nguyễn, os Trịnh e a dinastia Lê. Em 1789, venceram um exército chinês. Hội An ainda recebia navios. Arroz, molho de peixe, culto aos antepassados e festas da lua marcavam as aldeias.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO, Hoi An",
+     "url": "https://whc.unesco.org/ES/list/948"
+    },
+    {
+     "titulo": "Wikipedia, dinastia Lê restaurada",
+     "url": "https://en.wikipedia.org/wiki/Revival_L%C3%AA_dynasty"
+    }
+   ]
+  },
+  "malaios": {
+   "texto": "Johor, Kedah, Perak e Brunei eram sultanatos muçulmanos junto aos rios, com casas sobre estacas, arroz e peixe. Guerreiros e mercadores bugis, vindos de Celebes, ganharam muito poder em Johor. Em 1786, os ingleses abriram um porto em Penang; a Malaca holandesa caiu em suas mãos em 1795.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "OpenStax, sultanato de Malaca",
+     "url": "https://openstax.org/books/world-history-volume-2/pages/2-2-the-malacca-sultanate"
+    },
+    {
+     "titulo": "World History Encyclopedia, Malaca portuguesa",
+     "url": "https://www.worldhistory.org/Portuguese%5FMalacca/"
+    }
+   ]
+  },
+  "indias-holandesas": {
+   "texto": "A companhia holandesa controlava Batávia, as ilhas das especiarias e partes de Java, e muito menos do que o mapa pinta. Em 1740, moradores chineses de Batávia foram massacrados. Os sultões de Java seguiam com batik, gamelão e teatro de sombras. Falida, a companhia acabou na passagem de 1799 para 1800.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Historical Archaeology, ilhas de Banda",
+     "url": "https://link.springer.com/article/10.1007/s41636-023-00396-1"
+    },
+    {
+     "titulo": "Wikipedia, sultanato de Ternate",
+     "url": "https://en.wikipedia.org/wiki/Sultanate_of_Ternate"
+    }
+   ]
+  },
+  "filipinas": {
+   "texto": "A Espanha governava Manila e muitas aldeias católicas das Filipinas, onde padres tinham grande poder. Igrejas de paredes grossas resistiam a terremotos. Os ingleses ocuparam Manila de 1762 a 1764, e Diego e Gabriela Silang lideraram uma revolta em Ilocos. Os sultões de Sulu e Mindanao continuavam livres.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO, igrejas barrocas das Filipinas",
+     "url": "https://whc.unesco.org/en/list/677/.htm"
+    }
+   ]
+  },
+  "coreia": {
+   "texto": "A Coreia viveu um tempo de paz e estudo. O rei Jeongjo mandou construir a fortaleza de Hwaseong, em Suwon, entre 1794 e 1796, com registros detalhados de cada trabalhador e material. Cantos narrativos do pansori, pinturas de cenas do povo, arroz e legumes fermentados faziam parte da vida.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO, academias seowon",
+     "url": "https://whc.unesco.org/en/list/1498/lother=ja"
+    },
+    {
+     "titulo": "UNESCO, fortaleza Hwaseong",
+     "url": "https://whc.unesco.org/en/list/817/lother=ar"
+    }
+   ]
+  },
+  "japao": {
+   "texto": "Sob os Tokugawa, Edo chegou a cerca de um milhão de moradores, com lojas, teatro kabuki e gravuras coloridas em papel. O comércio com europeus seguia só com holandeses em Dejima, e livros sobre medicina ocidental passaram a circular. Uma grande fome na década de 1780 matou muita gente no norte.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "PBS, Japão: linha do tempo de 1600",
+     "url": "https://www.pbs.org/empires/japan/timeline_1600.html"
+    },
+    {
+     "titulo": "Governo do Japão, Dejima",
+     "url": "https://www.mlit.go.jp/tagengo-db/en/R1-00825.html"
+    },
+    {
+     "titulo": "Itinerario, incêndios em Edo e Nagasaki",
+     "url": "https://www.cambridge.org/core/journals/itinerario/article/abs/fires-and-recoveries-witnessed-by-the-dutch-in-edo-and-nagasaki-the-great-fire-of-meireki-in-1657-and-the-great-fire-of-kanbun-in-1663/159DF4BF9A24DA094D6850ECB415277E"
+    }
+   ]
+  },
+  "ainu": {
+   "texto": "Nas Curilas viviam os Ainu, que pescavam, caçavam focas e lontras e moravam em casas meio enterradas no inverno. Russos vindos de Kamchatka cobraram peles ao norte, e japoneses exploraram a pesca ao sul. Em 1789, Ainu de Kunashir e Menashi se revoltaram contra maus-tratos de mercadores e foram mortos.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Smithsonian Magazine, a guerra de Shakushain",
+     "url": "https://www.smithsonianmag.com/history/the-octogenarian-who-took-on-the-shoguns-1307033/"
+    },
+    {
+     "titulo": "Universidade do Oregon, comércio Ainu",
+     "url": "https://glam.uoregon.edu/s/uo-ainu-collections/page/trade-as-a-way-of-life"
+    },
+    {
+     "titulo": "Penn Museum, Kamchatka",
+     "url": "https://www.penn.museum/sites/expedition/exploring-kamchatkas-indigenous-past/"
+    }
+   ]
+  },
+  "hong-kong": {
+   "texto": "A área de Hong Kong fazia parte da China Qing e não tinha nada de separado. Aldeias muradas de lavradores cantoneses e hakkas plantavam arroz, e famílias de barqueiros tanka viviam da pesca e do sal. Perto dali, Cantão era o porto dos navios europeus.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Lumen, sociedade Qing",
+     "url": "https://courses.lumenlearning.com/suny-worldhistory/chapter/27-1-2-society-under-the-qing/"
+    },
+    {
+     "titulo": "LSE, história econômica da China",
+     "url": "https://researchonline.lse.ac.uk/id/eprint/64492"
+    }
+   ]
+  },
+  "sami": {
+   "texto": "Em Finnmark, os Sámi pescavam nos fiordes e criavam renas, levando os rebanhos para o litoral no verão. Em 1751, Noruega e Suécia traçaram a fronteira, e um acordo garantiu aos Sámi o direito de cruzá-la com as renas. Missionários luteranos abriram escolas e combateram a antiga religião.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO, Várjjat Siida",
+     "url": "https://whc.unesco.org/fr/listesindicatives/6881/"
+    },
+    {
+     "titulo": "Sociedade Fino-Úgrica, sítios sámi de Finnmark",
+     "url": "https://www.sgr.fi/sust/sust265/sust265_hansen.pdf"
+    },
+    {
+     "titulo": "Wikipedia, Dinamarca-Noruega",
+     "url": "https://en.wikipedia.org/wiki/Denmark%E2%80%93Norway"
+    }
+   ]
+  },
+  "portugal": {
+   "texto": "No dia 1º de novembro de 1755, terremoto, maremoto e fogo destruíram grande parte de Lisboa e mataram dezenas de milhares de pessoas. O ministro Pombal mandou refazer o centro com ruas retas e prédios com estrutura de madeira contra tremores. O ouro do Brasil pagou palácios, igrejas e o convento de Mafra.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Storicamente, o terremoto de Lisboa",
+     "url": "https://storicamente.org/araujo_1755_lisbon_earthquake"
+    },
+    {
+     "titulo": "Pesquisa FAPESP, o terremoto de 1755",
+     "url": "https://revistapesquisa.fapesp.br/es/el-mal-sobre-la-tierra/"
+    }
+   ]
+  },
+  "espanha": {
+   "texto": "Com os Bourbon, depois de uma guerra de sucessão que acabou em 1714, a Espanha virou um Estado mais centralizado, e a Catalunha perdeu suas leis próprias. Reis reformaram impostos, estradas e o comércio com a América. Touradas, chocolate, romarias e festas populares aparecem nas pinturas do jovem Goya.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "UNESCO, El Escorial",
+     "url": "https://whc.unesco.org/es/list/318"
+    },
+    {
+     "titulo": "Vistas (Smith College), pintura de castas",
+     "url": "https://www.smith.edu/vistas/vistas_web/gallery/detail/casta.htm"
+    }
+   ]
+  },
+  "italia": {
+   "texto": "A Itália seguia dividida entre reinos, ducados e o papa. O rei de Nápoles construiu o palácio de Caserta, e escavações em Herculano, desde 1738, e em Pompeia, desde 1748, espantaram a Europa. Macarrão, polenta de milho, ópera e carnaval eram populares. Em 1796, as tropas de Napoleão mudaram quase todos os governos.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Palácio de Caserta",
+     "url": "https://reggiadicaserta.cultura.gov.it/en/unesco/"
+    },
+    {
+     "titulo": "Encyclopedia.com, guerras da Itália",
+     "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/wars-italy"
+    }
+   ]
+  },
+  "suica": {
+   "texto": "A Suíça era uma liga de 13 cantões, com aliados e terras governadas em comum. Em 1798, os franceses invadiram e criaram a República Helvética, centralizada, que muita gente rejeitou. Queijo, relógios, bordados e fiação de algodão em casa davam trabalho nas aldeias.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Arquivo Federal Suíço, a Confederação antes de 1798",
+     "url": "https://www.bar.admin.ch/en/the-confederation-before-1798"
+    },
+    {
+     "titulo": "Wikipedia, República Helvética",
+     "url": "https://en.wikipedia.org/wiki/Helvetic_Republic"
+    }
+   ]
+  },
+  "paises-baixos": {
+   "texto": "A república holandesa perdeu força para os ingleses, mas ainda tinha bancos, canais e muita gente alfabetizada. Em 1795, com apoio francês, patriotas criaram a República Batava, com igualdade entre religiões. Pão, batata, queijo, café e chá estavam nas mesas.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia, República Batava",
+     "url": "https://en.wikipedia.org/wiki/Batavian_Republic"
+    },
+    {
+     "titulo": "Cânone dos Países Baixos, anel de canais",
+     "url": "https://www.canonvannederland.nl/en/grachtengordel"
+    }
+   ]
+  },
+  "belgica": {
+   "texto": "Os Países Baixos do sul passaram da Espanha à Áustria em 1714 e continuaram católicos, com falantes de flamengo e de francês. Em 1789 houve uma revolta contra as reformas do imperador, e a França anexou a região em 1795. Rendas, cerveja, carvão e cidades de praças enfeitadas marcavam a vida.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO, casa Plantin-Moretus",
+     "url": "https://whc.unesco.org/en/list/1185"
+    }
+   ]
+  },
+  "irlanda": {
+   "texto": "A maioria irlandesa era católica, mas as leis penais limitavam sua terra, sua educação e seus cargos, em favor de uma minoria protestante. A batata virou comida principal dos pobres, e a fome de 1740 e 1741 matou centenas de milhares. Em 1798, uma revolta inspirada na França foi derrotada.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia, leis penais na Irlanda",
+     "url": "https://en.wikipedia.org/wiki/Penal_laws_%28Ireland%29"
+    },
+    {
+     "titulo": "Current Archaeology, cidades da plantação do Ulster",
+     "url": "https://www.archaeology.co.uk/articles/review-society-and-administration-in-the-ulster-plantation-towns-1610-89.htm"
+    }
+   ]
+  },
+  "alemanha": {
+   "texto": "A Alemanha era um conjunto de centenas de Estados dentro do Sacro Império, do rico Hanôver a condados minúsculos. Cidades livres como Hamburgo, Bremen e Lübeck viviam do comércio e guardavam a memória da Liga Hanseática. Em cortes e igrejas soavam obras de Bach, e a batata foi entrando aos poucos na mesa.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Museu Histórico Alemão, história da batata",
+     "url": "https://www.dhm.de/journal/en/post/a-brief-history-of-the-potato-from-the-highlands-of-peru-to-the-dining-tables-of-prussia"
+    },
+    {
+     "titulo": "Wikipedia, Liga Hanseática",
+     "url": "https://en.wikipedia.org/wiki/Hanseatic_League"
+    },
+    {
+     "titulo": "Vala comum de Lützen (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5439951"
+    }
+   ]
+  },
+  "prussia": {
+   "texto": "A Prússia virou reino em 1701, com exército grande e muita disciplina. Frederico II, que reinou de 1740 a 1786, tomou a Silésia, construiu Sanssouci e mandou plantar batatas. Camponeses deviam trabalho aos nobres. Com as partilhas da Polônia, o reino ganhou muitos súditos poloneses.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "German History in Documents, Sanssouci",
+     "url": "https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/ghdi:image-2677"
+    },
+    {
+     "titulo": "Museu Histórico Alemão, história da batata",
+     "url": "https://www.dhm.de/journal/en/post/a-brief-history-of-the-potato-from-the-highlands-of-peru-to-the-dining-tables-of-prussia"
+    },
+    {
+     "titulo": "Wikipedia, partilhas da Polônia",
+     "url": "https://en.wikipedia.org/wiki/Partitions_of_Poland"
+    }
+   ]
+  },
+  "austria": {
+   "texto": "Os Habsburgos governavam austríacos, tchecos, húngaros, croatas, romenos e outros. Maria Teresa, que reinou de 1740 a 1780, criou em 1774 uma lei de escola para meninos e meninas. O palácio de Schönbrunn, cafés e a música de Haydn e Mozart davam fama a Viena, enquanto a maioria vivia no campo.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Palácio de Schönbrunn",
+     "url": "https://www.schoenbrunn.at/en/about-schoenbrunn/"
+    },
+    {
+     "titulo": "Chancelaria da Áustria, lei escolar de 1774",
+     "url": "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/besuchen-sie-uns/gang-der-geschichte/1774.html"
+    },
+    {
+     "titulo": "Wikipedia, partilhas da Polônia",
+     "url": "https://en.wikipedia.org/wiki/Partitions_of_Poland"
+    }
+   ]
+  },
+  "escandinavia": {
+   "texto": "A Suécia perdeu seu império no Báltico em 1721 e perto do fim do século ainda incluía a Finlândia. Dinamarca e Noruega tinham o mesmo rei, com Islândia, Groenlândia e ilhas de açúcar no Caribe com trabalho escravo. Camponeses viviam de cevada, arenque e leite, e a Dinamarca começou em 1788 a soltar os camponeses da prisão à terra.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia, Dinamarca-Noruega",
+     "url": "https://en.wikipedia.org/wiki/Denmark%E2%80%93Norway"
+    }
+   ]
+  },
+  "peru": {
+   "texto": "O Peru perdeu parte de seu território para novos vice-reinos, criados em Bogotá e Buenos Aires. Em 1780, José Gabriel Condorcanqui, o Túpac Amaru II, liderou com a esposa Micaela Bastidas uma enorme revolta contra impostos e trabalho forçado; os dois foram executados em 1781. Quéchua, chicha, batata e festas de santos seguiam no centro da vida andina.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "EBSCO, rebelião de Túpac Amaru II",
+     "url": "https://www.ebsco.com/research-starters/history/rebellion-tupac-amaru-ii"
+    },
+    {
+     "titulo": "UNESCO, Potosí",
+     "url": "https://whc.unesco.org/en/list/420"
+    },
+    {
+     "titulo": "Universidade da Pensilvânia, as reduções",
+     "url": "https://dia.upenn.edu/en/content/TL003Reducciones/"
+    }
+   ]
+  },
+  "nova-espanha": {
+   "texto": "A Nova Espanha era a colônia mais rica do rei espanhol, com prata de Guanajuato e Zacatecas. Pinturas de castas mostravam famílias misturadas, roupas e comidas, com uma ordem de cor que a vida real nem sempre seguia. Indígenas ainda eram a maioria e falavam suas línguas. Tortilha, pimenta, chocolate e pulque eram de todo dia.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Smarthistory, pinturas de castas",
+     "url": "https://smarthistory.org/?p=1648"
+    },
+    {
+     "titulo": "Vistas (Smith College), pintura de castas",
+     "url": "https://www.smith.edu/vistas/vistas_web/gallery/detail/casta.htm"
+    },
+    {
+     "titulo": "UNESCO, centro histórico do México e Xochimilco",
+     "url": "https://whc.unesco.org/fr/list/412/"
+    }
+   ]
+  }
+ }
+}

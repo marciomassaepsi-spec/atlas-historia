@@ -1,0 +1,1939 @@
+{
+ "id": "600",
+ "resumo": "No século VI, Constantinopla e a Pérsia dividem o oeste da Ásia, enquanto os turcos unificam as estepes e a China volta a se unir em 589. Na América, Teotihuacan entra em crise e as cidades maias brilham. Do Sudão ao Japão, novas religiões e novos reinos mudam a vida das pessoas.",
+ "nomes": {
+  "Khoisan": {
+   "pt": "Caçadores, pastores e agricultores do sul da África",
+   "curta": "khoisan",
+   "nota": "O mapa base usa um só rótulo para uma área enorme; na África Central e Oriental já viviam muitos agricultores de línguas bantas."
+  },
+  "Australian aboriginal hunter-gatherers": {
+   "pt": "Povos aborígenes da Austrália",
+   "curta": "australia"
+  },
+  "Paleo-Siberian hunter-gatherers": {
+   "pt": "Caçadores e pescadores da Sibéria",
+   "curta": "siberia",
+   "nota": "Rótulo moderno para povos muito diferentes."
+  },
+  "West African cereal farmers": {
+   "pt": "Agricultores do Chade e da África Central",
+   "curta": "chade"
+  },
+  "Arctic marine mammal hunters": {
+   "pt": "Caçadores do Ártico americano",
+   "curta": "artico"
+  },
+  "Savanna hunter-gatherers": {
+   "pt": "Povos do cerrado e do Brasil Central",
+   "curta": "brasilcentral",
+   "nota": "O nome do mapa base esconde grupos que já plantavam e faziam cerâmica."
+  },
+  "Subarctic forest hunter-gatherers": {
+   "pt": "Povos da floresta subártica",
+   "curta": "subartico"
+  },
+  "Amazon hunter-gatherers": {
+   "pt": "Povos da Amazônia",
+   "curta": "amazonia",
+   "nota": "Muitos eram agricultores, ao contrário do que diz o rótulo do mapa base."
+  },
+  "Sui Empire": {
+   "pt": "China unificada pelos Sui",
+   "ficha": "china",
+   "nota": "O mapa mostra a China por volta do ano 600; antes de 589, ela estava dividida."
+  },
+  "Eastern North American hunter-gatherers": {
+   "pt": "Povos das matas do leste da América do Norte",
+   "curta": "bosquesleste",
+   "nota": "Muitos também cultivavam plantas."
+  },
+  "Finno-Ugric taiga hunter-gatherers": {
+   "pt": "Povos fino-úgricos da taiga",
+   "curta": "ugricos"
+  },
+  "Göktürks": {
+   "pt": "Império dos Göktürks",
+   "ficha": "gokturks"
+  },
+  "Sasanian Empire": {
+   "pt": "Império Sassânida",
+   "ficha": "sassanidas"
+  },
+  "Plain bison hunters": {
+   "pt": "Caçadores de bisões das Grandes Planícies",
+   "curta": "bisao"
+  },
+  "Eastern Roman Empire": {
+   "pt": "Império Romano do Oriente",
+   "ficha": "bizancio"
+  },
+  "Desert hunter-gatherers": {
+   "pt": "Povos do deserto e do planalto do sudoeste",
+   "curta": "sudoeste",
+   "nota": "Muitos já eram agricultores, apesar do rótulo do mapa base."
+  },
+  "Hindu kingdoms": {
+   "pt": "Reinos do norte da Índia",
+   "curta": "indianorte",
+   "nota": "Nem todos os reinos e súditos eram hindus; o budismo e o jainismo também eram fortes."
+  },
+  "Pampas cultures": {
+   "pt": "Povos dos Pampas",
+   "curta": "pampas"
+  },
+  "Plateau fichers and hunter gatherers": {
+   "pt": "Pescadores e caçadores do Planalto",
+   "curta": "plato"
+  },
+  "Saami": {
+   "pt": "Sámis",
+   "curta": "sami"
+  },
+  "Frankish Kingdom": {
+   "pt": "Reino dos Francos",
+   "ficha": "francos"
+  },
+  "Andean hunter-gatherers": {
+   "pt": "Agricultores e pastores dos Andes do sul",
+   "curta": "aguada",
+   "nota": "O rótulo do mapa base ignora a agricultura e a criação de lhamas."
+  },
+  "Vazimba": {
+   "pt": "Madagascar (tradição dos vazimbas)",
+   "curta": "madagascar",
+   "nota": "O nome vem da tradição oral, não de achados do século VI."
+  },
+  "Chalukyas": {
+   "pt": "Chalukyas",
+   "ficha": "chalukyas"
+  },
+  "North American Pacific foraging, hunting and fishing peoples": {
+   "pt": "Povos da costa noroeste do Pacífico",
+   "curta": "costanoroeste"
+  },
+  "Kanauj": {
+   "pt": "Kanauj",
+   "curta": "indianorte"
+  },
+  "Caribbean hunter-gatherers": {
+   "pt": "Povos do Caribe e do norte da Venezuela",
+   "curta": "caribe",
+   "nota": "Muitos já eram agricultores, ao contrário do rótulo."
+  },
+  "Visigothic Kingdom": {
+   "pt": "Reino Visigodo",
+   "curta": "visigodos"
+  },
+  "minor states under Indian influence": {
+   "pt": "Pequenos Estados da península Malaia",
+   "curta": "malaca"
+  },
+  "Huari Empire": {
+   "pt": "Região de origem dos wari",
+   "curta": "ayacucho",
+   "nota": "O Estado wari só se expandiu depois do ano 600."
+  },
+  "Tiahuanaco Empire": {
+   "pt": "Tiwanaku e o lago Titicaca",
+   "curta": "titicaca",
+   "nota": "A área do mapa corresponde à influência posterior e está adiantada para o século VI."
+  },
+  "Maya states": {
+   "pt": "Cidades maias",
+   "ficha": "maias"
+  },
+  "Shaskanka": {
+   "pt": "Gauda, reino de Shashanka",
+   "curta": "bengala",
+   "nota": "Shashanka é o nome de um rei, não de um povo."
+  },
+  "Sasanian dependencies": {
+   "pt": "Iêmen (Himyar)",
+   "curta": "iemen",
+   "nota": "O domínio persa só começou por volta de 570."
+  },
+  "Empire of Ghana": {
+   "pt": "Terras do futuro reino de Gana",
+   "curta": "gana",
+   "nota": "Não há prova segura de um império de Gana já no século VI."
+  },
+  "Thai Kingdoms": {
+   "pt": "Povos li e lao",
+   "curta": "lilao",
+   "nota": "Nome anacrônico: reinos tailandeses só surgiram muitos séculos depois."
+  },
+  "Koguryo": {
+   "pt": "Koguryo",
+   "ficha": "coreia"
+  },
+  "Avars": {
+   "pt": "Ávaros",
+   "curta": "avaros"
+  },
+  "Patagonian shellfish and marine mammal hunters": {
+   "pt": "Povos dos canais da Patagônia",
+   "curta": "fogo"
+  },
+  "Makkura": {
+   "pt": "Macúria",
+   "ficha": "nubia"
+  },
+  "Pallavas": {
+   "pt": "Pallavas",
+   "curta": "tamil"
+  },
+  "Yamato": {
+   "pt": "Yamato (Japão)",
+   "ficha": "yamato"
+  },
+  "Hejaz": {
+   "pt": "Hejaz",
+   "curta": "hejaz"
+  },
+  "Alwa": {
+   "pt": "Alódia (Alwa)",
+   "ficha": "nubia"
+  },
+  "Chen-La": {
+   "pt": "Chenla",
+   "curta": "funan"
+  },
+  "Ainu": {
+   "pt": "Povos de Hokkaido",
+   "curta": "okhotsk",
+   "nota": "Os ainus só aparecem com esse nome muito mais tarde."
+  },
+  "Kamarupa": {
+   "pt": "Kamarupa",
+   "curta": "kamarupa"
+  },
+  "Shellfish gatherers": {
+   "pt": "Povos do litoral sul do Brasil",
+   "curta": "sambaquis"
+  },
+  "Nobatia": {
+   "pt": "Nobácia",
+   "ficha": "nubia"
+  },
+  "Lombard principalities": {
+   "pt": "Ducados lombardos",
+   "curta": "lombardos"
+  },
+  "Dvaravati": {
+   "pt": "Dvaravati",
+   "curta": "dvaravati"
+  },
+  "Funan": {
+   "pt": "Funan",
+   "curta": "funan",
+   "nota": "Funan já perdia poder para Chenla neste século."
+  },
+  "Champa": {
+   "pt": "Champa",
+   "curta": "champa"
+  },
+  "Neustria": {
+   "pt": "Nêustria",
+   "ficha": "francos"
+  },
+  "Chauhans": {
+   "pt": "Noroeste da Índia",
+   "curta": "indianorte",
+   "nota": "Os Chauhans só são bem documentados em séculos posteriores."
+  },
+  "Veracruz civilization": {
+   "pt": "Cidades da costa do Golfo",
+   "curta": "veracruz"
+  },
+  "Blemmyes": {
+   "pt": "Blêmios",
+   "curta": "blemios"
+  },
+  "Khazars": {
+   "pt": "Povos da estepe, futuros cazares",
+   "curta": "estepe",
+   "nota": "O Estado cazar só surgiu no século VII."
+  },
+  "Axum": {
+   "pt": "Axum",
+   "ficha": "axum"
+  },
+  "Silla": {
+   "pt": "Silla",
+   "ficha": "coreia"
+  },
+  "Cantia": {
+   "pt": "Kent e outros reinos anglo-saxões",
+   "curta": "kent",
+   "nota": "A área do mapa é muito maior que o reino de Kent."
+  },
+  "Mataram": {
+   "pt": "Java",
+   "curta": "java",
+   "nota": "O reino de Mataram só é documentado a partir do século VIII."
+  },
+  "Monte Albán": {
+   "pt": "Monte Albán",
+   "curta": "montealban"
+  },
+  "Simhala": {
+   "pt": "Anuradhapura (Sri Lanka)",
+   "curta": "srilanka"
+  },
+  "Tasmanian hunter-gatherers": {
+   "pt": "Povos da Tasmânia",
+   "curta": "tasmania"
+  },
+  "Mazun": {
+   "pt": "Mazun (Omã)",
+   "curta": "oma"
+  },
+  "Caloosahatchee culture": {
+   "pt": "Cultura Caloosahatchee",
+   "curta": "calusa"
+  },
+  "Saxons": {
+   "pt": "Saxões",
+   "curta": "norte"
+  },
+  "Paekche": {
+   "pt": "Paekche",
+   "ficha": "coreia"
+  },
+  "Teotihuacan": {
+   "pt": "Teotihuacan",
+   "ficha": "teotihuacan",
+   "nota": "A cidade entrou em crise por volta de 550."
+  },
+  "Frisians": {
+   "pt": "Frísios",
+   "curta": "norte"
+  },
+  "Slavs": {
+   "pt": "Eslavos",
+   "curta": "eslavos"
+  },
+  "Ostrogoths": {
+   "pt": "Médio Danúbio (antigas terras ostrogodas)",
+   "curta": "danubio",
+   "nota": "O reino ostrogodo ficava na Itália e acabou em 553."
+  },
+  "Bulgars": {
+   "pt": "Búlgaros",
+   "curta": "estepe"
+  },
+  "Swedes": {
+   "pt": "Suécia",
+   "curta": "escandinavia"
+  },
+  "Tuʻi Tonga Empire": {
+   "pt": "Fiji e vizinhança",
+   "curta": "fiji",
+   "nota": "O Estado de Tonga é bem posterior; o mapa base o coloca sobre Fiji cedo demais."
+  },
+  "Arakan": {
+   "pt": "Arakan",
+   "curta": "arakan"
+  },
+  "Moche": {
+   "pt": "Moches",
+   "ficha": "moche"
+  },
+  "Danes": {
+   "pt": "Dinamarca",
+   "curta": "escandinavia"
+  },
+  "Vasconia": {
+   "pt": "Vascônia",
+   "ficha": "francos",
+   "nota": "Os vascões mantinham ampla autonomia diante dos reis francos."
+  },
+  "Broërec": {
+   "pt": "Broërec (Bretanha)",
+   "curta": "bretanha"
+  },
+  "Dumnonia": {
+   "pt": "Dumnônia",
+   "curta": "dumnonia"
+  },
+  "Guta": {
+   "pt": "Gotland",
+   "curta": "escandinavia"
+  }
+ },
+ "pontos": [
+  {
+   "pt": "Marajó",
+   "lat": -1.0,
+   "lon": -49.6,
+   "curta": "marajo"
+  },
+  {
+   "pt": "Jenné-jeno",
+   "lat": 13.9,
+   "lon": -4.55,
+   "curta": "jenne"
+  },
+  {
+   "pt": "Lydenburg",
+   "lat": -25.1,
+   "lon": 30.45,
+   "curta": "lydenburg"
+  }
+ ],
+ "fichas": {
+  "bizancio": {
+   "titulo": "Império Romano do Oriente (Bizâncio)",
+   "periodo": "século VI (501–600)",
+   "resumo": "Era a continuação do Império Romano, com capital em Constantinopla, a atual Istambul. Sob Justiniano (527–565), reconquistou o norte da África e a Itália e ergueu a imensa igreja de Santa Sofia. A partir de 541, uma peste devastadora atingiu suas cidades.",
+   "povos": [
+    {
+     "texto": "Gregos, sírios, egípcios coptas, armênios e muitos outros viviam no império e se consideravam romanos. O grego dominava no leste, ao lado do siríaco, do copta e do latim.",
+     "base": "ambos"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Pão, vinho e azeite eram a base da mesa. Ânforas encontradas em portos e naufrágios mostram esses produtos viajando pelo Mediterrâneo.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Em Constantinopla, as corridas de carros no Hipódromo eram a grande festa popular. As torcidas também tinham força política e, em 532, uma revolta delas incendiou parte da cidade.",
+     "base": "txt"
+    },
+    {
+     "texto": "O cristianismo organizava o ano, com jejuns, festas e procissões. Mosaicos, igrejas e cruzes gravadas em objetos simples mostram a fé no dia a dia.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Os mortos cristãos eram sepultados com poucos objetos, muitas vezes perto de igrejas e com pedidos de oração gravados em pedra.",
+     "base": "arq"
+    }
+   ],
+   "governo": "Um imperador governava com o apoio de uma corte, de um exército e de funcionários treinados. Justiniano mandou reunir as leis romanas em um grande código.",
+   "economia": "A riqueza vinha dos campos, sobretudo do Egito e da Síria, e do comércio. A moeda de ouro, o soldo, era aceita muito além das fronteiras.",
+   "evidencias": [
+    {
+     "achado": "Santa Sofia, em Istambul (532–537)",
+     "mostra": "a riqueza e a engenharia do império; a cúpula caiu em 558 e foi refeita até 562"
+    },
+    {
+     "achado": "Moedas de ouro de Justiniano",
+     "mostra": "a imagem oficial do imperador e o alcance do comércio"
+    }
+   ],
+   "fronteira": "As cidades e províncias são bem conhecidas, mas os limites mudaram muito com as guerras; na Itália, por exemplo, os lombardos entraram em 568.",
+   "confianca": "alta",
+   "confianca_motivo": "Há prédios de pé, moedas, inscrições e muitos textos da época.",
+   "fontes": [
+    {
+     "titulo": "Met: Hagia Sophia, 532–37",
+     "url": "https://www.metmuseum.org/essays/hagia-sophia-532-37"
+    },
+    {
+     "titulo": "Met: Icons and Iconoclasm in Byzantium",
+     "url": "https://www.metmuseum.org/essays/icons-and-iconoclasm-in-byzantium"
+    }
+   ]
+  },
+  "sassanidas": {
+   "titulo": "Império Sassânida (Pérsia)",
+   "periodo": "século VI (501–600)",
+   "resumo": "Foi a grande potência rival de Constantinopla, do atual Iraque até perto da Ásia Central. Sob Cosroes I (531–579), reformou impostos e exército e, com os turcos, derrotou os heftalitas. Seu palácio em Ctesifonte tinha um dos maiores arcos de tijolo do mundo antigo.",
+   "povos": [
+    {
+     "texto": "Os persas governavam um império com falantes de aramaico na Mesopotâmia, além de curdos, árabes, armênios e povos do leste iraniano.",
+     "base": "ambos"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "O zoroastrismo era a religião ligada à corte. O fogo era sagrado e ardia em altares, que aparecem no verso das moedas dos reis.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Judeus e cristãos também formavam comunidades importantes, sobretudo na Mesopotâmia, com escolas e igrejas próprias.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Pratos de prata mostram reis caçando a cavalo, um assunto favorito da arte da corte. Outras peças de prata e vidro serviam em banquetes.",
+     "base": "arq"
+    },
+    {
+     "texto": "Textos religiosos proibiam enterrar corpos diretamente na terra, considerada pura; os ossos eram guardados depois. Nem todos no império seguiam esse costume.",
+     "base": "txt"
+    }
+   ],
+   "governo": "O xá, chamado rei dos reis, governava com nobres, sacerdotes e funcionários. As reformas do século VI deram mais controle à corte sobre impostos e soldados.",
+   "economia": "Canais irrigavam os campos da Mesopotâmia, e os persas tinham peso no comércio de seda entre a Ásia e o Mediterrâneo.",
+   "evidencias": [
+    {
+     "achado": "Taq-i Kisra, o grande arco de Ctesifonte, no Iraque",
+     "mostra": "o tamanho e a técnica do palácio real; sua data exata é discutida"
+    },
+    {
+     "achado": "Pratos de prata com o rei caçador",
+     "mostra": "a imagem de poder que a corte queria mostrar"
+    }
+   ],
+   "fronteira": "A capital e as províncias principais são seguras; o leste mudou de mãos na luta contra heftalitas e turcos.",
+   "confianca": "alta",
+   "confianca_motivo": "Ruínas, moedas, prataria e textos persas, siríacos e gregos se completam.",
+   "fontes": [
+    {
+     "titulo": "Met: The Sasanian Empire (224–651 A.D.)",
+     "url": "https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d"
+    },
+    {
+     "titulo": "Met: Excavations at Ctesiphon",
+     "url": "https://www.metmuseum.org/essays/the-metropolitan-museums-excavations-at-ctesiphon"
+    }
+   ]
+  },
+  "china": {
+   "titulo": "China: das cortes do norte e do sul à dinastia Sui",
+   "periodo": "século VI (Sui: 581–618)",
+   "resumo": "Durante quase todo o século, a China esteve dividida entre cortes rivais do norte e do sul. A dinastia Sui surgiu em 581 e reunificou o país em 589. O budismo já fazia parte da vida de ricos e pobres.",
+   "povos": [
+    {
+     "texto": "A maioria era de chineses han. No norte viviam também famílias de origem xianbei, vindas das estepes, e comerciantes sogdianos da Ásia Central.",
+     "base": "ambos"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Túmulos de sogdianos em Xi’an, como o de An Jia, morto em 579, mostram banquetes, música, danças e caçadas esculpidos em leitos de pedra pintada.",
+     "base": "arq"
+    },
+    {
+     "texto": "O budismo inspirou mosteiros e santuários em cavernas. Fiéis de várias condições pagavam por imagens para dar bons frutos aos parentes mortos.",
+     "base": "ambos"
+    },
+    {
+     "texto": "No norte comia-se painço e trigo; no sul, arroz e peixe. O chá era mais comum no sul.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Pessoas importantes eram sepultadas com figuras de cerâmica de guardas, criados, cavalos e camelos, para acompanhá-las na outra vida.",
+     "base": "arq"
+    }
+   ],
+   "governo": "Imperadores e famílias aristocráticas dividiam o poder. Os Sui recriaram uma administração única, com leis e registros de terras para todo o país.",
+   "economia": "A agricultura e os tecidos de seda sustentavam o Estado. Caravanas ligavam as cidades do norte à Ásia Central.",
+   "evidencias": [
+    {
+     "achado": "Túmulo de An Jia, em Xi’an (579)",
+     "mostra": "a presença de estrangeiros ricos e integrados à China"
+    },
+    {
+     "achado": "Sarcófago de Shi Jun, em Xi’an (580)",
+     "mostra": "uma inscrição em chinês e sogdiano e cenas da vida de um líder de comerciantes"
+    }
+   ],
+   "fronteira": "O território unificado do mapa só vale para depois de 589; antes havia pelo menos dois Estados chineses.",
+   "confianca": "alta",
+   "confianca_motivo": "Há túmulos com data escrita, cidades escavadas e histórias oficiais.",
+   "fontes": [
+    {
+     "titulo": "Smithsonian, The Sogdians: An Qie’s Funerary Bed",
+     "url": "https://sogdians.si.edu/an-qies-funerary-bed/"
+    },
+    {
+     "titulo": "Smithsonian, The Sogdians: Shi Jun’s Sarcophagus",
+     "url": "https://sogdians.si.edu/shi-juns-sarcophagus/"
+    },
+    {
+     "titulo": "Smithsonian: The Sogdians Abroad",
+     "url": "https://sogdians.si.edu/the-sogdians-abroad/"
+    }
+   ]
+  },
+  "gokturks": {
+   "titulo": "Göktürks, os primeiros turcos",
+   "periodo": "552 até o fim do século VI",
+   "resumo": "Em 552, os turcos derrubaram seus antigos senhores, os rouran, e criaram um império que ligava a Mongólia à Ásia Central. Foi o primeiro Estado a usar o nome turco. Por volta de 582, ele se dividiu em partes oriental e ocidental.",
+   "povos": [
+    {
+     "texto": "A elite era turca, mas o império reunia muitos povos das estepes. Sogdianos, famosos comerciantes, ajudavam como escribas e diplomatas.",
+     "base": "ambos"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Relatos chineses descrevem tendas de feltro, rebanhos de cavalos e ovelhas, carne e leite fermentado de égua.",
+     "base": "txt"
+    },
+    {
+     "texto": "Os turcos ergueram recintos de pedra em memória dos governantes. O de Bugut tinha uma grande estela sobre uma tartaruga de pedra.",
+     "base": "arq"
+    },
+    {
+     "texto": "Visitantes contam que os mortos importantes eram cremados com seu cavalo e lembrados com festas e corridas.",
+     "base": "txt"
+    },
+    {
+     "texto": "A loba era um símbolo de origem do povo, segundo fontes chinesas. Uma cena no alto da estela de Bugut costuma ser vista como ligada a ela, embora a leitura seja discutida.",
+     "base": "ambos"
+    }
+   ],
+   "governo": "O governante máximo era o cagã. Parentes seus comandavam regiões distantes, o que facilitava divisões.",
+   "economia": "Viviam do gado, dos tributos e da proteção às caravanas. Trocavam cavalos por seda chinesa.",
+   "evidencias": [
+    {
+     "achado": "Estela de Bugut, na Mongólia (por volta de 584)",
+     "mostra": "textos em sogdiano e em uma língua mongólica antiga em honra do cagã Taspar"
+    },
+    {
+     "achado": "Recinto funerário de Bugut",
+     "mostra": "a forma como os cagãs eram lembrados"
+    }
+   ],
+   "fronteira": "Os limites eram zonas de influência sobre povos móveis, não uma linha vigiada.",
+   "confianca": "media",
+   "confianca_motivo": "Há inscrições e recintos, mas a maior parte da história vem de textos chineses e bizantinos.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Bugut inscription",
+     "url": "https://en.wikipedia.org/wiki/Bugut_inscription"
+    },
+    {
+     "titulo": "UNESCO: The Türk Empire",
+     "url": "https://en.unesco.org/silkroad/sites/default/files/knowledge-bank-article/vol_III%20silk%20road_the%20turk%20empire.pdf"
+    }
+   ]
+  },
+  "francos": {
+   "titulo": "Reino dos Francos",
+   "periodo": "século VI (501–600)",
+   "resumo": "Depois de Clóvis, morto em 511, seus filhos dividiram o reino, que dominava quase toda a atual França e partes da Alemanha. Os reis merovíngios viviam entre guerras de família e alianças com a Igreja. Nêustria era a parte noroeste do reino.",
+   "povos": [
+    {
+     "texto": "Uma elite franca governava uma população sobretudo galo-romana, que falava um latim já em mudança. Havia ainda burgúndios, alamanos e, perto dos Pireneus, vascões.",
+     "base": "ambos"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Os mortos eram sepultados vestidos, com broches, cintos, armas ou vasos, conforme idade, gênero e posição.",
+     "base": "arq"
+    },
+    {
+     "texto": "No túmulo da rainha Arnegunda havia seda, bordados de ouro, joias e um anel com seu nome. Isso permite imaginar como se vestia uma mulher da corte.",
+     "base": "arq"
+    },
+    {
+     "texto": "Fazendas e aldeias criavam porcos e bois e plantavam cereais. Pão, cerveja e, onde havia vinhas, vinho faziam parte da mesa.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Reis podiam ter várias esposas ou companheiras. Gregório de Tours conta brigas violentas entre rainhas e herdeiros.",
+     "base": "txt"
+    }
+   ],
+   "governo": "Cada rei governava a sua parte, com condes nas cidades e bispos influentes. O reino era repartido entre os filhos.",
+   "economia": "A terra era a principal riqueza. Oficinas faziam vidro, cerâmica e joias, e ainda chegavam produtos do Mediterrâneo.",
+   "evidencias": [
+    {
+     "achado": "Túmulo da rainha Arnegunda, em Saint-Denis (cerca de 580)",
+     "mostra": "joias, seda oriental e um raro nome real gravado em anel"
+    },
+    {
+     "achado": "Necrópole da basílica de Saint-Denis",
+     "mostra": "o desejo das famílias nobres de serem sepultadas perto do santo"
+    }
+   ],
+   "fronteira": "As cidades do reino são conhecidas, mas as partilhas mudavam a cada geração e a Bretanha e os vascões escapavam ao controle.",
+   "confianca": "alta",
+   "confianca_motivo": "Milhares de túmulos e textos da época se completam.",
+   "fontes": [
+    {
+     "titulo": "Ministério da Cultura da França: Queen Arnegunde",
+     "url": "https://archeologie.culture.gouv.fr/saint-denis/en/queen-arnegunde-510520-580590"
+    },
+    {
+     "titulo": "Ministério da Cultura da França: necrópole de Saint-Denis",
+     "url": "https://archeologie.culture.gouv.fr/saint-denis/en/necropolis-city-dead"
+    },
+    {
+     "titulo": "TRC Leiden: Queen Arnegundis",
+     "url": "https://trc-leiden.nl/trc-needles/individual-textiles-and-textile-types/fragments-and-panels/queen-arnegundis"
+    }
+   ]
+  },
+  "axum": {
+   "titulo": "Reino de Axum",
+   "periodo": "século VI (501–600)",
+   "resumo": "Axum, no norte da Etiópia e na Eritreia, era um reino cristão ligado ao comércio do mar Vermelho. O rei Kaleb cruzou o mar na década de 520 e derrotou o rei de Himyar, no Iêmen. Depois desse auge, começaram as dificuldades.",
+   "povos": [
+    {
+     "texto": "A população falava línguas semíticas e cuxíticas. O geês, ainda usado na liturgia etíope, aparecia em inscrições e moedas, ao lado do grego.",
+     "base": "ambos"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "O cristianismo, oficial desde o século IV, aparece em igrejas e em cruzes nas moedas.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Escavações revelam lavoura com arado e bois, trigo, cevada e tefe, um grão miúdo ainda essencial na cozinha etíope.",
+     "base": "arq"
+    },
+    {
+     "texto": "Casas de elite tinham pisos de pedra, pátios e escadarias, enquanto a maioria vivia em construções menores e simples.",
+     "base": "arq"
+    },
+    {
+     "texto": "Vasilhas, contas e ânforas vindas de fora mostram gosto por vinho, vidro e outros produtos importados.",
+     "base": "arq"
+    }
+   ],
+   "governo": "O rei usava o título de rei dos reis e mandava em chefes locais. Também controlou por pouco tempo parte do sul da Arábia.",
+   "economia": "Marfim, ouro e outros produtos africanos saíam pelo porto de Adúlis. O reino cunhava moedas de ouro, prata e bronze.",
+   "evidencias": [
+    {
+     "achado": "Moedas de ouro de Kaleb",
+     "mostra": "o nome do rei, as cruzes e o contato com o mundo de língua grega"
+    },
+    {
+     "achado": "Beta Samati, cidade axumita na Etiópia",
+     "mostra": "uma igreja, oficinas e casas de uma cidade ligada ao comércio"
+    }
+   ],
+   "fronteira": "O coração do reino é seguro; o domínio do outro lado do mar foi curto e a borda do interior é incerta.",
+   "confianca": "alta",
+   "confianca_motivo": "Moedas, cidades, igrejas e textos estrangeiros confirmam o reino.",
+   "fontes": [
+    {
+     "titulo": "British Museum: Kaleb de Axum",
+     "url": "https://www.britishmuseum.org/collection/term/x118179"
+    },
+    {
+     "titulo": "CoinWeek: The Coinage of Aksum",
+     "url": "https://coinweek.com/the-coinage-of-aksum/"
+    },
+    {
+     "titulo": "Antiquity: Beta Samati, an Aksumite town",
+     "url": "https://cambridge.org/core/product/643FA872A5B2F9B5E0E765D850C4A526/core-reader"
+    }
+   ]
+  },
+  "nubia": {
+   "titulo": "Reinos da Núbia: Nobácia, Macúria e Alódia",
+   "periodo": "século VI (501–600)",
+   "resumo": "Ao sul do Egito, três reinos ocupavam as margens do Nilo: Nobácia, Macúria e Alódia, também chamada Alwa. Entre cerca de 543 e 580, suas cortes adotaram o cristianismo. Antigos templos começaram a virar igrejas.",
+   "povos": [
+    {
+     "texto": "Os núbios falavam línguas próprias. O grego e o copta entraram com a Igreja, e nômades do deserto negociavam ou lutavam com os povos do vale.",
+     "base": "ambos"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Com a conversão, os enterros mudaram: sumiram aos poucos os montes com muitas oferendas e cresceram as sepulturas simples, com a cabeça do morto para o oeste.",
+     "base": "arq"
+    },
+    {
+     "texto": "Igrejas foram erguidas ou instaladas em prédios antigos em lugares como Faras e Qasr Ibrim.",
+     "base": "ambos"
+    },
+    {
+     "texto": "As pessoas viviam em casas de tijolo de barro ou pedra perto do rio, com cerâmica pintada muito fina na mesa.",
+     "base": "arq"
+    },
+    {
+     "texto": "Plantavam cereais, sobretudo sorgo, e tamareiras em faixas de terra junto ao Nilo.",
+     "base": "arq"
+    }
+   ],
+   "governo": "Cada reino tinha seu rei e sua capital: Faras, Velha Dongola e Soba.",
+   "economia": "A agricultura irrigada e o gado sustentavam as aldeias. O Nilo e as rotas do deserto levavam ouro, marfim e pessoas escravizadas.",
+   "evidencias": [
+    {
+     "achado": "Ruínas de Faras e Qasr Ibrim",
+     "mostra": "a passagem dos antigos templos às igrejas"
+    },
+    {
+     "achado": "Velha Dongola, no Sudão",
+     "mostra": "uma cidade fortificada nascida por volta desta época"
+    }
+   ],
+   "fronteira": "A ordem dos três reinos ao longo do Nilo é segura, mas não se sabe até onde mandavam no deserto.",
+   "confianca": "alta",
+   "confianca_motivo": "Cidades escavadas concordam com relatos da missão cristã, embora Alódia seja menos conhecida.",
+   "fontes": [
+    {
+     "titulo": "ISAC, Universidade de Chicago: Medieval Nubia",
+     "url": "https://isac.uchicago.edu/museum-exhibits/nubia/medieval-nubia"
+    },
+    {
+     "titulo": "Universidade de Varsóvia: guia de Dongola",
+     "url": "https://pcma.uw.edu.pl/wp-content/uploads/2017/07/Dongola_guide_book.pdf"
+    },
+    {
+     "titulo": "African Archaeological Review: Soba, capital de Alwa",
+     "url": "https://link.springer.com/article/10.1007/s10437-021-09459-1"
+    }
+   ]
+  },
+  "chalukyas": {
+   "titulo": "Chalukyas de Badami",
+   "periodo": "c. 543 até o fim do século VI",
+   "resumo": "Em meados do século VI, a família Chalukya fez de Badami, no sul da Índia, uma capital protegida por penhascos. Ali mandou escavar templos na rocha. No século seguinte, seu reino seria uma das potências do planalto do Decão.",
+   "povos": [
+    {
+     "texto": "O território reunia falantes de canarês e télugo. Hindus, jainistas e budistas conviviam na região.",
+     "base": "ambos"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Os templos em caverna mostram a devoção a Vishnu e Shiva, com músicos, dançarinos e casais esculpidos.",
+     "base": "arq"
+    },
+    {
+     "texto": "As esculturas mostram tecidos drapeados, colares, brincos e penteados altos. São figuras ideais, mas guardam a moda da elite.",
+     "base": "arq"
+    },
+    {
+     "texto": "Inscrições registram doações de terras e aldeias a templos e sacerdotes, um gesto que dava prestígio ao doador.",
+     "base": "arq"
+    },
+    {
+     "texto": "Milhetos, arroz e leguminosas eram alimentos comuns no sul da Índia, conforme a água disponível.",
+     "base": "ambos"
+    }
+   ],
+   "governo": "Reis da família Chalukya governavam com parentes e senhores locais. Rituais antigos, citados em inscrição, ajudavam a afirmar a nova realeza.",
+   "economia": "A lavoura, os reservatórios de água e o gado sustentavam o reino.",
+   "evidencias": [
+    {
+     "achado": "Inscrição do penhasco de Badami (543)",
+     "mostra": "a fortificação da cidade por Pulakeshin I"
+    },
+    {
+     "achado": "Caverna 3 de Badami (578)",
+     "mostra": "um templo de Vishnu com data escrita, feito por ordem da família real"
+    }
+   ],
+   "fronteira": "Badami é um centro seguro, mas no século VI o reino ainda era menor do que a mancha do mapa sugere.",
+   "confianca": "alta",
+   "confianca_motivo": "Os monumentos têm inscrições com datas.",
+   "fontes": [
+    {
+     "titulo": "Smithsonian Magazine: templos dos Chalukyas",
+     "url": "https://www.smithsonianmag.com/travel/remarkable-cave-temples-architecture-nagara-dravidian-southern-india-deccan-chalukya-180957971/"
+    },
+    {
+     "titulo": "Sahapedia: arquitetura sagrada dos Calukyas",
+     "url": "https://www.sahapedia.org/sacred-architecture-of-the-calukyas-of-ba%CC%84da%CC%84mi"
+    },
+    {
+     "titulo": "Live History India: Badami",
+     "url": "https://www.livehistoryindia.com/story/trails/badami"
+    }
+   ]
+  },
+  "maias": {
+   "titulo": "Cidades maias",
+   "periodo": "século VI (501–600)",
+   "resumo": "Dezenas de cidades maias ocupavam as florestas do México, da Guatemala e de Belize. Em 562, a poderosa Tikal sofreu uma derrota e a dinastia Kaanul, da serpente, ganhou influência. Reis registravam nascimentos, guerras e festas em pedra.",
+   "povos": [
+    {
+     "texto": "Eram povos de línguas maias, divididos em muitos reinos. Não existia um único império maia.",
+     "base": "ambos"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "O milho era a base da comida, com feijão, abóbora e pimenta. Vasos com resíduos e inscrições confirmam bebidas de cacau.",
+     "base": "arq"
+    },
+    {
+     "texto": "As casas ficavam em volta de pátios, muitas sobre plataformas baixas, feitas de madeira e palha ou de pedra.",
+     "base": "arq"
+    },
+    {
+     "texto": "O jogo de bola tinha quadras no centro das cidades e estava ligado à festa, à política e aos mitos.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Famílias muitas vezes enterravam seus mortos debaixo do piso de casa, com vasos, conchas e contas de jade.",
+     "base": "arq"
+    }
+   ],
+   "governo": "Cada cidade tinha um rei sagrado, e umas dominavam outras por alianças e guerras.",
+   "economia": "A lavoura de milho era complementada por hortas e terraços. Jade, obsidiana, sal e cacau circulavam por longas distâncias.",
+   "evidencias": [
+    {
+     "achado": "Friso de Holmul, na Guatemala (cerca de 590)",
+     "mostra": "um rei associado a ancestrais e a ligação de sua família com a dinastia Kaanul"
+    },
+    {
+     "achado": "Inscrições de Tikal e Caracol",
+     "mostra": "as guerras do período, incluindo a derrota de Tikal em 562"
+    }
+   ],
+   "fronteira": "A área cultural é segura; dentro dela, as fronteiras entre reinos são quase sempre estimativas.",
+   "confianca": "alta",
+   "confianca_motivo": "Os próprios maias deixaram textos com datas, ao lado de cidades muito escavadas.",
+   "fontes": [
+    {
+     "titulo": "Latin American Antiquity: A King’s Apotheosis, Holmul",
+     "url": "https://cambridge.org/core/journals/latin-american-antiquity/article/kings-apotheosis-iconography-text-and-politics-from-a-classic-maya-temple-at-holmul/67469C1BE13D9F7626D0CF0EF4975D41"
+    },
+    {
+     "titulo": "National Geographic: friso maia de Holmul",
+     "url": "https://www.nationalgeographic.com/news/2013/8/130807-maya-frieze-discovered-holmul-guatemala-archaeology/"
+    },
+    {
+     "titulo": "Boston University: mural maia de Holmul",
+     "url": "https://www.bu.edu/articles/2013/cas-archaeologist-finds-near-perfect-maya-mural/"
+    }
+   ]
+  },
+  "teotihuacan": {
+   "titulo": "Teotihuacan em crise",
+   "periodo": "c. 500–600",
+   "resumo": "Perto da atual Cidade do México, Teotihuacan foi uma das maiores cidades do mundo antigo. Por volta de 550, templos e palácios do centro foram queimados. A cidade continuou habitada, mas perdeu boa parte da população e do poder.",
+   "povos": [
+    {
+     "texto": "Viviam ali pessoas de várias origens, com bairros ligados a Oaxaca e à costa do Golfo. Não se sabe com certeza que língua a maioria falava.",
+     "base": "arq"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "A maior parte das pessoas morava em conjuntos de apartamentos com pátios, cozinhas e altares, muitas vezes com dezenas de moradores.",
+     "base": "arq"
+    },
+    {
+     "texto": "Pinturas nas paredes mostram deuses, animais, sacerdotes e procissões em cores fortes.",
+     "base": "arq"
+    },
+    {
+     "texto": "Comiam milho, feijão, cacto, coelhos, cães e perus.",
+     "base": "arq"
+    },
+    {
+     "texto": "Mortos eram enterrados sob os pisos das casas, com oferendas que variavam entre famílias.",
+     "base": "arq"
+    }
+   ],
+   "governo": "Não há nomes de reis confirmados. Alguns estudiosos imaginam um governo repartido entre grupos; outros pensam em governantes fortes.",
+   "economia": "Oficinas trabalhavam a obsidiana, um vidro vulcânico cortante. Seus produtos foram muito longe, mas as redes encolheram nesta época.",
+   "evidencias": [
+    {
+     "achado": "Marcas de incêndio na Avenida dos Mortos (cerca de 550)",
+     "mostra": "a destruição concentrada em prédios de poder"
+    },
+    {
+     "achado": "Conjunto de Xalla e outros palácios",
+     "mostra": "estátuas quebradas de propósito durante a crise"
+    }
+   ],
+   "fronteira": "A cidade é exata, mas a área dominada por ela é uma suposição e já diminuía.",
+   "confianca": "media",
+   "confianca_motivo": "A crise é clara nas escavações; sua causa, revolta, seca, invasão ou soma delas, segue em debate.",
+   "fontes": [
+    {
+     "titulo": "Met: Teotihuacan",
+     "url": "https://www.metmuseum.org/essays/teotihuacan"
+    },
+    {
+     "titulo": "L. Manzanilla (UNAM): The Abandonment of Teotihuacan",
+     "url": "https://www.iia.unam.mx/sites/default/files/archivos/MANL510125/2003_Manzanilla-Abandonment.pdf"
+    }
+   ]
+  },
+  "moche": {
+   "titulo": "Moches",
+   "periodo": "século VI (501–600)",
+   "resumo": "No litoral norte do Peru, os moches construíram grandes pirâmides de adobe, os tijolos de barro seco, e canais no deserto. No fim do século, chuvas fortes, secas e areia trouxeram problemas. Parte dos centros foi abandonada ou reorganizada.",
+   "povos": [
+    {
+     "texto": "Eram várias comunidades de vales vizinhos que partilhavam arte e religião. Não deixaram escrita, e não sabemos como chamavam a si mesmos.",
+     "base": "arq"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Peixe, frutos do mar, milho, feijão, lhama e porquinho-da-índia faziam parte da alimentação.",
+     "base": "arq"
+    },
+    {
+     "texto": "A chicha, bebida fermentada de milho, era servida em festas e ritos.",
+     "base": "arq"
+    },
+    {
+     "texto": "Prisioneiros foram sacrificados em cerimônias. Pinturas e ossos com marcas de cortes confirmam que as cenas não eram só imaginação.",
+     "base": "arq"
+    },
+    {
+     "texto": "Em San José de Moro, mulheres de alto prestígio foram sepultadas com taças e adornos iguais aos das sacerdotisas pintadas nos vasos.",
+     "base": "arq"
+    }
+   ],
+   "governo": "Provavelmente havia vários governos, um ou mais por vale, ligados pela mesma religião.",
+   "economia": "Canais levavam água dos rios aos campos. Artesãos faziam vasos com rostos realistas, tecidos e peças de ouro e cobre.",
+   "evidencias": [
+    {
+     "achado": "Huaca de la Luna, perto de Trujillo",
+     "mostra": "pinturas, sacrifícios e o fechamento do templo antigo por volta de 600"
+    },
+    {
+     "achado": "Túmulos de San José de Moro",
+     "mostra": "o poder religioso de mulheres moches"
+    }
+   ],
+   "fronteira": "Os vales ocupados são bem conhecidos, mas a mancha do mapa não deve ser lida como um único reino.",
+   "confianca": "alta",
+   "confianca_motivo": "Templos, túmulos e milhares de vasos foram estudados, apesar da falta de escrita.",
+   "fontes": [
+    {
+     "titulo": "Latin American Antiquity: clima e mudança nas Huacas de Moche",
+     "url": "https://cambridge.org/core/journals/latin-american-antiquity/article/abs/climate-and-social-changes-reviewing-the-equation-with-data-from-the-huacas-de-moche-archaeological-complex-peru/E457FF71493416A7892600A8AE7BABFE"
+    },
+    {
+     "titulo": "Harvard Gazette: Where women once ruled",
+     "url": "https://news.harvard.edu/gazette/story/2016/07/where-women-once-ruled/"
+    },
+    {
+     "titulo": "World History Encyclopedia: Moche Civilization",
+     "url": "https://www.worldhistory.org/Moche_Civilization/"
+    }
+   ]
+  },
+  "yamato": {
+   "titulo": "Japão no fim do período Kofun",
+   "periodo": "século VI (501–600)",
+   "resumo": "Governantes da região de Yamato lideravam alianças de famílias poderosas. Seus mortos eram postos em grandes montes de terra, os kofun. Ainda neste século, o budismo e novas técnicas chegaram pela península Coreana.",
+   "povos": [
+    {
+     "texto": "Agricultores do arroz viviam nas planícies, ao lado de famílias vindas da Coreia que trabalhavam como artesãs e escribas.",
+     "base": "ambos"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Figuras de barro chamadas haniwa ficavam sobre alguns montes funerários. Elas mostram roupas, armas, casas, cavalos e músicos.",
+     "base": "arq"
+    },
+    {
+     "texto": "A elite era sepultada em câmaras de pedra com espadas, contas, coroas e arreios dourados.",
+     "base": "arq"
+    },
+    {
+     "texto": "Muitas famílias viviam em casas de chão rebaixado com um forno de barro para cozinhar o arroz no vapor.",
+     "base": "arq"
+    },
+    {
+     "texto": "O budismo foi aceito aos poucos, primeiro por algumas famílias da corte, em meio a disputas.",
+     "base": "ambos"
+    }
+   ],
+   "governo": "O soberano de Yamato dependia do apoio de clãs, que recebiam títulos e tarefas.",
+   "economia": "Arroz, ferro e trabalho especializado eram as bases do poder. Boa parte do ferro e das técnicas vinha da Coreia.",
+   "evidencias": [
+    {
+     "achado": "Túmulo de Fujinoki, em Ikaruga (fim do século VI)",
+     "mostra": "uma sela dourada cheia de animais e o sepultamento de duas pessoas"
+    },
+    {
+     "achado": "Coroas de bronze dourado",
+     "mostra": "os sinais de posição e os contatos com a Coreia"
+    }
+   ],
+   "fronteira": "O centro em Nara e Osaka é seguro; o controle de regiões afastadas era indireto.",
+   "confianca": "alta",
+   "confianca_motivo": "Há muitos túmulos escavados, e textos posteriores ajudam com cautela.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Fujinoki Tomb",
+     "url": "https://en.wikipedia.org/wiki/Fujinoki_Tomb"
+    },
+    {
+     "titulo": "World History Encyclopedia: coroa do período Kofun",
+     "url": "https://www.worldhistory.org/image/6710/kofun-period-gilt-bronze-crown/"
+    },
+    {
+     "titulo": "eScholarship: estudo sobre o período Kofun",
+     "url": "https://escholarship.org/uc/item/6mw435f6"
+    }
+   ]
+  },
+  "coreia": {
+   "titulo": "Três Reinos da Coreia",
+   "periodo": "século VI (501–600)",
+   "resumo": "Koguryo, ao norte, Paekche, a sudoeste, e Silla, a sudeste, disputavam a península Coreana e terras vizinhas. As três cortes adotaram o budismo e trocavam presentes com a China e o Japão. Silla cresceu muito neste século.",
+   "povos": [
+    {
+     "texto": "Eram povos aparentados, com cortes e costumes próprios. Koguryo reunia ainda grupos da Manchúria.",
+     "base": "ambos"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "No reino de Paekche, o rei Muryeong foi posto em 525, e a rainha em 529, numa câmara de tijolos com coroas, joias e uma pedra que pedia licença aos deuses da terra.",
+     "base": "arq"
+    },
+    {
+     "texto": "A elite de Silla era enterrada sob montes de pedra e terra, com cintos, brincos e coroas de ouro.",
+     "base": "arq"
+    },
+    {
+     "texto": "Murais de túmulos de Koguryo mostram casas, caçadas, danças e, mais tarde, os animais guardiões das quatro direções.",
+     "base": "arq"
+    },
+    {
+     "texto": "Silla adotou o budismo como religião da corte na década de 520 e construiu grandes templos.",
+     "base": "ambos"
+    }
+   ],
+   "governo": "Cada reino tinha rei, nobres e uma ordem de cargos. Em Silla, o nascimento definia até onde uma pessoa podia chegar.",
+   "economia": "Arroz, painço e ferro eram produtos centrais. Navios ligavam Paekche ao sul da China e ao Japão.",
+   "evidencias": [
+    {
+     "achado": "Túmulo do rei Muryeong, em Gongju (525)",
+     "mostra": "um dos raros túmulos reais coreanos com nome e data"
+    },
+    {
+     "achado": "Montes funerários de Gyeongju",
+     "mostra": "a riqueza de Silla, com coroas e adornos de ouro"
+    }
+   ],
+   "fronteira": "As capitais são certas, mas os limites mudaram várias vezes, sobretudo no vale do rio Han.",
+   "confianca": "alta",
+   "confianca_motivo": "Túmulos, inscrições e crônicas confirmam os reinos.",
+   "fontes": [
+    {
+     "titulo": "World History Encyclopedia: The Tomb of King Muryeong",
+     "url": "https://www.worldhistory.org/article/963/the-tomb-of-king-muryeong/"
+    },
+    {
+     "titulo": "Wikipedia: Tomb of King Muryeong",
+     "url": "https://en.wikipedia.org/wiki/Tomb_of_King_Muryeong"
+    },
+    {
+     "titulo": "UNESCO: Gyeongju Historic Areas",
+     "url": "https://whc.unesco.org/en/list/976/"
+    }
+   ]
+  }
+ },
+ "curtas": {
+  "khoisan": {
+   "texto": "No sul e sudoeste da África viviam caçadores-coletores e pastores de ovelhas, antepassados de povos khoisan. Faziam contas de casca de ovo de avestruz, usavam arco e acampavam conforme a água e a estação. No leste úmido já havia agricultores com ferro e gado.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "PLoS One: contas de ovo de avestruz e pastoreio na África",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6880992"
+    },
+    {
+     "titulo": "PLoS One: chegada dos rebanhos ao sul da África",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4546641"
+    }
+   ]
+  },
+  "lydenburg": {
+   "texto": "No nordeste da África do Sul, agricultores que falavam línguas bantas criavam gado, plantavam milheto e sorgo e fundiam ferro. Em Lydenburg, enterraram sete cabeças de barro, feitas por volta do ano 500. Talvez fossem usadas em cerimônias, mas ninguém sabe ao certo.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "EBSCO: Lydenburg heads",
+     "url": "https://www.ebsco.com/research-starters/visual-arts/lydenburg-bantus-sculpt-life-size-terra-cotta-heads"
+    },
+    {
+     "titulo": "South African History Online: primeiros agricultores",
+     "url": "https://www.sahistory.org.za/article/grade-5-term-2-first-farmers-southern-africa"
+    }
+   ]
+  },
+  "australia": {
+   "texto": "Centenas de povos aborígenes viviam da caça, da pesca, da coleta e do manejo da paisagem com fogo. Em Budj Bim, no sudeste, o povo gunditjmara mantinha canais e armadilhas de pedra para enguias, feitos muito antes. Ritos, cantos e laços de parentesco uniam as pessoas à terra.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "UNESCO: Budj Bim Cultural Landscape",
+     "url": "https://whc.unesco.org/en/list/1577/"
+    },
+    {
+     "titulo": "National Museum of Australia: Budj Bim",
+     "url": "https://nma.gov.au/defining-moments/resources/budj-bim-cultural-landscape"
+    }
+   ]
+  },
+  "tasmania": {
+   "texto": "Isolados da Austrália pelo mar havia milênios, os povos da Tasmânia caçavam cangurus e aves e colhiam mariscos. Montes de conchas e marcas de cabanas de casca e madeira mostram seus acampamentos. A datação de cada cabana neste século é incerta.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Aboriginal Heritage Tasmania: hut depressions",
+     "url": "https://www.aboriginalheritage.tas.gov.au/cultural-heritage/aboriginal-hut-depressions"
+    },
+    {
+     "titulo": "Aboriginal Heritage Tasmania: shell middens",
+     "url": "https://www.aboriginalheritage.tas.gov.au/cultural-heritage/aboriginal-shell-middens"
+    }
+   ]
+  },
+  "siberia": {
+   "texto": "A vastidão da Sibéria era ocupada por muitos povos de caçadores e pescadores, não por um só grupo. Barcos, trenós, peles e arcos eram essenciais, e as aldeias variavam com os rios e as estações. O DNA antigo mostra longas migrações na região, mas os nomes desses povos no século VI não são conhecidos.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Nature: pré-história dos povos urálicos e ienisseianos",
+     "url": "https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/s41586-025-09189-3_1.pdf"
+    },
+    {
+     "titulo": "Royal Society: The ancient Yakuts",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4275892"
+    }
+   ]
+  },
+  "chade": {
+   "texto": "Entre o lago Chade e as savanas da África Central, famílias plantavam sorgo e milheto e criavam gado. Em Daima, na Nigéria, casas de barro refeitas no mesmo lugar formaram uma colina. Seus moradores já usavam ferro e faziam figuras de animais.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Daima",
+     "url": "https://www.wikipedia.com/wiki/Daima"
+    },
+    {
+     "titulo": "Afrique, Archéologie & Arts: arqueologia do Kanem",
+     "url": "https://journals.openedition.org/aaa/2863"
+    }
+   ]
+  },
+  "artico": {
+   "texto": "Nas costas do Alasca, comunidades caçavam morsas, focas e baleias e viviam em casas meio enterradas. A cultura Ipiutak sepultava alguns mortos com peças de marfim muito trabalhadas. Mais a leste, os tuniit, ou povo Dorset, usavam lamparinas de óleo de foca e viviam sem cães de trenó.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "EBSCO: Ipiutak culture",
+     "url": "https://ebsco.com/research-starters/anthropology/ipiutak-culture"
+    },
+    {
+     "titulo": "University of Alaska Museum: Birnirk culture",
+     "url": "https://www.uaf.edu/museum/collections/archaeo/online-exhibits/paleo-eskimo-cultures/birnirk-culture/"
+    },
+    {
+     "titulo": "The Canadian Encyclopedia: Dorset Culture",
+     "url": "https://thecanadianencyclopedia.ca/en/article/dorset-culture"
+    }
+   ]
+  },
+  "brasilcentral": {
+   "texto": "No cerrado e no planalto do Brasil viviam tanto caçadores-coletores quanto grupos que plantavam e faziam cerâmica. Alguns usavam potes simples da chamada tradição Una em abrigos e aldeias. Seus nomes e línguas neste século não são conhecidos.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Redalyc: ceramistas do Planalto Central",
+     "url": "https://www.redalyc.org/journal/3940/394065337009/394065337009.pdf"
+    },
+    {
+     "titulo": "Revista do MAE-USP: Discutindo a tradição Aratu",
+     "url": "https://periodicos.usp.br/revmae/article/download/107025/105592/189264"
+    }
+   ]
+  },
+  "amazonia": {
+   "texto": "Aldeias às margens dos rios amazônicos plantavam mandioca, milho e árvores úteis, pescavam e faziam cerâmica. O lixo orgânico e o fogo criaram solos escuros e férteis, a terra preta. Não era uma floresta vazia de agricultores, como o rótulo antigo dá a entender.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Estudos Avançados (USP): arqueologia da Amazônia central",
+     "url": "https://www.scielo.br/j/ea/a/tvsv6gwGHDQFXdXwFjPXZDH/?lang=pt"
+    },
+    {
+     "titulo": "Revista Amazônica (UFPA): cerâmicas da Amazônia central",
+     "url": "https://periodicos.ufpa.br/index.php/amazonica/article/download/406/614"
+    }
+   ]
+  },
+  "marajo": {
+   "texto": "Na ilha de Marajó, comunidades erguiam morros de terra, os tesos, para viver acima das cheias. Pescavam, cuidavam de plantas e modelavam cerâmicas pintadas e gravadas. Alguns mortos recebiam um segundo enterro em grandes urnas com rostos.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "UC Berkeley ORIAS: Ancient Marajó",
+     "url": "https://orias.berkeley.edu/resources-teachers/societies-americas/ancient-maraj%C3%B3"
+    },
+    {
+     "titulo": "Revista Hawò (UFG): cerâmica marajoara",
+     "url": "https://revistas.ufg.br/hawo/article/download/84619/44812/432722"
+    }
+   ]
+  },
+  "subartico": {
+   "texto": "Nas florestas do Canadá, grupos caçavam alce e caribu, pescavam e viajavam entre lagos. Perto da fronteira atual com os Estados Unidos, usavam potes de fundo pontudo da cultura Laurel. Restos microscópicos mostram que um pouco de milho já chegava ali por volta do ano 500.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "American Antiquity: milho no norte da América do Norte",
+     "url": "https://www.cambridge.org/core/journals/american-antiquity/article/northernmost-precontact-maize-in-north-america/23C8A5FCEC842EE70A7605CB91326117"
+    },
+    {
+     "titulo": "NPS: Initial Woodland",
+     "url": "https://www.nps.gov/articles/000/initial-woodland.htm"
+    }
+   ]
+  },
+  "bosquesleste": {
+   "texto": "Nas matas do leste da América do Norte, aldeias combinavam caça, pesca, nozes e plantas cultivadas, como girassol e quenopódio. As grandes redes de trocas de séculos anteriores haviam diminuído. Muitas famílias viviam em povoados pequenos, com cerâmica para cozinhar.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Yale eHRAF: Late Woodland",
+     "url": "https://ehrafarchaeology.yale.edu/traditions/nn67/description"
+    },
+    {
+     "titulo": "Met: Eastern and Central North America, 500–1000",
+     "url": "https://www.metmuseum.org/toah/ht/06/na.html"
+    }
+   ]
+  },
+  "ugricos": {
+   "texto": "Entre os Urais e o rio Ob, povos ligados às línguas fino-úgricas viviam da caça, da pesca e das peles. Figuras de bronze de aves, ursos e pessoas eram usadas em ritos e túmulos. A ligação de cada sítio com uma língua continua incerta.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Archaeology, Ethnology & Anthropology of Eurasia: bronzes de Zeleny Yar",
+     "url": "https://journal.archaeology.nsc.ru/jour/article/download/1160/764"
+    },
+    {
+     "titulo": "Instituto de Arqueologia de Novosibirsk: prata importada na Sibéria",
+     "url": "https://archaeology.nsc.ru/en/publications/jr-aeae-en/21-49-1/annot-07/"
+    }
+   ]
+  },
+  "bisao": {
+   "texto": "Nas Grandes Planícies, grupos móveis conduziam manadas de bisões para armadilhas e penhascos, como Head-Smashed-In. A carne era seca, os ossos eram fervidos para tirar gordura e o couro virava roupa e tenda. Caçavam a pé, com cães, pois não havia cavalos na América.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "UNESCO: Head-Smashed-In Buffalo Jump",
+     "url": "https://whc.unesco.org/en/list/158"
+    },
+    {
+     "titulo": "The Canadian Encyclopedia: Head-Smashed-In",
+     "url": "https://thecanadianencyclopedia.ca/en/article/head-smashed-in-buffalo-jump"
+    }
+   ]
+  },
+  "sudoeste": {
+   "texto": "No sudoeste da América do Norte, muitos povos já plantavam milho, feijão e abóbora. No planalto, moravam em casas meio enterradas e faziam cestos e as primeiras cerâmicas; no deserto do Arizona, os hohokam abriam canais. Chamá-los só de caçadores é um erro do mapa base.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "NPS, Mesa Verde: Step House",
+     "url": "https://www.nps.gov/meve/learn/historyculture/step_house.htm"
+    },
+    {
+     "titulo": "NPS, Mesa Verde: cronologia",
+     "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/MEVE%20ep_activity3_chronology.pdf"
+    },
+    {
+     "titulo": "Arizona State Museum: Hohokam",
+     "url": "https://statemuseum.arizona.edu/online-exhibit/culture-history-southern-arizona/hohokam"
+    }
+   ]
+  },
+  "indianorte": {
+   "texto": "No século VI, o Império Gupta se desfez e reinos locais, como o dos Maukharis em Kanauj, disputaram o norte da Índia. Aldeias viviam de arroz, trigo e gado. Brâmanes, templos e mosteiros budistas, como Nalanda, recebiam terras registradas em placas de cobre.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "World History Encyclopedia: Harsha",
+     "url": "https://www.worldhistory.org/trans/pt/1-14459/harsha/"
+    },
+    {
+     "titulo": "Scroll.in: as ruínas de Nalanda",
+     "url": "https://scroll.in/article/985565/what-the-ruins-of-the-original-nalanda-university-tell-us-about-an-old-civilisation-of-india"
+    }
+   ]
+  },
+  "pampas": {
+   "texto": "Nos Pampas e no norte da Patagônia, famílias caçavam guanacos, emas e veados com boleadeiras e arco. Seguiam a água e os animais em grupos móveis. Em alguns lugares, os ossos dos mortos eram arrumados de novo em enterros cuidadosos.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "EurekAlert: caçadores da Patagônia e dos Pampas",
+     "url": "https://www.eurekalert.org/news-releases/1117416"
+    },
+    {
+     "titulo": "PNAS: animais e caçadores do Pampa e da Patagônia",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10334724"
+    }
+   ]
+  },
+  "plato": {
+   "texto": "No planalto do noroeste da América do Norte, rios cheios de salmão alimentavam aldeias de inverno. As famílias viviam em casas redondas meio enterradas e guardavam peixe seco em covas. Keatley Creek, no Canadá, já crescia rumo a uma grande aldeia.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Simon Fraser University: Keatley Creek",
+     "url": "https://sfu.ca/archaeology/museum/exhibits/past-exhibits/keatley-creek/occupation-at-keatley-creek.html"
+    }
+   ]
+  },
+  "sami": {
+   "texto": "No norte da Escandinávia e da Finlândia viviam antepassados dos sámis, caçadores de renas selvagens, pescadores e negociantes de peles. Usavam barcos, esquis e abrigos portáteis. A criação de grandes rebanhos de renas só viria muito depois.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Springer: fogueiras em fileira e o povo sámi",
+     "url": "https://link.springer.com/chapter/10.1007/978-3-030-05029-0_5"
+    },
+    {
+     "titulo": "J. of Archaeological Research: pastoreio de renas na Fino-Escandinávia",
+     "url": "https://link.springer.com/10.1007/s10814-022-09182-8"
+    }
+   ]
+  },
+  "aguada": {
+   "texto": "No noroeste da Argentina e no norte do Chile viviam agricultores e criadores de lhamas, e não apenas caçadores. Entre os séculos VI e VII, no vale de Ambato, crescia a tradição que hoje chamamos La Aguada. Suas cerâmicas escuras mostram felinos e personagens com máscaras.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Cambridge: arqueologia do vale de Ambato",
+     "url": "https://resolve.cambridge.org/core/product/4ECB1E6C52CD94D24E68DDE0E969671A/core-reader"
+    },
+    {
+     "titulo": "Boletín de Arqueología PUCP: La Aguada",
+     "url": "https://revistas.pucp.edu.pe/index.php/boletindearqueologia/article/download/1674/1617"
+    }
+   ]
+  },
+  "madagascar": {
+   "texto": "Madagascar tinha poucos habitantes no século VI, e o começo do povoamento ainda é discutido. As primeiras provas fortes de plantas asiáticas, como arroz e feijão-mungo, vêm de séculos posteriores. Os vazimbas são antepassados lembrados na tradição oral, sem sítio que os confirme por esse nome.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "PNAS: plantas asiáticas em Madagascar",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4914162"
+    },
+    {
+     "titulo": "Universidade de Oxford: colonização de Madagascar",
+     "url": "https://www.ox.ac.uk/node/508969"
+    }
+   ]
+  },
+  "costanoroeste": {
+   "texto": "Na costa do Pacífico norte, aldeias viviam do salmão, das focas e dos mariscos. Casas de tábuas de cedro abrigavam famílias aparentadas. Em alguns lugares, muros baixos de pedra na praia aumentavam a produção de mariscos.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Archaeology Magazine: The Edible Seascape",
+     "url": "https://archaeology.org/issues/online/features/the-edible-seascape/"
+    },
+    {
+     "titulo": "American Antiquity: maricultura antiga na costa noroeste",
+     "url": "https://www.cambridge.org/core/journals/american-antiquity/article/ancient-shellfish-mariculture-on-the-northwest-coast-of-north-america/8C46617D1889ACB39E0831108AEEC0F5"
+    }
+   ]
+  },
+  "caribe": {
+   "texto": "No norte da Venezuela e nas Antilhas viviam povos agricultores de tradição saladoide, vindos em parte da bacia do Orinoco. Assavam pão de mandioca em chapas de barro, pescavam e faziam potes pintados de branco e vermelho. Navegavam em canoas entre as ilhas.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "B. Bérard: The Saladoid",
+     "url": "https://hal.univ-antilles.fr/hal-00968898/document"
+    },
+    {
+     "titulo": "Penn State: plantas em Tibes, Porto Rico",
+     "url": "https://pure.psu.edu/en/publications/paleoethnobotanical-research-at-tibes/"
+    }
+   ]
+  },
+  "visigodos": {
+   "texto": "Na Hispânia, reis visigodos governavam uma maioria de origem romana a partir de Toledo. Leovigildo fundou a cidade de Recópolis em 578, com muralha, igreja e casa da moeda. Em 589, seu filho Recaredo levou a corte ao catolicismo.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Harvard Gazette: Reccopolis Revealed",
+     "url": "https://news.harvard.edu/gazette/story/newsplus/reccopolis-revealed-the-first-geomagnetic-mapping-of-the-early-medieval-visigothic-royal-town/"
+    },
+    {
+     "titulo": "Wikipedia: Treasure of Guarrazar",
+     "url": "https://en.wikipedia.org/wiki/Treasure_of_Guarrazar"
+    }
+   ]
+  },
+  "malaca": {
+   "texto": "Na península Malaia, pequenos portos recebiam mercadores da Índia, da China e das ilhas. No vale de Bujang, inscrições budistas e fornos de ferro mostram fé e trabalho em contato com o mar. A população local adaptou ideias indianas aos seus costumes.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "J. Royal Asiatic Society: Revisiting the Bujang Valley",
+     "url": "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/revisiting-the-bujang-valley-a-southeast-asian-entrepot-complex-on-the-maritime-trade-route/D931B87F7F7EA4D96885CA2BBCDD806D"
+    },
+    {
+     "titulo": "Al Jazeera: estupa de Bukit Choras",
+     "url": "https://www.aljazeera.com/news/2024/3/10/ancient-find-reveals-new-evidence-of-malaysias-multicultural-past"
+    }
+   ]
+  },
+  "ayacucho": {
+   "texto": "Na região de Ayacucho, no Peru, cresciam as aldeias que dariam origem ao Estado wari. Seus moradores plantavam milho e batata em encostas, criavam lhamas e festejavam com chicha. Neste século, ainda era cedo para falar em império.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "PNAS: Cerro Baúl e a chicha",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1297684"
+    },
+    {
+     "titulo": "Archaeology Magazine: tumba imperial wari",
+     "url": "https://archaeology.org/issues/online/collection/peru-wari-imperial-tomb-discovered/"
+    }
+   ]
+  },
+  "titicaca": {
+   "texto": "Às margens do lago Titicaca, Tiwanaku ganhava força como cidade e centro religioso. Famílias plantavam batata e quinoa em canteiros elevados, criavam lhamas e pescavam. Seu maior alcance pelos Andes viria nos séculos seguintes.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "UC Berkeley ORIAS: Tiwanaku",
+     "url": "https://orias.berkeley.edu/node/268"
+    },
+    {
+     "titulo": "Latin American Antiquity: tabuletas de rapé tiwanaku",
+     "url": "https://www.cambridge.org/core/journals/latin-american-antiquity/article/new-insights-into-the-tiwanaku-style-of-snuff-trays-from-san-pedro-de-atacama-northern-chile/5EFB6CAE58F72786ECEDC0EF99874E6D"
+    }
+   ]
+  },
+  "bengala": {
+   "texto": "Em Bengala, arrozais, rios e mosteiros budistas marcavam a paisagem. O rei Shashanka, de Gauda, governou da passagem do século VI para o VII. Em Karnasuvarna, selos de barro identificam o mosteiro de Raktamrittika.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Banglapedia: Karnasuvarna",
+     "url": "https://en.banglapedia.org/index.php/Karnasuvarna"
+    },
+    {
+     "titulo": "Banglapedia: Raktamrttika Mahavihara",
+     "url": "https://en.banglapedia.org/index.php/Raktamrttika_Mahavihara"
+    }
+   ]
+  },
+  "kamarupa": {
+   "texto": "No vale do Brahmaputra, em Assam, o reino de Kamarupa era governado pela família Varman. Placas de cobre registram terras doadas a brâmanes, enquanto povos das colinas mantinham línguas e costumes próprios. O arroz e os búfalos sustentavam as aldeias.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Banglapedia: Karnasuvarna",
+     "url": "https://en.banglapedia.org/index.php/Karnasuvarna"
+    },
+    {
+     "titulo": "World History Encyclopedia: Harsha",
+     "url": "https://www.worldhistory.org/trans/pt/1-14459/harsha/"
+    }
+   ]
+  },
+  "iemen": {
+   "texto": "No Iêmen, o reino de Himyar vivia de campos irrigados e do comércio de incenso. Axum o derrotou na década de 520; depois, Abraha governou e registrou em pedra o conserto da barragem de Marib em 548. Os persas tomaram a região por volta de 570, e judeus e cristãos viviam ao lado de outros cultos.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Universidade de Jena: inscrição de Abraha em Marib",
+     "url": "https://gw.uni-jena.de/phifakmedia/19390/38-a-new-dabraha-inscription-from-the-great-dam-of-marib-in-psas-34-2004-s-221-230.pdf"
+    },
+    {
+     "titulo": "CNR, DASI: inscrição sul-arábica",
+     "url": "https://dasi.cnr.it/csai-epi-2413"
+    }
+   ]
+  },
+  "oma": {
+   "texto": "Mazun era um nome persa para Omã. Tribos árabes, agricultores de tâmaras e marinheiros viviam entre a costa e as montanhas, sob influência sassânida. Escavações indicam que essa presença persa talvez tenha sido menos intensa do que se pensava.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "H. Munt: Oman and late Sasanian imperialism",
+     "url": "https://eprints.whiterose.ac.uk/124493/1/Oman_and_late_Sasanian_imperialism.pdf"
+    }
+   ]
+  },
+  "hejaz": {
+   "texto": "No oeste da Arábia, oásis como Yathrib, futura Medina, cultivavam tâmaras, e tribos criavam camelos. Meca era um lugar de culto e comércio segundo textos posteriores. Um pergaminho muito antigo do Alcorão, guardado em Birmingham, foi feito da pele de um animal que viveu entre 568 e 645, mas há pouca arqueologia do século VI nas duas cidades.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Universidade de Birmingham: The Birmingham Qur’an",
+     "url": "https://www.birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/birmingham-quran"
+    }
+   ]
+  },
+  "gana": {
+   "texto": "No sul da atual Mauritânia e no Mali, criadores de gado, agricultores e ferreiros formavam comunidades ligadas por trocas. Elas são antepassadas do mundo que originaria o reino de Gana. As primeiras notícias escritas desse reino são apenas do século VIII.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "World History Encyclopedia: Ghana Empire",
+     "url": "https://www.worldhistory.org/Ghana_Empire/"
+    },
+    {
+     "titulo": "Journal of African History: Jenne-jeno",
+     "url": "https://resolve.cambridge.org/core/journals/journal-of-african-history/article/abs/inland-niger-delta-before-the-empire-of-mali-evidence-from-jennejeno/111CBA0644CA0D9EE7B3210C7A8F50F6"
+    }
+   ]
+  },
+  "jenne": {
+   "texto": "Jenné-jeno, no Mali, era uma cidade formada por vários bairros próximos, sobre pequenas colinas. Ali viviam ferreiros, oleiros, pescadores e plantadores de arroz africano. Cresceu sem sinais claros de palácio ou rei.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Journal of African History: Jenne-jeno",
+     "url": "https://resolve.cambridge.org/core/journals/journal-of-african-history/article/abs/inland-niger-delta-before-the-empire-of-mali-evidence-from-jennejeno/111CBA0644CA0D9EE7B3210C7A8F50F6"
+    }
+   ]
+  },
+  "lilao": {
+   "texto": "Entre o sul da China e o norte do Vietnã viviam os povos que os chineses chamavam li e lao. Seus chefes tocavam grandes tambores de bronze em festas, guerras e cerimônias. Falavam provavelmente línguas da família tai-kadai, mas ainda não havia reinos tailandeses.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Victoria University of Wellington: tambores de bronze dos Li e Lao",
+     "url": "https://wgtn.ac.nz/chinaresearchcentre/programmes-and-projects/seminars/2017/the-bronze-drum-culture-of-the-li-and-lao-and-ethnic-relations-in-early-south-china-200-750-ce"
+    },
+    {
+     "titulo": "Heritage Science: tambores de bronze do sul da China",
+     "url": "https://heritagesciencejournal.springeropen.com/articles/10.1186/s40494-022-00808-0"
+    }
+   ]
+  },
+  "avaros": {
+   "texto": "Em 568, os ávaros, cavaleiros vindos da Ásia interior, ocuparam a planície da atual Hungria. O DNA liga sua elite à Mongólia, e homens eram enterrados com cavalos e arreios. Recebiam ouro de Constantinopla e governavam também eslavos e outros povos.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Nature: grandes famílias dos ávaros reveladas pelo DNA",
+     "url": "https://www.nature.com/articles/s41586-024-07312-4.pdf"
+    },
+    {
+     "titulo": "Archaeology Magazine: Avars, DNA e sociedade",
+     "url": "https://archaeology.org/news/2024/04/26/240429-avars-dna-social-practice/"
+    }
+   ]
+  },
+  "fogo": {
+   "texto": "Nos canais frios da Patagônia, povos do mar caçavam lobos-marinhos, pescavam e juntavam mexilhões. Montes de conchas marcam seus acampamentos, refeitos por muitas gerações. O fogo e as peles ajudavam a enfrentar o frio.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Antiquity: arqueologia do canal Beagle",
+     "url": "https://cambridge.org/core/journals/antiquity/article/chronicles-of-onaashaga-archaeology-in-the-beagle-channel-tierra-del-fuego-argentina/E3A5A11F627B3B44A72FC6759D5DB184"
+    }
+   ]
+  },
+  "tamil": {
+   "texto": "No extremo sul da Índia, falantes de tâmil cultivavam arroz com a água de rios e reservatórios. No fim do século VI, a família Pallava voltou a crescer em torno de Kanchipuram. Hindus, budistas e jainistas disputavam seguidores e apoio real.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "World History Encyclopedia: Mahabalipuram",
+     "url": "https://www.worldhistory.org/Mahabalipuram/"
+    },
+    {
+     "titulo": "ASI: Mahabalipuram",
+     "url": "https://asi.nic.in/pages/WorldHeritageMahabalipuram"
+    }
+   ]
+  },
+  "funan": {
+   "texto": "No sul do Camboja e no delta do Mekong, a antiga Funan perdia espaço para o reino que os chineses chamaram Chenla. Canais ligavam Angkor Borei ao mar e serviam a aldeias de arroz. Santuários de tijolo e imagens de Shiva e Vishnu marcavam os centros do poder.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO: Oc Eo (lista indicativa)",
+     "url": "https://whc.unesco.org/document/155671"
+    },
+    {
+     "titulo": "EBSCO: Kingdom of Funan",
+     "url": "https://ebsco.com/research-starters/anthropology/kingdom-funan"
+    }
+   ]
+  },
+  "okhotsk": {
+   "texto": "Em Hokkaido, ao norte do Japão, viviam caçadores, pescadores e coletores, entre os antepassados dos ainus. Na costa norte surgia a cultura de Okhotsk, especializada em peixe e mamíferos marinhos. O nome ainu só aparece muito mais tarde.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "PMC: povos de Okhotsk e o urso",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5765509"
+    },
+    {
+     "titulo": "Wikipedia: Satsumon culture",
+     "url": "https://en.wikipedia.org/wiki/Satsumon_culture"
+    }
+   ]
+  },
+  "sambaquis": {
+   "texto": "No litoral sul e sudeste do Brasil ainda havia pescadores que usavam montes de conchas, os sambaquis, como lugar de vida e de enterro. No interior e na costa, chegavam grupos com cerâmica. Peixe, mariscos e plantas completavam a dieta.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Revista do MAE-USP: sambaquis e ceramistas no litoral sul",
+     "url": "https://revistas.usp.br/revmae/en/article/view/162703"
+    }
+   ]
+  },
+  "lombardos": {
+   "texto": "Os lombardos entraram na Itália em 568 e fundaram ducados ao lado de áreas ainda bizantinas. Em seus túmulos há armas, broches e cruzes de folha de ouro. Aos poucos, misturaram-se à população local e adotaram o latim e o cristianismo.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO: Longobards in Italy",
+     "url": "https://whc.unesco.org/en/list/1318"
+    }
+   ]
+  },
+  "dvaravati": {
+   "texto": "Na planície central da Tailândia, falantes de mon viviam em cidades cercadas por fossos. Tigelas, contas e imagens mostram contato com a Índia. O estilo budista de Dvaravati, famoso pelas rodas de pedra, tomava forma no fim deste século.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Met: a tradição mon de Dvaravati",
+     "url": "https://www.metmuseum.org/ja/essays/the-mon-dvaravati-tradition-of-early-north-central-thailand"
+    }
+   ]
+  },
+  "champa": {
+   "texto": "No litoral do Vietnã, os chams formavam pequenos reinos de agricultores e marinheiros. No vale sagrado de My Son, reis honravam Shiva, e inscrições usavam o sânscrito e a língua cham. Um templo de madeira ali queimou e foi refeito em tijolo por volta da virada do século.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Google Arts & Culture: My Son e Champa",
+     "url": "https://artsandculture.google.com/story/_QVh43LT97V2JQ"
+    },
+    {
+     "titulo": "Smarthistory: Dong Duong",
+     "url": "https://smarthistory.org/dong-duong-buddhist-temple-complex-vietnam"
+    }
+   ]
+  },
+  "veracruz": {
+   "texto": "Na costa do Golfo do México, cidades como El Tajín cresciam em áreas de milho, algodão e cacau. O jogo de bola tinha grande valor ritual e aparece em esculturas. A língua de seus moradores nesta época não é segura.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "World History Encyclopedia: El Tajín",
+     "url": "https://www.worldhistory.org/El_Tajin/"
+    },
+    {
+     "titulo": "INAH: El Tajín",
+     "url": "https://lugares.inah.gob.mx/en/node/4343"
+    }
+   ]
+  },
+  "montealban": {
+   "texto": "Monte Albán era a grande cidade dos zapotecas, no alto de uma montanha em Oaxaca. Famílias nobres eram enterradas em câmaras sob as casas, com urnas de barro em forma de deuses e ancestrais. Terraços na encosta abrigavam milhares de pessoas.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "INAH: Monte Albán",
+     "url": "https://lugares.inah.gob.mx/en/node/5597"
+    },
+    {
+     "titulo": "Field Museum: Monte Albán",
+     "url": "https://expeditions.fieldmuseum.org/node/2016"
+    }
+   ]
+  },
+  "blemios": {
+   "texto": "Os blêmios eram nômades do deserto entre o Nilo e o mar Vermelho, ligados aos atuais bejas. Criavam camelos e cabras, conheciam os poços e negociavam ouro e esmeraldas. O templo de Ísis em Filas, que frequentavam, foi fechado por ordem de Justiniano.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Smithsonian Magazine: minas de esmeralda e nômades",
+     "url": "https://www.smithsonianmag.com/smart-news/did-ancient-nomads-seize-control-of-a-roman-emerald-mine-in-egypt-180979712/"
+    },
+    {
+     "titulo": "Universidade de Oxford: Nomadic Empires, deserto oriental",
+     "url": "https://nomadicempires.history.ox.ac.uk/?p=308"
+    }
+   ]
+  },
+  "estepe": {
+   "texto": "Ao norte do mar Negro e do Cáucaso viviam grupos pastores, entre eles búlgaros e outros povos de língua turca. Moravam em tendas, criavam cavalos e ovelhas e serviam ora a Constantinopla, ora aos ávaros e turcos. Os cazares só formariam um Estado próprio no século seguinte.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO: The Türk Empire",
+     "url": "https://en.unesco.org/silkroad/sites/default/files/knowledge-bank-article/vol_III%20silk%20road_the%20turk%20empire.pdf"
+    },
+    {
+     "titulo": "UNESCO: Madara Rider",
+     "url": "https://whc.unesco.org/en/list/43"
+    }
+   ]
+  },
+  "java": {
+   "texto": "Em Java, aldeias de arroz conviviam com chefes que adotavam ideias hindus e budistas. As inscrições do rei Purnavarman, no oeste, são do século V. Em Batujaya, templos de tijolo budistas foram usados nesta época.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Ciaruteun inscription",
+     "url": "https://en.wikipedia.org/wiki/Ciaruteun_inscription"
+    },
+    {
+     "titulo": "Wikipedia: Batujaya",
+     "url": "https://en.wikipedia.com/wiki/Batujaya"
+    }
+   ]
+  },
+  "srilanka": {
+   "texto": "No Sri Lanka, Anuradhapura era uma grande capital budista rodeada de mosteiros e estupas. Lagos artificiais guardavam a água das chuvas para o arroz. No fim do século V, a corte havia passado por Sigiriya antes de voltar à antiga capital.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Freie Universität Berlin: Anuradhapura",
+     "url": "https://geo.fu-berlin.de/en/v/tanks-in-the-dryzone-of-sri-lanka/anuradhapura-hinterland/archaeology/index.html"
+    },
+    {
+     "titulo": "Wikipedia: Anuradhapura Kingdom",
+     "url": "https://en.wikipedia.com/wiki/Anuradhapura_Kingdom"
+    }
+   ]
+  },
+  "calusa": {
+   "texto": "No sudoeste da Flórida, comunidades viviam quase só do mar, comendo peixes e moluscos. Faziam redes, anzóis e canoas e moravam sobre montes de conchas. Não precisavam do milho para manter aldeias fixas.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Florida Museum: Pineland",
+     "url": "https://www.floridamuseum.ufl.edu/envarch/research/florida/pineland/"
+    },
+    {
+     "titulo": "Archaeology Magazine: capital calusa",
+     "url": "https://archaeology.org/issues/september-october-2021/features/florida-calusa-capital/"
+    }
+   ]
+  },
+  "norte": {
+   "texto": "Frísios e saxões viviam no litoral do mar do Norte. Os frísios moravam em terps, montes que protegiam casas e gado das marés; os saxões cremavam ou enterravam os mortos com broches e potes. Navegavam, criavam gado e negociavam com francos e povos da Britânia.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Fries Museum: fíbula de Wijnaldum",
+     "url": "https://www.friesmuseum.nl/en/collection/icons/fibula-from-wijnaldum"
+    },
+    {
+     "titulo": "Universidade de Heidelberg: cemitérios saxões",
+     "url": "https://journals.ub.uni-heidelberg.de/index.php/nnu/article/view/62850/55357"
+    }
+   ]
+  },
+  "kent": {
+   "texto": "No século VI, povos de língua germânica dominavam o sul e o leste da Britânia, em vários pequenos reinos. Em Kent, mulheres ricas usavam broches com granadas vermelhas vindas de longe. O rei Etelberto recebeu missionários de Roma em 597.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Antiquity: Polychrome jewellery in Kent",
+     "url": "https://www.cambridge.org/core/journals/antiquity/article/polychrome-jewellery-in-kent/B58F47689EA92AF050BA55C63A554101"
+    },
+    {
+     "titulo": "Wikipedia: Finglesham Anglo-Saxon cemetery",
+     "url": "https://en.wikipedia.org/wiki/Finglesham_Anglo-Saxon_cemetery"
+    }
+   ]
+  },
+  "eslavos": {
+   "texto": "Povos eslavos espalhavam-se pela Europa central e pelos Bálcãs. Viviam em aldeias de casas pequenas, meio enterradas e com forno num canto, e costumavam cremar os mortos. O DNA antigo confirma que houve grande movimento de pessoas, e não apenas troca de costumes.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Korchak culture",
+     "url": "https://en.wikipedia.org/wiki/Korchak_culture"
+    },
+    {
+     "titulo": "Universidade de Turku: DNA e migração eslava",
+     "url": "https://www.utupub.fi/bitstreams/ab1ea707-4d61-40f7-94da-de277f63aaa2/download"
+    }
+   ]
+  },
+  "danubio": {
+   "texto": "Na região do médio Danúbio viveram ostrogodos, lombardos, gépidas e, depois, eslavos e ávaros. Os ostrogodos tinham seu reino na Itália, destruído por Constantinopla em 553. Túmulos com broches e armas mostram uma área de muitas misturas.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO: Longobards in Italy",
+     "url": "https://whc.unesco.org/en/list/1318"
+    },
+    {
+     "titulo": "Archaeology Magazine: Avars, DNA e sociedade",
+     "url": "https://archaeology.org/news/2024/04/26/240429-avars-dna-social-practice/"
+    }
+   ]
+  },
+  "escandinavia": {
+   "texto": "Na Suécia e na Dinamarca, fazendas criavam gado e plantavam cevada em volta de casas compridas. Em Vendel e depois em Valsgärde, líderes foram sepultados em barcos, com capacetes, espadas e animais. Em Gotland, pedras gravadas lembravam os mortos.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Vendel",
+     "url": "https://en.wikipedia.org/wiki/Vendel"
+    },
+    {
+     "titulo": "Wikipedia: Picture stone",
+     "url": "https://en.wikipedia.org/wiki/Picture_stone"
+    }
+   ]
+  },
+  "fiji": {
+   "texto": "Em Fiji, aldeias cultivavam inhame e taro, pescavam em recifes e faziam cerâmica. Nas dunas de Sigatoka, o solo guardou cozinhas e pegadas da vida diária, com mudança no estilo dos potes no século VI. Tonga e Samoa já eram habitadas, mas ainda não havia império tonganês.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Asian Perspectives: Sigatoka e a pré-história de Fiji",
+     "url": "https://muse.jhu.edu/article/190214"
+    },
+    {
+     "titulo": "Antiquity: Stone architecture and the early Tongan chiefdom",
+     "url": "https://resolve.cambridge.org/core/journals/antiquity/article/stone-architecture-monumentality-and-the-rise-of-the-early-tongan-chiefdom/70C80CE4874CB148C9873D72EED6CE25"
+    }
+   ]
+  },
+  "arakan": {
+   "texto": "No litoral da atual Mianmar, os reis de Arakan tinham capital em Dhanyawadi e, depois, em Vesali. Moedas e inscrições mostram contatos com a Índia e devoção budista e hindu. A planície de arroz alimentava as cidades.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "ANU: Arakan antes de Pagan",
+     "url": "https://openresearch-repository.anu.edu.au/handle/1885/47122"
+    },
+    {
+     "titulo": "Wikipedia: Waithali Kingdom",
+     "url": "https://en.wikipedia.org/wiki/Waithali_kingdom"
+    }
+   ]
+  },
+  "dumnonia": {
+   "texto": "No sudoeste da Britânia, falantes de uma língua celta mantinham o reino da Dumnônia. Em Tintagel, sobre o mar, foram achados vidros e ânforas de vinho e azeite do Mediterrâneo. A elite local recebia luxos quando o resto da ilha quase não os via.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "English Heritage: Tintagel",
+     "url": "https://www.english-heritage.org.uk/visit/places/tintagel-castle/history-and-legend/history/research"
+    }
+   ]
+  },
+  "bretanha": {
+   "texto": "Migrantes da Britânia levaram sua língua celta ao oeste da atual França. Broërec era a área ligada ao chefe Waroc, conhecido por Gregório de Tours. Agricultores e pequenas igrejas organizavam a vida, com autonomia diante dos francos.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Université de Bretagne Occidentale, M. Coumert: migração bretã",
+     "url": "https://dsi.univ-brest.fr/digitalAssets/36/36980_3.-Coumert.pdf"
+    },
+    {
+     "titulo": "Routledge, W. Davies: Brittany in the Early Middle Ages",
+     "url": "https://www.routledge.com/Brittany-in-the-Early-Middle-Ages-Texts-and-Societies/Davies/p/book/9781138375277"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,3291 @@
+{
+ "id": "1900",
+ "resumo": "No século XIX, fábricas, trens, navios a vapor e telégrafos encurtaram o mundo. Potências europeias, os Estados Unidos e o Japão tomaram terras em quase todos os continentes, e nas últimas duas décadas dividiram a África. A escravidão legal acabou nas Américas, mas trabalho forçado, guerras coloniais e fomes mataram milhões. O mapa mistura momentos diferentes do século.",
+ "nomes": {
+  "Russian Empire": {
+   "pt": "Império Russo",
+   "ficha": "russia"
+  },
+  "Manchu Empire": {
+   "pt": "China Qing",
+   "ficha": "qing"
+  },
+  "Canada": {
+   "pt": "Canadá",
+   "curta": "canada"
+  },
+  "United States of America": {
+   "pt": "Estados Unidos",
+   "ficha": "eua"
+  },
+  "Brazil": {
+   "pt": "Brasil",
+   "ficha": "brasil"
+  },
+  "British Raj": {
+   "pt": "Índia Britânica",
+   "ficha": "india"
+  },
+  "Ottoman Empire": {
+   "pt": "Império Otomano",
+   "ficha": "otomano"
+  },
+  "Argentina": {
+   "pt": "Argentina",
+   "curta": "argentina"
+  },
+  "Western Australia (UK)": {
+   "pt": "Austrália Ocidental",
+   "ficha": "australia"
+  },
+  "Arabia": {
+   "pt": "Arábia central",
+   "nota": "Não havia um Estado único com esse nome.",
+   "curta": "arabia"
+  },
+  "Greenland": {
+   "pt": "Groenlândia",
+   "curta": "groenlandia"
+  },
+  "Egypt": {
+   "pt": "Egito",
+   "curta": "egito"
+  },
+  "Mexico": {
+   "pt": "México",
+   "curta": "mexico"
+  },
+  "Persia": {
+   "pt": "Pérsia",
+   "curta": "persia"
+  },
+  "Netherlands Indies": {
+   "pt": "Índias Orientais Holandesas",
+   "curta": "indias-holandesas"
+  },
+  "Queensland (UK)": {
+   "pt": "Queensland",
+   "ficha": "australia"
+  },
+  "Colombia": {
+   "pt": "Colômbia",
+   "curta": "colombia"
+  },
+  "Bolivia": {
+   "pt": "Bolívia",
+   "curta": "bolivia"
+  },
+  "Northern Territory (UK)": {
+   "pt": "Território do Norte (Austrália)",
+   "nota": "Em 1900 era administrado pela Austrália do Sul.",
+   "ficha": "australia"
+  },
+  "Venezuela": {
+   "pt": "Venezuela",
+   "curta": "venezuela"
+  },
+  "South Australia (UK)": {
+   "pt": "Austrália do Sul",
+   "ficha": "australia"
+  },
+  "Peru": {
+   "pt": "Peru",
+   "curta": "peru"
+  },
+  "Sokoto Caliphate": {
+   "pt": "Califado de Sokoto",
+   "ficha": "sokoto"
+  },
+  "New South Wales (UK)": {
+   "pt": "Nova Gales do Sul",
+   "ficha": "australia"
+  },
+  "Chile": {
+   "pt": "Chile",
+   "curta": "chile"
+  },
+  "Sweden–Norway": {
+   "pt": "Suécia e Noruega",
+   "curta": "suecia-noruega"
+  },
+  "French Indochina": {
+   "pt": "Indochina Francesa",
+   "curta": "indochina"
+  },
+  "Afghanistan": {
+   "pt": "Afeganistão",
+   "curta": "afeganistao"
+  },
+  "Rattanakosin Kingdom": {
+   "pt": "Sião (Tailândia)",
+   "curta": "siao"
+  },
+  "Austria Hungary": {
+   "pt": "Áustria-Hungria",
+   "curta": "austria-hungria"
+  },
+  "Spain": {
+   "pt": "Espanha",
+   "curta": "espanha"
+  },
+  "Cape Colony": {
+   "pt": "Colônia do Cabo",
+   "ficha": "africa-do-sul"
+  },
+  "France": {
+   "pt": "França",
+   "curta": "franca"
+  },
+  "Germany": {
+   "pt": "Alemanha",
+   "curta": "alemanha"
+  },
+  "Ecuador": {
+   "pt": "Equador",
+   "curta": "equador"
+  },
+  "Papua New Guinea": {
+   "pt": "Leste da Nova Guiné",
+   "nota": "O nome é moderno; em 1900 a área era dividida entre Alemanha e Reino Unido.",
+   "curta": "nova-guine"
+  },
+  "Algeria": {
+   "pt": "Argélia",
+   "curta": "argelia"
+  },
+  "Morocco": {
+   "pt": "Marrocos",
+   "curta": "marrocos"
+  },
+  "Imperial Japan": {
+   "pt": "Japão Imperial",
+   "ficha": "japao"
+  },
+  "Tukular Caliphate": {
+   "pt": "Império Tuculor",
+   "nota": "Retrato de antes de 1893; em 1900 era território francês.",
+   "curta": "tukular"
+  },
+  "Madagascar": {
+   "pt": "Madagascar",
+   "nota": "Em 1900 a ilha toda já era colônia francesa.",
+   "curta": "imerina"
+  },
+  "Malaya": {
+   "pt": "Malásia britânica e norte de Bornéu",
+   "curta": "malaia"
+  },
+  "Portuguese East Africa": {
+   "pt": "Moçambique",
+   "curta": "mocambique"
+  },
+  "United Kingdom of Great Britain and Ireland": {
+   "pt": "Reino Unido da Grã-Bretanha e Irlanda",
+   "ficha": "reino-unido"
+  },
+  "Kanem-Bornu": {
+   "pt": "Bornu",
+   "nota": "Em 1900 o Estado já tinha sido desfeito e repartido.",
+   "curta": "bornu"
+  },
+  "Transvaal": {
+   "pt": "Transvaal",
+   "ficha": "africa-do-sul"
+  },
+  "Sultanate of Utetera": {
+   "pt": "Domínio de Tippu Tip (Utetera)",
+   "nota": "Retrato das décadas de 1870 e 1880; em 1900 era Estado Livre do Congo.",
+   "curta": "utetera"
+  },
+  "Italy": {
+   "pt": "Itália",
+   "curta": "italia"
+  },
+  "Sultanate of Zanzibar": {
+   "pt": "Zanzibar e costa suaíli",
+   "nota": "Em 1900 a parte continental estava dividida entre Alemanha e Reino Unido.",
+   "curta": "zanzibar"
+  },
+  "Ethiopia": {
+   "pt": "Etiópia",
+   "ficha": "etiopia"
+  },
+  "Paraguay": {
+   "pt": "Paraguai",
+   "curta": "paraguai"
+  },
+  "Māori": {
+   "pt": "Nova Zelândia (maoris)",
+   "nota": "Em 1900 o país era colônia britânica.",
+   "ficha": "maori"
+  },
+  "central Asian khanates": {
+   "pt": "Canatos da Ásia Central",
+   "nota": "Em 1900 já estavam sob domínio russo.",
+   "curta": "asia-central"
+  },
+  "Victoria (UK)": {
+   "pt": "Vitória",
+   "ficha": "australia"
+  },
+  "Philippines": {
+   "pt": "Filipinas",
+   "curta": "filipinas"
+  },
+  "Imerina": {
+   "pt": "Reino Merina",
+   "nota": "O reino terminou em 1897.",
+   "curta": "imerina"
+  },
+  "Korea": {
+   "pt": "Coreia",
+   "curta": "coreia"
+  },
+  "Mossi States": {
+   "pt": "Reinos Mossi",
+   "nota": "Sob domínio francês desde 1896 e 1897.",
+   "curta": "mossi"
+  },
+  "Romania": {
+   "pt": "Romênia",
+   "curta": "romenia"
+  },
+  "Lozi": {
+   "pt": "Reino Lozi",
+   "curta": "lozi"
+  },
+  "Yeke": {
+   "pt": "Reino Yeke",
+   "nota": "Deixou de ser independente em 1891.",
+   "curta": "yeke"
+  },
+  "First Samori Empire": {
+   "pt": "Primeiro império de Samori",
+   "nota": "Retrato das décadas de 1870 e 1880.",
+   "curta": "samori"
+  },
+  "Uruguay": {
+   "pt": "Uruguai",
+   "curta": "uruguai"
+  },
+  "Mirambo Unyanyembe Ukimbu": {
+   "pt": "Unyamwezi (Mirambo)",
+   "nota": "Retrato de antes de 1884; em 1900 era África Oriental Alemã.",
+   "curta": "unyamwezi"
+  },
+  "Tunisia": {
+   "pt": "Tunísia",
+   "curta": "tunisia"
+  },
+  "Dutch Guiana": {
+   "pt": "Guiana Holandesa (Suriname)",
+   "curta": "guianas"
+  },
+  "Nepal": {
+   "pt": "Nepal",
+   "curta": "nepal"
+  },
+  "Shona": {
+   "pt": "Xonas",
+   "nota": "Em 1900 a área era a Rodésia do Sul, colônia britânica.",
+   "curta": "xona"
+  },
+  "Borgu States": {
+   "pt": "Reinos de Borgu",
+   "curta": "borgu"
+  },
+  "Orange Free State": {
+   "pt": "Estado Livre de Orange",
+   "ficha": "africa-do-sul"
+  },
+  "Harer (Egypt)": {
+   "pt": "Harar e costa somali",
+   "nota": "O domínio egípcio acabou em 1885.",
+   "curta": "harar"
+  },
+  "British Guiana": {
+   "pt": "Guiana Britânica",
+   "curta": "guianas"
+  },
+  "Nicaragua": {
+   "pt": "Nicarágua",
+   "curta": "nicaragua"
+  },
+  "Honduras": {
+   "pt": "Honduras",
+   "curta": "honduras"
+  },
+  "Senegal": {
+   "pt": "Senegal",
+   "curta": "senegal"
+  },
+  "Oman": {
+   "pt": "Omã",
+   "curta": "oma"
+  },
+  "Guatemala": {
+   "pt": "Guatemala",
+   "curta": "guatemala"
+  },
+  "Iceland": {
+   "pt": "Islândia",
+   "curta": "islandia"
+  },
+  "Barotse": {
+   "pt": "Barotse (Lozi)",
+   "curta": "lozi"
+  },
+  "Portugal": {
+   "pt": "Portugal",
+   "curta": "portugal"
+  },
+  "French Guiana": {
+   "pt": "Guiana Francesa",
+   "curta": "guiana-francesa"
+  },
+  "Bulgaria": {
+   "pt": "Bulgária",
+   "curta": "bulgaria"
+  },
+  "Congo": {
+   "pt": "Reino do Congo",
+   "nota": "Já não era independente em 1900.",
+   "curta": "reino-congo"
+  },
+  "Teke": {
+   "pt": "Tekes",
+   "curta": "teke-yaka"
+  },
+  "Lunda": {
+   "pt": "Lundas",
+   "curta": "luba-lunda"
+  },
+  "Yaka": {
+   "pt": "Yakas",
+   "curta": "teke-yaka"
+  },
+  "Angola": {
+   "pt": "Angola",
+   "nota": "O mapa mostra só a área sob controle português mais antigo.",
+   "curta": "angola"
+  },
+  "Mbailundu": {
+   "pt": "Bailundo",
+   "curta": "ovimbundu"
+  },
+  "Second Samori Empire": {
+   "pt": "Segundo império de Samori",
+   "nota": "Terminou com a captura de Samori, em 1898.",
+   "curta": "samori"
+  },
+  "Greece": {
+   "pt": "Grécia",
+   "curta": "grecia"
+  },
+  "Ceylon": {
+   "pt": "Ceilão (Sri Lanka)",
+   "curta": "ceilao"
+  },
+  "Ovimbundu": {
+   "pt": "Ovimbundos",
+   "curta": "ovimbundu"
+  },
+  "Kuba": {
+   "pt": "Reino Kuba",
+   "curta": "kuba"
+  },
+  "Ndebele": {
+   "pt": "Reino Ndebele",
+   "nota": "O reino caiu em 1893 e 1894.",
+   "curta": "ndebele"
+  },
+  "Bunyoro": {
+   "pt": "Bunyoro",
+   "curta": "bunyoro"
+  },
+  "Buganda": {
+   "pt": "Buganda",
+   "curta": "buganda"
+  },
+  "Natal": {
+   "pt": "Natal",
+   "ficha": "africa-do-sul"
+  },
+  "Trucial Oman": {
+   "pt": "Costa da Trégua (Emirados)",
+   "curta": "golfo"
+  },
+  "Griqualand West": {
+   "pt": "Griqualândia Ocidental",
+   "nota": "Incorporada à Colônia do Cabo em 1880.",
+   "curta": "griqualand"
+  },
+  "Serbia": {
+   "pt": "Sérvia",
+   "curta": "servia"
+  },
+  "Asante": {
+   "pt": "Axante",
+   "curta": "axante"
+  },
+  "Costa Rica": {
+   "pt": "Costa Rica",
+   "curta": "costa-rica"
+  },
+  "Bosnia-Herzegovina": {
+   "pt": "Bósnia e Herzegovina",
+   "curta": "bosnia"
+  },
+  "Futa Toro": {
+   "pt": "Futa Toro",
+   "curta": "futa-toro"
+  },
+  "Dominican Republic": {
+   "pt": "República Dominicana",
+   "curta": "dominicana"
+  },
+  "Liberia": {
+   "pt": "Libéria",
+   "curta": "liberia"
+  },
+  "Ibadan": {
+   "pt": "Ibadan",
+   "curta": "ibadan"
+  },
+  "Switzerland": {
+   "pt": "Suíça",
+   "curta": "suica"
+  },
+  "Futa Jalon": {
+   "pt": "Futa Jalon",
+   "curta": "futa-jalon"
+  },
+  "Bhutan": {
+   "pt": "Butão",
+   "curta": "butao"
+  },
+  "Nguni": {
+   "pt": "Ngonis",
+   "curta": "ngoni"
+  },
+  "Denmark": {
+   "pt": "Dinamarca",
+   "curta": "dinamarca"
+  },
+  "Dahomey": {
+   "pt": "Daomé",
+   "nota": "Conquistado pela França em 1894.",
+   "curta": "daome"
+  },
+  "Netherlands": {
+   "pt": "Países Baixos",
+   "curta": "holanda"
+  },
+  "Belgium": {
+   "pt": "Bélgica",
+   "curta": "belgica"
+  },
+  "Sierra Leone": {
+   "pt": "Serra Leoa",
+   "curta": "serra-leoa"
+  },
+  "Ngwato": {
+   "pt": "Ngwatos (Bechuanalândia)",
+   "curta": "ngwato"
+  },
+  "Basutoland": {
+   "pt": "Basutolândia (Lesoto)",
+   "curta": "basutolandia"
+  },
+  "Gabon": {
+   "pt": "Gabão",
+   "curta": "gabao"
+  },
+  "Haiti": {
+   "pt": "Haiti",
+   "curta": "haiti"
+  },
+  "Zululand": {
+   "pt": "Zululândia",
+   "curta": "zululandia"
+  },
+  "Rwanda": {
+   "pt": "Ruanda",
+   "curta": "ruanda"
+  },
+  "Accra": {
+   "pt": "Costa do Ouro (Acra)",
+   "curta": "acra"
+  },
+  "Montenegro": {
+   "pt": "Montenegro",
+   "curta": "montenegro"
+  },
+  "Oyo": {
+   "pt": "Oyó",
+   "curta": "oyo"
+  },
+  "Belize": {
+   "pt": "Honduras Britânica (Belize)",
+   "nota": "O nome Belize só virou oficial em 1973.",
+   "curta": "belize"
+  },
+  "El Salvador": {
+   "pt": "El Salvador",
+   "curta": "el-salvador"
+  },
+  "Luba": {
+   "pt": "Lubas",
+   "curta": "luba-lunda"
+  },
+  "Fiji": {
+   "pt": "Fiji",
+   "curta": "fiji"
+  },
+  "India": {
+   "pt": "Baluchistão",
+   "nota": "O mapa escreve Índia, mas a área fica no sul do Baluchistão.",
+   "curta": "balutchistao"
+  },
+  "Ivory Coast": {
+   "pt": "Costa do Marfim",
+   "curta": "costa-marfim"
+  },
+  "Swaziland": {
+   "pt": "Suazilândia (Essuatíni)",
+   "curta": "suazi"
+  },
+  "Burundi": {
+   "pt": "Burundi",
+   "curta": "burundi"
+  },
+  "Spanish Guinea": {
+   "pt": "Guiné Espanhola",
+   "curta": "guine-espanhola"
+  },
+  "Ato trading confederacy": {
+   "pt": "Confederação Aro",
+   "nota": "O mapa escreve Ato; o nome correto é Aro.",
+   "curta": "delta-niger"
+  },
+  "Kingdom of Hawaii": {
+   "pt": "Havaí",
+   "nota": "O reino foi derrubado em 1893 e anexado pelos Estados Unidos em 1898.",
+   "curta": "havai"
+  },
+  "Portuguese Guinea": {
+   "pt": "Guiné Portuguesa",
+   "curta": "guine-portuguesa"
+  },
+  "Calabar": {
+   "pt": "Calabar",
+   "curta": "delta-niger"
+  },
+  "Benin": {
+   "pt": "Reino do Benim",
+   "nota": "Ocupado pelos britânicos em 1897.",
+   "curta": "benim"
+  },
+  "Qatar": {
+   "pt": "Catar",
+   "curta": "catar"
+  },
+  "Kong": {
+   "pt": "Kong",
+   "curta": "kong"
+  },
+  "Gambia": {
+   "pt": "Gâmbia",
+   "curta": "gambia"
+  },
+  "Opobo": {
+   "pt": "Opobo",
+   "curta": "delta-niger"
+  },
+  "Brunei": {
+   "pt": "Brunei",
+   "curta": "brunei"
+  },
+  "Lagos": {
+   "pt": "Lagos",
+   "curta": "lagos"
+  },
+  "Cotonou": {
+   "pt": "Cotonu",
+   "curta": "cotonu"
+  },
+  "Samoa": {
+   "pt": "Samoa",
+   "curta": "samoa"
+  },
+  "Luxembourg": {
+   "pt": "Luxemburgo",
+   "curta": "luxemburgo"
+  },
+  "Guadeloupe": {
+   "pt": "Guadalupe",
+   "curta": "antilhas-francesas"
+  },
+  "Hong Kong": {
+   "pt": "Hong Kong",
+   "curta": "hong-kong"
+  },
+  "Netherlands Antilles": {
+   "pt": "Antilhas Holandesas",
+   "curta": "antilhas-holandesas"
+  },
+  "Tonga": {
+   "pt": "Tonga",
+   "curta": "tonga"
+  },
+  "Dominica": {
+   "pt": "Dominica",
+   "curta": "dominica"
+  },
+  "Antigua and Barbuda": {
+   "pt": "Antígua e Barbuda",
+   "nota": "O nome é moderno; em 1900 a ilha era parte de uma colônia maior.",
+   "curta": "caribe-britanico"
+  },
+  "Malta": {
+   "pt": "Malta",
+   "curta": "malta"
+  },
+  "United States Virgin Islands": {
+   "pt": "Índias Ocidentais Dinamarquesas",
+   "nota": "Em 1900 as ilhas eram da Dinamarca.",
+   "curta": "ilhas-virgens"
+  },
+  "Saint Kitts and Nevis": {
+   "pt": "São Cristóvão e Névis",
+   "nota": "O nome é moderno; em 1900 a ilha era parte de uma colônia maior.",
+   "curta": "caribe-britanico"
+  },
+  "Niue": {
+   "pt": "Niue",
+   "curta": "niue"
+  },
+  "American Samoa": {
+   "pt": "Samoa Americana",
+   "curta": "samoa"
+  },
+  "Rapa Nui": {
+   "pt": "Rapa Nui (Ilha de Páscoa)",
+   "curta": "rapanui"
+  },
+  "Wallis and Futuna Islands": {
+   "pt": "Wallis e Futuna",
+   "curta": "wallis"
+  },
+  "Montserrat": {
+   "pt": "Montserrat",
+   "curta": "caribe-britanico"
+  },
+  "Anguilla": {
+   "pt": "Anguila",
+   "curta": "caribe-britanico"
+  },
+  "Saint Martin": {
+   "pt": "São Martinho",
+   "curta": "sao-martinho"
+  },
+  "Saint Barthelemy": {
+   "pt": "São Bartolomeu",
+   "curta": "sao-bartolomeu"
+  }
+ },
+ "pontos": [
+  {
+   "pt": "Canudos",
+   "lat": -9.95,
+   "lon": -39.1,
+   "ficha": "brasil"
+  },
+  {
+   "pt": "Cais do Valongo",
+   "lat": -22.897,
+   "lon": -43.187,
+   "ficha": "brasil"
+  },
+  {
+   "pt": "Estado Livre do Congo (Boma)",
+   "lat": -5.85,
+   "lon": 13.05,
+   "ficha": "congo"
+  },
+  {
+   "pt": "Omdurman (Estado Mahdista)",
+   "lat": 15.64,
+   "lon": 32.48,
+   "curta": "sudao"
+  },
+  {
+   "pt": "Adwa",
+   "lat": 14.17,
+   "lon": 38.9,
+   "ficha": "etiopia"
+  },
+  {
+   "pt": "Wounded Knee",
+   "lat": 43.14,
+   "lon": -102.37,
+   "ficha": "eua"
+  }
+ ],
+ "fichas": {
+  "brasil": {
+   "titulo": "Brasil",
+   "periodo": "Império de 1822 a 1889; República desde 1889",
+   "resumo": "O Brasil ficou independente em 1822 e foi um império até 1889. Foi também o último país das Américas a acabar com a escravidão, em 13 de maio de 1888. A liberdade veio sem terra nem apoio, e as desigualdades continuaram.",
+   "povos": [
+    {
+     "texto": "O censo de 1872 contou 9.930.478 habitantes, cerca de 1,5 milhão deles escravizados. Pretos e pardos eram 58% da população.",
+     "base": "txt"
+    },
+    {
+     "texto": "Povos indígenas perderam terras para fazendas, colônias e seringais. No fim do século chegaram muitos imigrantes, sobretudo italianos, portugueses, espanhóis e alemães.",
+     "base": "ambos"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Feijão, farinha de mandioca, milho, carne-seca e café estavam na mesa de grande parte do país.",
+     "base": "txt"
+    },
+    {
+     "texto": "Irmandades negras, terreiros de candomblé, capoeira e batuques guardaram e recriaram tradições africanas, muitas vezes sob perseguição da polícia.",
+     "base": "ambos"
+    },
+    {
+     "texto": "No Cais do Valongo, no Rio, foram achados contas, búzios, cachimbos e amuletos de africanos escravizados.",
+     "base": "arq"
+    },
+    {
+     "texto": "Festas de santos, entrudo, procissões e música de violão animavam vilas e cidades.",
+     "base": "txt"
+    }
+   ],
+   "governo": "D. Pedro II reinou até 1889, quando militares proclamaram a República. Poucos homens votavam, e fazendeiros mandavam na política local.",
+   "economia": "Café no Sudeste, açúcar, algodão, gado e, no fim do século, borracha da Amazônia.",
+   "evidencias": [
+    {
+     "achado": "Cais do Valongo, no Rio de Janeiro",
+     "mostra": "Escavado em 2011, foi o grande porto de chegada de africanos escravizados; é Patrimônio Mundial desde 2017."
+    },
+    {
+     "achado": "Parque Estadual de Canudos, na Bahia",
+     "mostra": "Trincheiras, balas e vestígios confirmam a guerra de 1896 e 1897, em que o Exército destruiu a comunidade de Antônio Conselheiro."
+    },
+    {
+     "achado": "Censo de 1872",
+     "mostra": "Primeira contagem nacional, mostra quem era livre e quem era escravizado."
+    }
+   ],
+   "fronteira": "O contorno é quase o atual, mas o Acre, por exemplo, só passou ao Brasil em 1903.",
+   "confianca": "alta",
+   "confianca_motivo": "Há censo, leis, fotos, jornais e escavações.",
+   "fontes": [
+    {
+     "titulo": "Senado: o primeiro censo do Brasil",
+     "url": "https://www12.senado.leg.br/noticias/especiais/arquivo-s/1o-censo-do-brasil-feito-ha-150-anos-contou-1-5-milhao-de-escravizados"
+    },
+    {
+     "titulo": "Câmara dos Deputados: Lei Áurea, texto original",
+     "url": "https://www2.camara.leg.br/legin/fed/leimp/1824-1899/lei-3353-13-maio-1888-533138-publicacaooriginal-16269-pl.html"
+    },
+    {
+     "titulo": "Iphan: dossiê do Cais do Valongo",
+     "url": "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-lucio-costa/clc-cc2/dossie_cais_do_valongo_versao_portugues.pdf"
+    },
+    {
+     "titulo": "Uneb: arqueologia de Canudos",
+     "url": "https://revistas.uneb.br/index.php/canudos/article/download/14886/10034/43410"
+    }
+   ]
+  },
+  "eua": {
+   "titulo": "Estados Unidos",
+   "periodo": "século XIX",
+   "resumo": "Em cem anos o país foi do Atlântico ao Pacífico. A guerra civil, de 1861 a 1865, acabou com a escravidão, mas não com o racismo. A expansão para o oeste foi feita sobre as terras de povos indígenas, com guerras, massacres e reservas.",
+   "povos": [
+    {
+     "texto": "Em 1860 havia 3.953.760 pessoas escravizadas. A 13ª Emenda, de 1865, proibiu a escravidão.",
+     "base": "txt"
+    },
+    {
+     "texto": "Milhões de irlandeses, alemães, italianos e judeus do leste europeu entraram pelos portos. Desde 1882 a lei barrava trabalhadores chineses.",
+     "base": "txt"
+    },
+    {
+     "texto": "Lakotas, cheyennes, apaches, navajos e centenas de outros povos continuaram vivos, em reservas cada vez menores.",
+     "base": "ambos"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Escolas públicas, jornais baratos e igrejas organizavam a vida nas cidades pequenas.",
+     "base": "txt"
+    },
+    {
+     "texto": "Nas igrejas negras do sul nasceram lideranças e uma música que alimentaria o blues e o gospel.",
+     "base": "txt"
+    },
+    {
+     "texto": "Crianças indígenas foram mandadas a internatos que proibiam suas línguas. Um relatório oficial contou ao menos 973 mortes em mais de um século de escolas.",
+     "base": "txt"
+    },
+    {
+     "texto": "Beisebol, catálogos de compras e comida enlatada viraram hábito nacional.",
+     "base": "txt"
+    }
+   ],
+   "governo": "República federal com presidente e Congresso. No sul, leis e violência tiraram o voto de quase todos os negros no fim do século.",
+   "economia": "Trigo, algodão, aço, ferrovias e grandes empresas; em 1900 era uma potência industrial.",
+   "evidencias": [
+    {
+     "achado": "Campo de batalha de Little Bighorn",
+     "mostra": "Balas e ossos ajudaram a refazer a luta de 1876, vencida por lakotas, cheyennes e arapahos."
+    },
+    {
+     "achado": "Wounded Knee, Dakota do Sul",
+     "mostra": "Memorial do massacre de dezembro de 1890; estimativas falam em 200 a 300 lakotas mortos, muitos deles mulheres e crianças."
+    }
+   ],
+   "fronteira": "As fronteiras são reconhecidas por tratados, mas muitas terras foram tomadas em desacordo com acordos feitos com povos indígenas.",
+   "confianca": "alta",
+   "confianca_motivo": "Censos, leis, fotos e sítios escavados.",
+   "fontes": [
+    {
+     "titulo": "Censo dos EUA: população de 1860",
+     "url": "https://www.census.gov/library/publications/1864/dec/1860a.html"
+    },
+    {
+     "titulo": "Serviço de Parques: a batalha de Little Bighorn",
+     "url": "https://www.nps.gov/libi/learn/historyculture/battle-story.htm"
+    },
+    {
+     "titulo": "Serviço de Parques: Wounded Knee",
+     "url": "https://npgallery.nps.gov/pdfhost/docs/NHLS/Text/66000719.pdf"
+    },
+    {
+     "titulo": "NPR: relatório sobre internatos indígenas",
+     "url": "https://npr.org/2024/07/30/nx-s1-5051912/interior-dept-report-indian-boarding-schools"
+    }
+   ]
+  },
+  "russia": {
+   "titulo": "Império Russo",
+   "periodo": "século XIX",
+   "resumo": "O império ia da Polônia ao Pacífico e reunia mais de cem povos. Em 1861, o czar Alexandre II libertou os servos, que eram presos à terra dos nobres. No fim do século, ferrovias e fábricas mudavam as cidades, mas a maioria seguia no campo.",
+   "povos": [
+    {
+     "texto": "O censo de 1897 contou cerca de 125,6 milhões de habitantes. Menos da metade falava russo como língua materna.",
+     "base": "txt"
+    },
+    {
+     "texto": "Ucranianos, poloneses, judeus, tártaros, finlandeses, georgianos, cazaques e povos da Sibéria viviam sob o mesmo czar.",
+     "base": "txt"
+    },
+    {
+     "texto": "Judeus só podiam morar em certas regiões do oeste e sofreram ataques em massa, os pogroms, a partir de 1881.",
+     "base": "txt"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Pão preto, sopa de repolho, mingau e chá do samovar eram parte do dia a dia.",
+     "base": "txt"
+    },
+    {
+     "texto": "A aldeia, chamada mir, dividia as terras entre as famílias e cuidava dos impostos.",
+     "base": "txt"
+    },
+    {
+     "texto": "A Páscoa ortodoxa era a maior festa, com ovos pintados e pães doces.",
+     "base": "txt"
+    },
+    {
+     "texto": "Casas de troncos com fornos e janelas entalhadas ainda marcam aldeias antigas.",
+     "base": "ambos"
+    }
+   ],
+   "governo": "O czar tinha poder absoluto, com polícia política e sem parlamento.",
+   "economia": "Trigo, madeira, petróleo de Baku, tecidos e aço; a Transiberiana foi iniciada em 1891.",
+   "evidencias": [
+    {
+     "achado": "Ferrovia Transiberiana",
+     "mostra": "Iniciada em 1891 e concluída em 1916, seu traçado e estações mostram a ocupação do leste."
+    },
+    {
+     "achado": "Censo de 1897",
+     "mostra": "Única contagem geral do império, com língua, religião e ofício."
+    }
+   ],
+   "fronteira": "As fronteiras de 1900 são bem conhecidas; a Finlândia e a Polônia tinham situações próprias.",
+   "confianca": "alta",
+   "confianca_motivo": "Documentos e obras abundantes.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Censo russo de 1897",
+     "url": "https://en.wikipedia.org/wiki/Russian_Empire_census"
+    },
+    {
+     "titulo": "Wikipedia: Reforma da emancipação de 1861",
+     "url": "https://en.wikipedia.org/wiki/Emancipation_reform_of_1861"
+    },
+    {
+     "titulo": "EBSCO: a ferrovia Transiberiana",
+     "url": "https://www.ebsco.com/research-starters/history/completion-trans-siberian-railroad"
+    }
+   ]
+  },
+  "qing": {
+   "titulo": "China Qing",
+   "periodo": "1644–1912",
+   "resumo": "A dinastia manchu governava um dos maiores impérios do mundo, mas viveu um século de crises. Perdeu guerras para o Reino Unido, a França e o Japão e enfrentou enormes revoltas internas. Em 1900, a revolta dos Boxers levou à invasão de Pequim por oito países.",
+   "povos": [
+    {
+     "texto": "A maioria era han, governada por uma elite manchu. Havia ainda mongóis, tibetanos, uigures, huis, zhuangs e muitos outros.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Milhões de pessoas emigraram, muitas do sul, para o Sudeste Asiático, as Américas e a Austrália.",
+     "base": "txt"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Homens eram obrigados a raspar a testa e usar uma longa trança, sinal de obediência aos manchus.",
+     "base": "txt"
+    },
+    {
+     "texto": "Calcula-se que 40 a 50% das mulheres chinesas tinham os pés amarrados desde meninas para ficarem pequenos.",
+     "base": "ambos"
+    },
+    {
+     "texto": "O Ano-Novo lunar reunia a família, com oferendas aos antepassados.",
+     "base": "txt"
+    },
+    {
+     "texto": "O chá e o teatro cantado eram paixões populares. O ópio, vendido em grande parte por britânicos, virou um problema social grave.",
+     "base": "txt"
+    }
+   ],
+   "governo": "No fim do século a imperatriz viúva Cixi controlava a corte. Uma tentativa de reforma em 1898 durou cerca de cem dias.",
+   "economia": "Arroz, trigo, seda e chá. Portos como Xangai foram abertos à força ao comércio estrangeiro.",
+   "evidencias": [
+    {
+     "achado": "Ruínas do Antigo Palácio de Verão, em Pequim",
+     "mostra": "Tropas britânicas e francesas saquearam e queimaram o conjunto em 1860."
+    },
+    {
+     "achado": "Fotografias e objetos da época",
+     "mostra": "Sapatos para pés amarrados, roupas e fotos documentam costumes hoje extintos."
+    }
+   ],
+   "fronteira": "Taiwan já pertencia ao Japão desde 1895, e potências estrangeiras controlavam trechos do litoral.",
+   "confianca": "alta",
+   "confianca_motivo": "Arquivos, fotos e ruínas. Já os mortos da rebelião Taiping (1850 a 1864), entre 20 e 30 milhões, são estimativa.",
+   "fontes": [
+    {
+     "titulo": "MIT: o Jardim da Claridade Perfeita",
+     "url": "https://visualizingcultures.mit.edu/garden_perfect_brightness_03/ymy303/e501.htm"
+    },
+    {
+     "titulo": "MIT: a revolta dos Boxers",
+     "url": "https://visualizingcultures.mit.edu/boxer_uprising_02/bx2_essay01.html"
+    },
+    {
+     "titulo": "Wikipedia: Foot binding",
+     "url": "https://en.wikipedia.org/wiki/Foot_binding"
+    },
+    {
+     "titulo": "Universidade do Sul da Califórnia: a rebelião Taiping",
+     "url": "https://scalar.usc.edu/anvc/world_history/taiping-rebellion-map"
+    }
+   ]
+  },
+  "india": {
+   "titulo": "Índia Britânica",
+   "periodo": "domínio direto da Coroa de 1858 a 1947",
+   "resumo": "A Companhia das Índias Orientais conquistou grande parte da Índia, e em 1858, depois de uma grande revolta, a Coroa britânica assumiu o governo. Centenas de príncipes mantiveram seus Estados, mas sob controle britânico. Trens e escolas cresceram, enquanto fomes matavam milhões.",
+   "povos": [
+    {
+     "texto": "Eram quase 300 milhões de pessoas, com centenas de línguas. Hindus eram maioria, ao lado de muçulmanos, sikhs, cristãos, budistas, jainistas e povos das florestas.",
+     "base": "txt"
+    },
+    {
+     "texto": "Trabalhadores indianos foram levados por contrato a Maurício, Caribe, Fiji e África do Sul.",
+     "base": "txt"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Arroz no sul e no leste, pão achatado no norte, lentilhas e especiarias formavam a comida diária, com regras de casta sobre quem comia com quem.",
+     "base": "txt"
+    },
+    {
+     "texto": "Festas como Diwali, Holi, Durga Puja e Eid enchiam ruas e templos.",
+     "base": "txt"
+    },
+    {
+     "texto": "Casamentos arranjados e a casa com várias gerações eram comuns. Reformadores indianos defenderam a educação das meninas e o novo casamento de viúvas.",
+     "base": "txt"
+    },
+    {
+     "texto": "Tecelões manuais perderam espaço para o pano de fábrica inglês, mas a arte do algodão e da seda continuou.",
+     "base": "ambos"
+    }
+   ],
+   "governo": "Um vice-rei governava em Calcutá com funcionários quase todos britânicos. Em 1885 nasceu o Congresso Nacional Indiano.",
+   "economia": "Algodão, juta, chá, anil, ópio e trigo para exportar, com impostos pesados sobre o campo.",
+   "evidencias": [
+    {
+     "achado": "Rede de ferrovias e estações",
+     "mostra": "Feita para tropas e mercadorias, mudou as viagens de todos."
+    },
+    {
+     "achado": "Registros das fomes de 1876 a 1878 e de 1899 a 1900",
+     "mostra": "Relatórios, fotos e censos documentam a morte de milhões; os totais variam muito entre historiadores."
+    }
+   ],
+   "fronteira": "O mapa junta áreas de governo direto e Estados de príncipes.",
+   "confianca": "alta",
+   "confianca_motivo": "Censos e arquivos detalhados, embora feitos pelo governo colonial.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: British Raj",
+     "url": "https://en.wikipedia.org/wiki/British_Raj"
+    },
+    {
+     "titulo": "Environment & Society: fomes e ferrovias na Índia",
+     "url": "https://www.environmentandsociety.org/exhibitions/famines-india/infrastructure-and-railroads"
+    },
+    {
+     "titulo": "Wikipedia: Indian famine of 1899–1900",
+     "url": "https://en.wikipedia.org/wiki/Indian_famine_of_1899–1900"
+    }
+   ]
+  },
+  "otomano": {
+   "titulo": "Império Otomano",
+   "periodo": "século XIX",
+   "resumo": "O império perdeu quase toda a Europa e o norte da África ao longo do século. Os sultões tentaram modernizar o Estado com novas leis, escolas e telégrafos. No fim, sob Abdulhamid II, cresceram a censura e a violência contra os armênios.",
+   "povos": [
+    {
+     "texto": "Turcos, árabes, curdos, armênios, gregos, judeus, albaneses e eslavos viviam no império.",
+     "base": "txt"
+    },
+    {
+     "texto": "Guerras nos Bálcãs e no Cáucaso levaram milhões de refugiados muçulmanos para a Anatólia.",
+     "base": "txt"
+    },
+    {
+     "texto": "Entre 1894 e 1896, massacres mataram um número de armênios estimado entre 100 mil e 300 mil.",
+     "base": "txt"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "O café era tomado em cafeterias onde se lia jornal, se jogava gamão e se ouviam histórias.",
+     "base": "txt"
+    },
+    {
+     "texto": "No Ramadã, lampiões iluminavam as cidades e havia teatro de sombras de Karagöz.",
+     "base": "txt"
+    },
+    {
+     "texto": "O fez, chapéu vermelho sem aba, foi adotado como roupa oficial na década de 1820.",
+     "base": "txt"
+    },
+    {
+     "texto": "Banhos públicos, mercados cobertos e fontes seguiam no centro da vida urbana.",
+     "base": "ambos"
+    }
+   ],
+   "governo": "As reformas do Tanzimat, de 1839 a 1876, prometeram igualdade entre súditos. A constituição de 1876 foi suspensa pouco depois.",
+   "economia": "Agricultura, tabaco, tapetes e dívidas com bancos europeus.",
+   "evidencias": [
+    {
+     "achado": "Palácio de Dolmabahçe, em Istambul",
+     "mostra": "Concluído em 1856, mistura gosto europeu e otomano."
+    },
+    {
+     "achado": "Fotografias encomendadas pelo sultão Abdulhamid II",
+     "mostra": "Álbuns mostram escolas, hospitais e cidades do império."
+    }
+   ],
+   "fronteira": "Bulgária, Egito e Bósnia ainda eram otomanos no papel, mas governados por outros.",
+   "confianca": "alta",
+   "confianca_motivo": "Arquivos numerosos; os números dos massacres são discutidos.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Período hamidiano",
+     "url": "https://en.wikipedia.org/wiki/Hamidian_Period"
+    },
+    {
+     "titulo": "EBSCO: os massacres de armênios",
+     "url": "https://www.ebsco.com/research-starters/history/ottomans-attempt-exterminate-armenians"
+    },
+    {
+     "titulo": "Wikipedia: Tanzimat",
+     "url": "https://en.wikipedia.org/wiki/Tanzimat"
+    }
+   ]
+  },
+  "japao": {
+   "titulo": "Japão Imperial",
+   "periodo": "era Meiji, 1868–1912",
+   "resumo": "Depois de séculos com poucos contatos externos, o Japão abriu os portos e fez uma revolução de cima para baixo. A partir de 1868, o governo Meiji criou exército nacional, fábricas, ferrovias e escolas. No fim do século venceu a China e tomou Taiwan.",
+   "povos": [
+    {
+     "texto": "A maioria era japonesa. No norte, os ainus perderam terras e foram proibidos de seguir vários costumes; nas ilhas do sul, o reino de Ryukyu foi anexado em 1879.",
+     "base": "txt"
+    },
+    {
+     "texto": "As antigas classes, como a dos samurais, perderam privilégios. Em 1876 eles foram proibidos de andar com espadas.",
+     "base": "txt"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Arroz, peixe, sopa de missô e legumes em conserva seguiam na mesa. Comer carne bovina virou moda moderna.",
+     "base": "txt"
+    },
+    {
+     "texto": "A escola primária obrigatória, criada em 1872, chegou aos poucos a quase todas as crianças.",
+     "base": "txt"
+    },
+    {
+     "texto": "Jovens operárias fiavam seda em fábricas como a de Tomioka, em turnos longos.",
+     "base": "ambos"
+    },
+    {
+     "texto": "O quimono convivia com ternos, guarda-chuvas e chapéus ocidentais.",
+     "base": "txt"
+    }
+   ],
+   "governo": "A constituição de 1889 fez do imperador Meiji o chefe do Estado, com um parlamento eleito por poucos homens.",
+   "economia": "Seda, algodão, carvão e aço, com forte apoio do governo.",
+   "evidencias": [
+    {
+     "achado": "Fábrica de seda de Tomioka",
+     "mostra": "Aberta em 1872, conserva prédios e máquinas da primeira indústria moderna."
+    },
+    {
+     "achado": "Estaleiros, minas e siderúrgicas da era Meiji",
+     "mostra": "Sítios hoje protegidos pela UNESCO mostram a industrialização rápida."
+    }
+   ],
+   "fronteira": "As ilhas principais são exatas; Taiwan era colônia desde 1895.",
+   "confianca": "alta",
+   "confianca_motivo": "Documentos oficiais e fábricas preservadas.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Fábrica de seda de Tomioka",
+     "url": "https://en.wikipedia.org/wiki/The_Tomioka_Silk_Mill_and_Related_Industrial_Heritage"
+    },
+    {
+     "titulo": "Wikipedia: Meiji Restoration",
+     "url": "https://en.wikipedia.org/wiki/Meiji_Restoration"
+    },
+    {
+     "titulo": "Governo do Japão: Hokkaido do século XIX até hoje",
+     "url": "https://www.mlit.go.jp/tagengo-db/en/R6-00297.html"
+    }
+   ]
+  },
+  "reino-unido": {
+   "titulo": "Reino Unido",
+   "periodo": "era vitoriana, 1837–1901",
+   "resumo": "O país das primeiras fábricas virou o centro de um império espalhado pelo mundo. Cidades como Manchester cresceram depressa, com riqueza e miséria lado a lado. Na Irlanda, então parte do reino, a Grande Fome de 1845 a 1852 matou cerca de um milhão de pessoas.",
+   "povos": [
+    {
+     "texto": "Ingleses, escoceses, galeses e irlandeses formavam o reino. Mais de um milhão de irlandeses emigraram durante e logo depois da fome.",
+     "base": "txt"
+    },
+    {
+     "texto": "A escravidão foi abolida na maior parte do império pela lei de 1833, e a indenização foi paga aos donos, não às pessoas libertadas.",
+     "base": "txt"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Chá com açúcar e pão eram o básico dos operários. O peixe com batata frita apareceu nas cidades.",
+     "base": "txt"
+    },
+    {
+     "texto": "Famílias dividiam casas pequenas, coladas umas às outras, às vezes com um banheiro para várias.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Crianças trabalhavam em fábricas e minas; leis reduziram isso, e a escola virou obrigatória na Inglaterra em 1880.",
+     "base": "txt"
+    },
+    {
+     "texto": "O futebol ganhou regras escritas em 1863, e trens levavam multidões à praia no verão.",
+     "base": "txt"
+    }
+   ],
+   "governo": "Monarquia com Parlamento. O voto se ampliou para muitos homens, mas as mulheres não votavam nas eleições nacionais.",
+   "economia": "Tecidos, carvão, aço, navios e bancos, com matérias-primas vindas das colônias.",
+   "evidencias": [
+    {
+     "achado": "Bairro operário de Ancoats, em Manchester",
+     "mostra": "Escavações revelaram casas, porões e esgotos e mostram como as leis sanitárias demoraram a chegar."
+    },
+    {
+     "achado": "Cemitério do asilo de Kilkenny, na Irlanda",
+     "mostra": "Foram achados 63 enterros coletivos com ao menos 970 vítimas da fome."
+    }
+   ],
+   "fronteira": "A ilha da Irlanda inteira fazia parte do reino até 1922.",
+   "confianca": "alta",
+   "confianca_motivo": "Censos, jornais e escavações.",
+   "fontes": [
+    {
+     "titulo": "Universidade de Salford: casas operárias de Ancoats",
+     "url": "https://salford-repository.worktribe.com/output/1419035/legislation-and-reality-the-archaeological-evidence-for-sanitation-and-housing-quality-in-urban-workers-housing-in-the-ancoats-area-of-manchester-between-1800-and-1950"
+    },
+    {
+     "titulo": "Current Archaeology: Kilkenny e a Grande Fome",
+     "url": "https://archaeology.co.uk/articles/features/the-kilkenny-workhouse-mass-burials-an-archaeology-of-the-great-irish-famine.htm"
+    },
+    {
+     "titulo": "Wikipedia: Victorian era",
+     "url": "https://en.wikipedia.org/wiki/Victorian_era"
+    }
+   ]
+  },
+  "etiopia": {
+   "titulo": "Etiópia",
+   "periodo": "século XIX",
+   "resumo": "A Etiópia foi o grande caso de vitória africana contra a conquista europeia. Em 1º de março de 1896, em Adwa, o exército do imperador Menelik II derrotou a Itália. No mesmo período, o império se expandiu para o sul e submeteu à força muitos povos.",
+   "povos": [
+    {
+     "texto": "Amharas e tigrínios dominavam a corte. O império passou a incluir oromos, somalis, afares, sidamas e muitos outros.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Cristãos ortodoxos, muçulmanos, judeus etíopes e seguidores de religiões locais viviam lado a lado.",
+     "base": "txt"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "A injera, pão achatado e azedo de tef, era comida com ensopados, com a mão e no mesmo prato.",
+     "base": "ambos"
+    },
+    {
+     "texto": "O café, planta nativa dali, já era produto de exportação; muitos cristãos só passaram a tomá-lo no fim do século.",
+     "base": "txt"
+    },
+    {
+     "texto": "Igrejas de pedra e mosteiros recebiam peregrinos, e o Timkat, festa do batismo de Jesus, levava multidões às águas.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Padres ensinavam a ler em ge'ez, a antiga língua da Igreja.",
+     "base": "txt"
+    }
+   ],
+   "governo": "O imperador governava com nobres que lideravam tropas próprias. A imperatriz Taytu teve papel político e escolheu o lugar de Adis Abeba, fundada em 1886.",
+   "economia": "Agricultura com arado, gado, café, marfim, ouro e também venda de pessoas escravizadas. Entre 1888 e 1892, uma peste bovina e a seca causaram uma fome terrível.",
+   "evidencias": [
+    {
+     "achado": "Campo de batalha de Adwa",
+     "mostra": "Documentos dos dois lados e memória local confirmam a vitória."
+    },
+    {
+     "achado": "Centro antigo de Adis Abeba",
+     "mostra": "Igrejas e o palácio de Menelik mostram o nascimento da capital."
+    }
+   ],
+   "fronteira": "O mapa mostra só o núcleo do norte; em 1900 o império já era bem maior, perto do contorno atual.",
+   "confianca": "alta",
+   "confianca_motivo": "Há tratados, cartas, fotos e relatos etíopes e estrangeiros.",
+   "fontes": [
+    {
+     "titulo": "EBSCO: a batalha de Adwa",
+     "url": "https://www.ebsco.com/research-starters/military-history-and-science/battle-adowa"
+    },
+    {
+     "titulo": "Journal of African History: a fundação de Adis Abeba",
+     "url": "https://cambridge.org/core/journals/journal-of-african-history/article/menelik-and-the-foundation-of-addis-ababa/9C3303706CE1E42BFB37123C51A21E3B"
+    },
+    {
+     "titulo": "Wikipedia: Menelik II",
+     "url": "https://en.wikipedia.org/wiki/Menelik_II"
+    }
+   ]
+  },
+  "congo": {
+   "titulo": "Estado Livre do Congo",
+   "periodo": "1885–1908",
+   "resumo": "Em 1885, as potências reconheceram a bacia do Congo como propriedade do rei Leopoldo II, da Bélgica. A população foi obrigada a entregar marfim e borracha sob ameaça de morte, reféns e mutilações. O escândalo internacional levou o Estado belga a assumir a colônia em 1908.",
+   "povos": [
+    {
+     "texto": "Centenas de povos viviam ali, como congos, lubas, lundas, kubas, mongos, tekes e grupos de caçadores da floresta.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Ninguém sabe quantos morreram de violência, fome e doenças. As estimativas vão de 1 a 15 milhões e são muito incertas, porque não havia censo.",
+     "base": "txt"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Mandioca, banana-da-terra, peixe e óleo de palma eram a base da comida.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Kubas teciam panos de ráfia com desenhos geométricos, usados em festas, tributos e enterros.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Nas aldeias, tambores de fenda transmitiam mensagens a longa distância.",
+     "base": "txt"
+    },
+    {
+     "texto": "Muitas comunidades fugiram para a mata, se rebelaram ou esconderam gente para escapar da borracha.",
+     "base": "txt"
+    }
+   ],
+   "governo": "Oficiais europeus e soldados africanos da Força Pública controlavam postos ao longo dos rios. Reinos antigos resistiram por anos.",
+   "economia": "Borracha, marfim e trabalho forçado, com lucro para o rei e empresas.",
+   "evidencias": [
+    {
+     "achado": "Relatório de Roger Casement, de 1904",
+     "mostra": "O cônsul britânico registrou depoimentos de vítimas."
+    },
+    {
+     "achado": "Fotografias de missionários",
+     "mostra": "Imagens feitas por volta de 1900 a 1905 mostram pessoas mutiladas e foram usadas nas campanhas de denúncia."
+    }
+   ],
+   "fronteira": "O mapa base não desenha o Estado Livre: mostra os reinos africanos que ele invadiu. O ponto fica em Boma, a capital.",
+   "confianca": "media",
+   "confianca_motivo": "A violência está bem documentada, mas o total de mortos não.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Atrocities in the Congo Free State",
+     "url": "https://en.wikipedia.org/wiki/Atrocities_in_the_Congo_Free_State"
+    },
+    {
+     "titulo": "Projeto Gutenberg: relatório de Casement",
+     "url": "https://www.gutenberg.org/ebooks/50573"
+    },
+    {
+     "titulo": "Universidade de Notre Dame: o impacto do relatório Casement",
+     "url": "https://breac.nd.edu/articles/the-three-lives-of-the-casement-report-its-impact-on-official-reactions-and-popular-opinion-in-belgium/"
+    }
+   ]
+  },
+  "africa-do-sul": {
+   "titulo": "Colônias e repúblicas da África do Sul",
+   "periodo": "século XIX",
+   "resumo": "A ponta sul da África reunia colônias britânicas, repúblicas dos bôeres, descendentes de holandeses, e reinos africanos. A descoberta de diamantes, em 1867, e de ouro, em 1886, acelerou a conquista. Em 1899 começou a guerra entre britânicos e bôeres.",
+   "povos": [
+    {
+     "texto": "Zulus, xossas, sotos, tsuanas, vendas e khoisans eram a maioria. Havia bôeres, britânicos, descendentes de escravizados asiáticos e indianos trazidos por contrato.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Perto de 28 mil bôeres, quase todos crianças e mulheres, morreram nos campos de concentração britânicos de 1900 a 1902. Também morreram ao menos 14 mil a 20 mil africanos em campos separados.",
+     "base": "txt"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Casas redondas de palha e barro cercavam o curral de gado, centro da aldeia de zulus e xossas.",
+     "base": "ambos"
+    },
+    {
+     "texto": "O lobola, gado dado à família da noiva, unia parentes no casamento.",
+     "base": "txt"
+    },
+    {
+     "texto": "Contas de vidro coloridas formavam roupas e mensagens de amor e de posição social.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Nas minas, trabalhadores africanos viviam em alojamentos vigiados, longe da família, e ali criaram danças e músicas novas.",
+     "base": "txt"
+    }
+   ],
+   "governo": "O Cabo e Natal eram britânicos; Transvaal e Orange, repúblicas onde só brancos tinham direitos plenos. Em 1879 os zulus venceram os britânicos em Isandlwana, mas perderam a guerra.",
+   "economia": "Diamantes de Kimberley, ouro de Joanesburgo, lã, vinho e gado.",
+   "evidencias": [
+    {
+     "achado": "Campos de trabalho forçado de Kimberley e Dry Harts",
+     "mostra": "Vestígios pesquisados por museus revelam a presença, antes esquecida, de africanos nos campos da guerra."
+    },
+    {
+     "achado": "Campo de batalha de Isandlwana",
+     "mostra": "Montes de pedra marcam sepulturas da batalha de 1879."
+    }
+   ],
+   "fronteira": "As divisas entre colônias são claras, mas várias terras africanas já tinham sido anexadas.",
+   "confianca": "alta",
+   "confianca_motivo": "Muitos documentos, com registros piores para as vítimas africanas.",
+   "fontes": [
+    {
+     "titulo": "World History Encyclopedia: campos de concentração na Guerra dos Bôeres",
+     "url": "https://www.worldhistory.org/article/2933/british-concentration-camps-in-the-boer-war/"
+    },
+    {
+     "titulo": "War Museum: campos de trabalho forçado de africanos",
+     "url": "https://wmbr.org.za/wp-content/uploads/Traces-of-black-forced-labour-camps.-Kimberley-and-Dry-Harts.pdf"
+    },
+    {
+     "titulo": "Wikipedia: Anglo-Zulu War",
+     "url": "https://en.wikipedia.org/wiki/Anglo-Zulu_War"
+    }
+   ]
+  },
+  "australia": {
+   "titulo": "Colônias da Austrália",
+   "periodo": "colônias britânicas de 1788 a 1900",
+   "resumo": "Seis colônias britânicas dividiam o continente, que só virou um país em 1º de janeiro de 1901. Condenados, colonos e garimpeiros ocuparam terras de povos aborígenes. Epidemias, expulsões e massacres reduziram drasticamente essas comunidades, que resistiram e continuam vivas.",
+   "povos": [
+    {
+     "texto": "Povos aborígenes e das ilhas do Estreito de Torres falavam centenas de línguas.",
+     "base": "ambos"
+    },
+    {
+     "texto": "A partir da corrida do ouro de 1851 chegaram britânicos, irlandeses, alemães e chineses. Ilhéus do Pacífico foram levados, muitos à força ou enganados, para as plantações de cana de Queensland.",
+     "base": "txt"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Povos aborígenes mantinham cerimônias, pinturas em rocha e cantos que guardam a memória do território. No noroeste, passaram a lascar pontas de lança em vidro de garrafa.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Pastores e peões do interior viviam de carneiro, chá e pão assado nas brasas, o damper.",
+     "base": "txt"
+    },
+    {
+     "texto": "Críquete, corridas de cavalo e, no sul, um futebol próprio animavam as cidades.",
+     "base": "txt"
+    },
+    {
+     "texto": "Em 1894 a Austrália do Sul deu às mulheres o direito de votar e de se candidatar.",
+     "base": "txt"
+    }
+   ],
+   "governo": "Cada colônia tinha governador e parlamento. Povos aborígenes eram vigiados por leis de controle, em geral sem direitos iguais.",
+   "economia": "Lã, ouro, trigo e açúcar.",
+   "evidencias": [
+    {
+     "achado": "Mapa dos massacres coloniais, Universidade de Newcastle",
+     "mostra": "A pesquisa reúne ao menos 414 massacres de fronteira e mais de 10 mil mortos entre 1788 e 1930."
+    },
+    {
+     "achado": "Pontas de vidro da região de Kimberley",
+     "mostra": "Mostram técnicas antigas aplicadas a um material novo."
+    }
+   ],
+   "fronteira": "As linhas retas separavam colônias, não povos. O interior estava longe de ser vazio.",
+   "confianca": "alta",
+   "confianca_motivo": "Arquivos coloniais, pesquisa sobre massacres e história oral.",
+   "fontes": [
+    {
+     "titulo": "Universidade de Newcastle: massacres coloniais",
+     "url": "https://c21ch.newcastle.edu.au/colonialmassacres/"
+    },
+    {
+     "titulo": "Universidade de Newcastle: a violência da fronteira",
+     "url": "https://www.newcastle.edu.au/research-and-innovation/research-impact/australias-frontier-violence-exposed"
+    },
+    {
+     "titulo": "Wikipedia: Kimberley points",
+     "url": "https://en.wikipedia.org/wiki/Kimberley_points"
+    }
+   ]
+  },
+  "sokoto": {
+   "titulo": "Califado de Sokoto",
+   "periodo": "1804–1903",
+   "resumo": "O pregador Usman dan Fodio liderou uma revolta que derrubou os reis hauçás e criou um grande Estado muçulmano. Era uma federação de emirados, uma das maiores da África no século. Os britânicos o conquistaram em 1903.",
+   "povos": [
+    {
+     "texto": "Hauçás e fulas eram maioria; havia também nupes, iorubás do norte e povos não muçulmanos das montanhas.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Uma parcela grande da população era escravizada, em plantações, oficinas e casas.",
+     "base": "txt"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Tecidos tingidos de anil em Kano vestiam gente de todo o Saara. Os poços de tingimento da cidade ainda existem.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Nana Asma'u, filha do fundador, escreveu poemas em três línguas e formou professoras que iam de aldeia em aldeia.",
+     "base": "txt"
+    },
+    {
+     "texto": "Milhete, sorgo, leite e molhos de folhas eram comida comum.",
+     "base": "txt"
+    },
+    {
+     "texto": "Nas grandes festas do islã, cavaleiros enfeitados desfilavam diante do emir.",
+     "base": "txt"
+    }
+   ],
+   "governo": "O sultão de Sokoto era a autoridade religiosa e política, e os emires governavam cada cidade.",
+   "economia": "Algodão, couro, noz-de-cola, sal e pessoas escravizadas em caravanas.",
+   "evidencias": [
+    {
+     "achado": "Manuscritos do califado",
+     "mostra": "Cartas, leis e poemas em árabe, hauçá e fula mostram a administração e as ideias."
+    },
+    {
+     "achado": "Muralhas e poços de tingimento de Kano",
+     "mostra": "Confirmam a força da cidade como centro de produção."
+    }
+   ],
+   "fronteira": "O alcance dos emirados variava, e muitos povos vizinhos não reconheciam o califado.",
+   "confianca": "alta",
+   "confianca_motivo": "Há muitos textos produzidos no próprio califado.",
+   "fontes": [
+    {
+     "titulo": "BlackPast: Califado de Sokoto",
+     "url": "https://blackpast.org/gah/sultanate-sokoto-sokoto-caliphate"
+    },
+    {
+     "titulo": "SOAS: manuscritos de Sokoto",
+     "url": "https://digital.soas.ac.uk/skto/about"
+    },
+    {
+     "titulo": "Wikipedia: Nana Asma'u",
+     "url": "https://en.wikipedia.org/wiki/Nana_Asmaʼu"
+    }
+   ]
+  },
+  "maori": {
+   "titulo": "Nova Zelândia e povos maoris",
+   "periodo": "colônia britânica desde 1840",
+   "resumo": "Em 1840, chefes maoris e a Coroa britânica assinaram o Tratado de Waitangi. As versões em maori e em inglês não diziam a mesma coisa, e isso gera debate até hoje. Guerras, confiscos de terra e doenças se seguiram, e os colonos viraram maioria.",
+   "povos": [
+    {
+     "texto": "Os maoris eram cerca de 70 a 90 mil em 1840 e caíram para perto de 42 mil em 1896. Depois voltaram a crescer.",
+     "base": "txt"
+    },
+    {
+     "texto": "Os colonos vinham sobretudo da Inglaterra, da Escócia e da Irlanda.",
+     "base": "txt"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "A casa de reunião entalhada, o wharenui, tornou-se o centro das comunidades maoris no século.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Batata, porco e trigo entraram na lavoura maori ao lado da kumara, a batata-doce.",
+     "base": "ambos"
+    },
+    {
+     "texto": "A tatuagem do rosto, tā moko, contava a linhagem; no fim do século seguia viva principalmente entre as mulheres.",
+     "base": "txt"
+    },
+    {
+     "texto": "Em 1893 as mulheres, maoris e colonas, ganharam o voto nacional, antes de qualquer outro país.",
+     "base": "txt"
+    }
+   ],
+   "governo": "Colônia com parlamento próprio, que desde 1867 tinha cadeiras maoris. Em 1858 tribos do Waikato escolheram um rei maori, movimento que existe até hoje.",
+   "economia": "Lã, carne congelada, ouro, madeira e linho.",
+   "evidencias": [
+    {
+     "achado": "Aldeias fortificadas das guerras de 1845 a 1872",
+     "mostra": "Trincheiras e abrigos subterrâneos mostram como os maoris adaptaram suas defesas às armas de fogo."
+    },
+    {
+     "achado": "Tratado de Waitangi",
+     "mostra": "As folhas originais, com assinaturas e desenhos de moko, foram preservadas."
+    }
+   ],
+   "fronteira": "O mapa pinta todo o país como maori. Em 1900 era colônia britânica, e boa parte das terras maoris já tinha sido vendida ou confiscada.",
+   "confianca": "alta",
+   "confianca_motivo": "Tratado, censos e fortificações.",
+   "fontes": [
+    {
+     "titulo": "Te Ara, Enciclopédia da Nova Zelândia: população maori",
+     "url": "https://teara.govt.nz/en/taupori-maori-maori-population-change"
+    },
+    {
+     "titulo": "Wikipedia: Treaty of Waitangi",
+     "url": "https://en.wikipedia.org/wiki/Treaty_of_Waitangi"
+    },
+    {
+     "titulo": "Wikipedia: New Zealand Wars",
+     "url": "https://en.wikipedia.org/wiki/New_Zealand_Wars"
+    }
+   ]
+  }
+ },
+ "curtas": {
+  "canada": {
+   "texto": "O Canadá virou uma federação autônoma em 1867, e a ferrovia chegou ao Pacífico em 1885. Povos indígenas e métis perderam terras; a revolta de Louis Riel foi esmagada. Crianças indígenas foram levadas a internatos que buscavam apagar suas línguas e costumes.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Canadian Indian residential school system",
+     "url": "https://en.wikipedia.org/wiki/Canadian_Indian_residential_school_system"
+    },
+    {
+     "titulo": "Wikipedia: Canadian Confederation",
+     "url": "https://en.wikipedia.org/wiki/Canadian_Confederation"
+    }
+   ]
+  },
+  "argentina": {
+   "texto": "A Argentina recebeu milhões de imigrantes, sobretudo italianos e espanhóis, e enriqueceu com carne, lã e trigo. Entre 1878 e 1885, campanhas militares tomaram os pampas e a Patagônia, com mais de mil mapuches mortos e milhares expulsos. O tango nascia nos bairros de Buenos Aires.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Conquest of the Desert",
+     "url": "https://en.wikipedia.org/wiki/Conquest_of_the_Desert"
+    }
+   ]
+  },
+  "chile": {
+   "texto": "O Chile venceu a Guerra do Pacífico (1879 a 1884) e tomou da Bolívia e do Peru o deserto do salitre. No sul, ocupou terras mapuches. Na Terra do Fogo, fazendeiros e caçadores mataram grande parte do povo selk'nam. As cidades mineiras do norte ainda estão de pé no deserto.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Selk'nam genocide",
+     "url": "https://en.wikipedia.org/wiki/Selk'nam_genocide"
+    },
+    {
+     "titulo": "Wikipedia: War of the Pacific",
+     "url": "https://en.wikipedia.org/wiki/War_of_the_Pacific"
+    }
+   ]
+  },
+  "arabia": {
+   "texto": "No interior da Arábia não havia um país único. Os Al Rashid, de Ha'il, dominavam o centro, até que Abdulaziz ibn Saud retomou Riad em 1902. Beduínos criavam camelos, cidades de oásis colhiam tâmaras, e a poesia falada seguia muito valorizada.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Emirate of Jabal Shammar",
+     "url": "https://en.wikipedia.org/wiki/Emirate_of_Jabal_Shammar"
+    }
+   ]
+  },
+  "groenlandia": {
+   "texto": "Inuítes caçavam focas, baleias e ursos com caiaques e trenós de cães, sob domínio dinamarquês no litoral. Desde 1861 circulava um jornal em groenlandês, o Atuagagdliutit. O leste e o extremo norte tinham pouco contato com a Europa.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Atuagagdliutit",
+     "url": "https://en.wikipedia.org/wiki/Atuagagdliutit"
+    },
+    {
+     "titulo": "Wikipedia: Greenland",
+     "url": "https://en.wikipedia.org/wiki/Greenland"
+    }
+   ]
+  },
+  "egito": {
+   "texto": "Tropas britânicas ocuparam o Egito em 1882, embora ele ainda fosse otomano no papel. O canal de Suez, aberto em 1869, e o algodão atraíam estrangeiros. Camponeses regavam campos no Nilo como havia séculos, e o Cairo ganhou bairros modernos e ópera.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: History of Egypt under the British",
+     "url": "https://en.wikipedia.org/wiki/History_of_Egypt_under_the_British"
+    },
+    {
+     "titulo": "Wikipedia: Suez Canal",
+     "url": "https://en.wikipedia.org/wiki/Suez_Canal"
+    }
+   ]
+  },
+  "sudao": {
+   "texto": "Em 1885, os seguidores do Mahdi, líder religioso, tomaram Cartum e criaram um Estado muçulmano. A capital, Omdurman, foi feita de tijolo de barro. Em 1898 tropas britânicas e egípcias o destruíram, com cerca de 10 mil sudaneses mortos em um só dia.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Mahdist War",
+     "url": "https://en.wikipedia.org/wiki/Mahdist_War"
+    },
+    {
+     "titulo": "Wikipedia: Battle of Omdurman",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Omdurman"
+    }
+   ]
+  },
+  "mexico": {
+   "texto": "O México perdeu metade do território para os Estados Unidos em 1848 e expulsou uma invasão francesa em 1867. Sob Porfirio Díaz, ferrovias e minas cresceram, enquanto aldeias indígenas perdiam terras. Milho, feijão e pimenta, festas de santos e o Dia dos Mortos uniam o país.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Porfiriato",
+     "url": "https://en.wikipedia.org/wiki/Porfiriato"
+    },
+    {
+     "titulo": "Wikipedia: Mexican–American War",
+     "url": "https://en.wikipedia.org/wiki/Mexican–American_War"
+    }
+   ]
+  },
+  "persia": {
+   "texto": "Os xás da dinastia Qajar governavam a Pérsia, pressionados por russos e britânicos. Em 1891, um boicote geral ao tabaco obrigou o governo a cancelar um contrato com ingleses. Tapetes, bazares, chá, poesia e o teatro religioso do taziyeh marcavam a vida.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Tobacco Protest",
+     "url": "https://en.wikipedia.org/wiki/Tobacco_Protest"
+    },
+    {
+     "titulo": "Wikipedia: Qajar Iran",
+     "url": "https://en.wikipedia.org/wiki/Qajar_Iran"
+    }
+   ]
+  },
+  "indias-holandesas": {
+   "texto": "Em Java, o governo holandês obrigou camponeses a plantar café, açúcar e anil a partir de 1830. No norte de Sumatra, Aceh resistiu em uma guerra longa, iniciada em 1873, com dezenas de milhares de mortos. Batik, gamelão e teatro de sombras seguiam centrais nas cortes e aldeias.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Aceh War",
+     "url": "https://en.wikipedia.org/wiki/Aceh_War"
+    },
+    {
+     "titulo": "Wikipedia: Cultivation System",
+     "url": "https://en.wikipedia.org/wiki/Cultivation_System"
+    }
+   ]
+  },
+  "colombia": {
+   "texto": "A Colômbia ainda incluía o Panamá. De 1899 a 1902, a Guerra dos Mil Dias entre liberais e conservadores devastou o país. O café crescia nas montanhas, e povos indígenas e afro-colombianos mantinham línguas, músicas e palenques.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Thousand Days' War",
+     "url": "https://en.wikipedia.org/wiki/Thousand_Days'_War"
+    }
+   ]
+  },
+  "bolivia": {
+   "texto": "A Bolívia perdeu a saída para o mar na guerra contra o Chile. A maioria era aimará e quíchua, e muitas comunidades perderam terras para fazendas. Em 1899, Zárate Willka liderou uma grande rebelião aimará. Prata, estanho e folha de coca marcavam a economia.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Pablo Zárate Willka",
+     "url": "https://en.wikipedia.org/wiki/Pablo_Zárate_Willka"
+    },
+    {
+     "titulo": "Wikipedia: War of the Pacific",
+     "url": "https://en.wikipedia.org/wiki/War_of_the_Pacific"
+    }
+   ]
+  },
+  "venezuela": {
+   "texto": "Depois da independência, chefes militares, os caudilhos, disputaram o poder em muitas guerras civis. A escravidão acabou em 1854. O café sustentava as exportações, e nas planícies os vaqueiros llaneros criavam gado, música e versos.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: History of Venezuela",
+     "url": "https://en.wikipedia.org/wiki/History_of_Venezuela"
+    }
+   ]
+  },
+  "peru": {
+   "texto": "O Peru ganhou muito com o guano, adubo de aves marinhas, e perdeu a guerra contra o Chile em 1883. A escravidão terminou em 1854, e trabalhadores chineses por contrato foram levados às plantações. Quíchuas e aimarás eram a maioria nas montanhas.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: War of the Pacific",
+     "url": "https://en.wikipedia.org/wiki/War_of_the_Pacific"
+    },
+    {
+     "titulo": "Wikipedia: Guano era",
+     "url": "https://en.wikipedia.org/wiki/Guano_Era"
+    }
+   ]
+  },
+  "equador": {
+   "texto": "O Equador exportava cacau e se dividia entre a serra conservadora e o litoral liberal. Em 1895 a revolução de Eloy Alfaro separou aos poucos a Igreja do Estado. Indígenas quíchuas trabalhavam presos por dívidas em muitas fazendas da serra.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Eloy Alfaro",
+     "url": "https://en.wikipedia.org/wiki/Eloy_Alfaro"
+    }
+   ]
+  },
+  "suecia-noruega": {
+   "texto": "Suécia e Noruega dividiam o mesmo rei desde 1814, com governos separados. Pobreza e falta de terra levaram mais de um milhão de pessoas às Américas. No norte, os sámis perderam pastos e sofreram pressão para abandonar a língua.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Union between Sweden and Norway",
+     "url": "https://en.wikipedia.org/wiki/Union_between_Sweden_and_Norway"
+    },
+    {
+     "titulo": "Wikipedia: Norwegianization",
+     "url": "https://en.wikipedia.org/wiki/Norwegianization"
+    }
+   ]
+  },
+  "dinamarca": {
+   "texto": "A Dinamarca perdeu Schleswig e Holstein em 1864 e se voltou para dentro. Cooperativas de leite e porco fizeram do campo um negócio moderno, e escolas populares ensinavam adultos. Hans Christian Andersen publicou ali seus contos.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: History of Denmark",
+     "url": "https://en.wikipedia.org/wiki/History_of_Denmark"
+    }
+   ]
+  },
+  "islandia": {
+   "texto": "A Islândia pertencia à Dinamarca e ganhou uma constituição própria em 1874. Famílias viviam em casas de turfa, criavam ovelhas e pescavam bacalhau. Nas noites de inverno, alguém lia sagas em voz alta enquanto os outros fiavam lã.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: History of Iceland",
+     "url": "https://en.wikipedia.org/wiki/History_of_Iceland"
+    }
+   ]
+  },
+  "indochina": {
+   "texto": "A França tomou o Vietnã e o Camboja entre as décadas de 1860 e 1880 e o Laos em 1893. Letrados vietnamitas lideraram revoltas em nome do rei. Arroz, impostos pesados e monopólios de sal e ópio marcaram a colônia, e Hanói ganhou avenidas francesas ao lado de templos.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: French Indochina",
+     "url": "https://en.wikipedia.org/wiki/French_Indochina"
+    },
+    {
+     "titulo": "Wikipedia: Cần Vương movement",
+     "url": "https://en.wikipedia.org/wiki/Cần_Vương_movement"
+    }
+   ]
+  },
+  "afeganistao": {
+   "texto": "Os afegãos enfrentaram duas invasões britânicas, em 1839 e 1878. O emir Abdur Rahman centralizou o poder com mão dura e massacrou ou expulsou grande parte dos hazaras nos anos 1890. A linha Durand, de 1893, cortou ao meio as terras pashtuns.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Abdur Rahman Khan",
+     "url": "https://en.wikipedia.org/wiki/Abdur_Rahman_Khan"
+    },
+    {
+     "titulo": "Wikipedia: Durand Line",
+     "url": "https://en.wikipedia.org/wiki/Durand_Line"
+    }
+   ]
+  },
+  "siao": {
+   "texto": "O Sião, atual Tailândia, foi o único país do Sudeste Asiático que não virou colônia. Os reis Mongkut e Chulalongkorn fizeram acordos, abriram escolas e acabaram aos poucos com a servidão, mas cederam terras à França. Canais, mosteiros e arrozais organizavam a vida.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Chulalongkorn",
+     "url": "https://en.wikipedia.org/wiki/Chulalongkorn"
+    }
+   ]
+  },
+  "austria-hungria": {
+   "texto": "Desde 1867, a Áustria e a Hungria tinham governos próprios e um mesmo imperador, Francisco José. Falavam-se mais de dez línguas, e disputas nacionais cresciam. Viena brilhava com valsas, cafés e, no fim do século, Freud e Klimt.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Austria-Hungary",
+     "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+    }
+   ]
+  },
+  "espanha": {
+   "texto": "A Espanha perdeu quase todas as colônias da América no começo do século e, em 1898, Cuba, Porto Rico e as Filipinas. Guerras entre liberais e carlistas dividiram o país. A maioria trabalhava no campo, e Barcelona e Bilbao viraram centros de fábricas.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Spanish–American War",
+     "url": "https://en.wikipedia.org/wiki/Spanish–American_War"
+    },
+    {
+     "titulo": "Wikipedia: Restoration (Spain)",
+     "url": "https://en.wikipedia.org/wiki/Restoration_(Spain)"
+    }
+   ]
+  },
+  "franca": {
+   "texto": "A França passou por reis, dois impérios e três repúblicas. A escravidão nas colônias foi abolida de vez em 1848, e a Comuna de Paris foi esmagada em 1871. A escola pública gratuita e sem religião veio nos anos 1880, junto com a expansão colonial na África e na Ásia.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: French Third Republic",
+     "url": "https://en.wikipedia.org/wiki/French_Third_Republic"
+    },
+    {
+     "titulo": "Wikipedia: Paris Commune",
+     "url": "https://en.wikipedia.org/wiki/Paris_Commune"
+    }
+   ]
+  },
+  "alemanha": {
+   "texto": "A Alemanha se unificou em 1871 em torno da Prússia. Virou potência em aço, química e universidades, e criou seguros para operários doentes e idosos. Associações de canto, festas de cerveja e árvores de Natal decoradas faziam parte da vida. O país tomou colônias na África a partir de 1884.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: German Empire",
+     "url": "https://en.wikipedia.org/wiki/German_Empire"
+    }
+   ]
+  },
+  "nova-guine": {
+   "texto": "Centenas de povos viviam na metade leste da Nova Guiné, com línguas e jardins próprios. Em 1884, Alemanha e Reino Unido dividiram a área no papel. Nas terras altas, onde muitos ainda não tinham visto europeus, trocas de porcos e conchas uniam clãs.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Universidade Nacional Australiana: dez mil anos de cultivo em Kuk",
+     "url": "https://press-files.anu.edu.au/downloads/press/n2540/html/ch02.xhtml"
+    },
+    {
+     "titulo": "Wikipedia: German New Guinea",
+     "url": "https://en.wikipedia.org/wiki/German_New_Guinea"
+    }
+   ]
+  },
+  "argelia": {
+   "texto": "A França invadiu a Argélia em 1830. A guerra, a fome e as doenças mataram centenas de milhares de argelinos, e as melhores terras foram para colonos. O emir Abdelkader liderou a resistência até 1847. Árabes e berberes muçulmanos tinham poucos direitos sob a lei colonial.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: French conquest of Algeria",
+     "url": "https://en.wikipedia.org/wiki/French_conquest_of_Algeria"
+    },
+    {
+     "titulo": "Wikipedia: Emir Abdelkader",
+     "url": "https://en.wikipedia.org/wiki/Emir_Abdelkader"
+    }
+   ]
+  },
+  "marrocos": {
+   "texto": "O Marrocos continuava independente, governado por sultões alauítas, mas devia dinheiro e favores a europeus. Fez, Marraquexe e os portos viviam de couro, tapetes, chá verde com hortelã e feiras. Tribos berberes das montanhas mantinham boa autonomia.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Alawi dynasty",
+     "url": "https://en.wikipedia.org/wiki/Alawi_dynasty"
+    }
+   ]
+  },
+  "tunisia": {
+   "texto": "O bei de Túnis aboliu a escravidão em 1846 e deu ao país uma constituição em 1861. Endividado, o governo caiu sob protetorado francês em 1881. Oliveiras, tapetes, pesca e a grande mesquita-escola Zaytuna marcavam o país.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: French protectorate of Tunisia",
+     "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Tunisia"
+    },
+    {
+     "titulo": "Wikipedia: Slavery in Tunisia",
+     "url": "https://en.wikipedia.org/wiki/Slavery_in_Tunisia"
+    }
+   ]
+  },
+  "tukular": {
+   "texto": "Al-Hajj Umar Tall criou por volta de 1850 um Estado muçulmano no alto Níger e no Senegal. Os franceses acabaram com ele em 1893, e o filho de Umar fugiu para Sokoto. Fulas, tuculores, bambaras e malinquês viviam na região.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Toucouleur Empire",
+     "url": "https://en.wikipedia.org/wiki/Toucouleur_Empire"
+    }
+   ]
+  },
+  "samori": {
+   "texto": "Samori Touré, filho de comerciantes, montou a partir dos anos 1870 um Estado mandinga com exército bem armado. Resistiu aos franceses por anos e mudou o império inteiro para o leste. Vendia ouro e pessoas escravizadas para comprar fuzis. Foi capturado em 29 de setembro de 1898.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Império de Samori",
+     "url": "https://en.wikipedia.org/wiki/Wassoulou_Empire"
+    }
+   ]
+  },
+  "imerina": {
+   "texto": "O reino Merina, com capital em Antananarivo, dominou boa parte de Madagascar. A rainha Ranavalona I expulsou missionários; mais tarde a corte virou protestante. A França conquistou a ilha em 1895 e exilou a rainha Ranavalona III em 1897. Arroz, zebus e a cerimônia de trocar os panos dos mortos marcavam a cultura.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Merina Kingdom",
+     "url": "https://en.wikipedia.org/wiki/Merina_Kingdom"
+    }
+   ]
+  },
+  "malaia": {
+   "texto": "Os britânicos controlavam portos como Singapura e Penang e, aos poucos, os sultões da península. Em Bornéu, uma família inglesa, os Brooke, governava Sarawak. Malaios, chineses e indianos trabalhavam em arroz, estanho e plantações; povos dayaks viviam em casas compridas.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: British Malaya",
+     "url": "https://en.wikipedia.org/wiki/British_Malaya"
+    },
+    {
+     "titulo": "Wikipedia: Raj of Sarawak",
+     "url": "https://en.wikipedia.org/wiki/Raj_of_Sarawak"
+    }
+   ]
+  },
+  "mocambique": {
+   "texto": "Portugal mandava de fato só em alguns portos e vales até o fim do século. No sul, Gungunhana, rei de Gaza, foi derrotado e preso em 1895. Macuas, tsongas, senas e outros povos viviam de lavoura; muitos homens foram trabalhar nas minas sul-africanas.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Gungunhana",
+     "url": "https://en.wikipedia.org/wiki/Gungunhana"
+    },
+    {
+     "titulo": "Wikipedia: Portuguese Mozambique",
+     "url": "https://en.wikipedia.org/wiki/Portuguese_Mozambique"
+    }
+   ]
+  },
+  "bornu": {
+   "texto": "Bornu, junto ao lago Chade, foi conquistado em 1893 por Rabih az-Zubayr, um chefe militar vindo do Sudão. Os franceses o mataram em 1900 e a região foi dividida entre europeus. Canúris muçulmanos criavam cavalos, vendiam sal e couro e mantinham escolas corânicas.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Kanem–Bornu Empire",
+     "url": "https://en.wikipedia.org/wiki/Kanem–Bornu_Empire"
+    },
+    {
+     "titulo": "Wikipedia: Rabih az-Zubayr",
+     "url": "https://en.wikipedia.org/wiki/Rabih_az-Zubayr"
+    }
+   ]
+  },
+  "utetera": {
+   "texto": "Tippu Tip, comerciante afro-árabe de Zanzibar, dominou o leste do atual Congo com caravanas de marfim e pessoas escravizadas. Em 1887 aceitou ser governador em nome de Leopoldo II. Entre 1892 e 1894, tropas do Estado Livre derrotaram seus sucessores.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Tippu Tip",
+     "url": "https://en.wikipedia.org/wiki/Tippu_Tip"
+    }
+   ]
+  },
+  "yeke": {
+   "texto": "Msiri, comerciante vindo da atual Tanzânia, criou o reino Yeke em Katanga e enriqueceu com cobre, marfim e pessoas escravizadas. Em dezembro de 1891 foi morto por um oficial a serviço de Leopoldo II, e a área entrou no Estado Livre do Congo.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Msiri",
+     "url": "https://en.wikipedia.org/wiki/Msiri"
+    }
+   ]
+  },
+  "italia": {
+   "texto": "A Itália virou um só país entre 1859 e 1870. O norte ganhou fábricas; o sul continuou pobre, e milhões foram para as Américas, inclusive o Brasil. Poucos falavam italiano em casa: usavam dialetos. Ópera, macarrão e festas de padroeiros aproximavam as regiões.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Unification of Italy",
+     "url": "https://en.wikipedia.org/wiki/Unification_of_Italy"
+    },
+    {
+     "titulo": "Wikipedia: Italian diaspora",
+     "url": "https://en.wikipedia.org/wiki/Italian_diaspora"
+    }
+   ]
+  },
+  "zanzibar": {
+   "texto": "A ilha era sede de um sultanato de origem omanita, rico em cravo e no comércio de marfim e de pessoas escravizadas. O mercado de escravizados foi fechado em 1873, e em 1890 veio o protetorado britânico. A Cidade de Pedra, com portas entalhadas, mistura África, Arábia e Índia.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Sultanate of Zanzibar",
+     "url": "https://en.wikipedia.org/wiki/Sultanate_of_Zanzibar"
+    },
+    {
+     "titulo": "Wikipedia: Stone Town",
+     "url": "https://en.wikipedia.org/wiki/Stone_Town"
+    }
+   ]
+  },
+  "paraguai": {
+   "texto": "A guerra contra Brasil, Argentina e Uruguai, de 1864 a 1870, foi a mais mortal da América Latina. O Paraguai perdeu terras e uma parte enorme da população; as estimativas variam muito. O guarani seguiu falado por quase todos, junto com a erva-mate e a renda ñandutí.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Paraguayan War",
+     "url": "https://en.wikipedia.org/wiki/Paraguayan_War"
+    }
+   ]
+  },
+  "uruguai": {
+   "texto": "Independente em 1828, o Uruguai viveu guerras entre blancos e colorados. Sobreviventes charruas foram massacrados em Salsipuedes, em 1831. Gado, lã, imigrantes italianos e espanhóis, mate e candombe, música de origem africana, formaram o país.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Massacre of Salsipuedes",
+     "url": "https://en.wikipedia.org/wiki/Massacre_of_Salsipuedes"
+    },
+    {
+     "titulo": "Wikipedia: Candombe",
+     "url": "https://en.wikipedia.org/wiki/Candombe"
+    }
+   ]
+  },
+  "asia-central": {
+   "texto": "A Rússia conquistou as cidades de Tashkent, Samarcanda e Merv entre 1865 e 1884. Khiva e Bukhara mantiveram seus governantes sob proteção russa. Turcomanos criavam cavalos e teciam tapetes; uzbeques e tadjiques viviam de algodão, melões, bazares e escolas islâmicas.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Russian conquest of Central Asia",
+     "url": "https://en.wikipedia.org/wiki/Russian_conquest_of_Central_Asia"
+    },
+    {
+     "titulo": "Wikipedia: Emirate of Bukhara",
+     "url": "https://en.wikipedia.org/wiki/Emirate_of_Bukhara"
+    }
+   ]
+  },
+  "filipinas": {
+   "texto": "Os filipinos se levantaram contra a Espanha em 1896 e declararam independência em 1898. Os Estados Unidos compraram as ilhas da Espanha e iniciaram outra guerra em 1899, com campos de internação onde morreram milhares de civis. Festas católicas, arroz e línguas locais uniam as aldeias.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Philippine–American War",
+     "url": "https://en.wikipedia.org/wiki/Philippine–American_War"
+    }
+   ]
+  },
+  "coreia": {
+   "texto": "A dinastia Joseon deu lugar em 1897 ao Império Coreano, que tentou se modernizar entre China, Rússia e Japão. Em 1894, camponeses do movimento Donghak se rebelaram contra impostos. O kimchi, o piso aquecido e os ritos aos antepassados faziam parte de toda casa.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Korean Empire",
+     "url": "https://en.wikipedia.org/wiki/Korean_Empire"
+    },
+    {
+     "titulo": "Wikipedia: Donghak Peasant Revolution",
+     "url": "https://en.wikipedia.org/wiki/Donghak_Peasant_Revolution"
+    }
+   ]
+  },
+  "mossi": {
+   "texto": "Os reinos mossis, com o Moro Naba em Ouagadougou, mantiveram por séculos cavaleiros, festas da corte e culto aos antepassados. Os franceses tomaram e queimaram a cidade em 1896. Milhete, algodão e gado sustentavam as aldeias.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Mossi Kingdoms",
+     "url": "https://en.wikipedia.org/wiki/Mossi_Kingdoms"
+    }
+   ]
+  },
+  "romenia": {
+   "texto": "A Moldávia e a Valáquia se uniram em 1859, e a Romênia teve a independência reconhecida em 1878. Ciganos escravizados foram libertados nas décadas de 1840 e 1850. Camponeses pobres cultivavam trigo e milho, comiam mămăligă, uma polenta, e dançavam a hora.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Kingdom of Romania",
+     "url": "https://en.wikipedia.org/wiki/Kingdom_of_Romania"
+    },
+    {
+     "titulo": "Wikipedia: Slavery in Romania",
+     "url": "https://en.wikipedia.org/wiki/Slavery_in_Romania"
+    }
+   ]
+  },
+  "lozi": {
+   "texto": "Os lozis viviam na planície do alto Zambeze. Todo ano, na cheia, a corte se mudava em barcos para terras altas, na cerimônia Kuomboka, que ainda acontece. O rei Lewanika assinou acordos com a companhia de Cecil Rhodes em 1890 e 1900 e perdeu boa parte do controle.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Barotseland",
+     "url": "https://en.wikipedia.org/wiki/Barotseland"
+    },
+    {
+     "titulo": "Wikipedia: Kuomboka",
+     "url": "https://en.wikipedia.org/wiki/Kuomboka"
+    }
+   ]
+  },
+  "unyamwezi": {
+   "texto": "Mirambo, chefe dos nyamwezis, controlou nas décadas de 1870 e 1880 as rotas de caravanas do marfim no oeste da atual Tanzânia. Morreu em 1884, e a Alemanha logo tomou a região. Carregadores nyamwezis eram famosos por cruzar o continente a pé.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Mirambo",
+     "url": "https://en.wikipedia.org/wiki/Mirambo"
+    }
+   ]
+  },
+  "ngoni": {
+   "texto": "Grupos ngonis, saídos do sul da África durante as guerras do início do século, cruzaram milhares de quilômetros e se fixaram na atual Tanzânia, no Malaui e na Zâmbia. Levaram a organização militar por idades e a criação de gado.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Ngoni people",
+     "url": "https://en.wikipedia.org/wiki/Ngoni_people"
+    }
+   ]
+  },
+  "guianas": {
+   "texto": "Nas Guianas britânica e holandesa, a escravidão acabou em 1834 e 1863. As plantações de açúcar trouxeram trabalhadores por contrato da Índia e de Java. No interior, comunidades maroons, de descendentes de fugitivos da escravidão, e povos indígenas mantinham vida própria.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Suriname",
+     "url": "https://en.wikipedia.org/wiki/Suriname"
+    },
+    {
+     "titulo": "Wikipedia: Indo-Guyanese",
+     "url": "https://en.wikipedia.org/wiki/Indo-Guyanese"
+    },
+    {
+     "titulo": "Wikipedia: Maroons",
+     "url": "https://en.wikipedia.org/wiki/Maroons"
+    }
+   ]
+  },
+  "guiana-francesa": {
+   "texto": "A escravidão terminou em 1848. Em 1852 a França abriu ali uma colônia penal que incluía a Ilha do Diabo, onde muitos presos morreram de doenças. Maroons, indígenas e garimpeiros de ouro ocupavam o interior.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Devil's Island",
+     "url": "https://en.wikipedia.org/wiki/Devil's_Island"
+    },
+    {
+     "titulo": "Wikipedia: French Guiana",
+     "url": "https://en.wikipedia.org/wiki/French_Guiana"
+    }
+   ]
+  },
+  "nepal": {
+   "texto": "De 1846 em diante, a família Rana governou o Nepal, e o rei virou figura simbólica. O país perdeu terras para os britânicos em 1816, mas ficou independente, e soldados gurkhas serviram no exército deles. Hinduísmo e budismo se misturavam em templos e festas.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Rana dynasty",
+     "url": "https://en.wikipedia.org/wiki/Rana_dynasty"
+    },
+    {
+     "titulo": "Wikipedia: Anglo-Nepalese War",
+     "url": "https://en.wikipedia.org/wiki/Anglo-Nepalese_War"
+    }
+   ]
+  },
+  "butao": {
+   "texto": "No Butão, governadores rivais brigaram por décadas, até que Ugyen Wangchuck se impôs e virou rei em 1907. O país perdeu terras de planície para os britânicos em 1865. Mosteiros-fortaleza, os dzongs, reuniam governo e religião budista.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: History of Bhutan",
+     "url": "https://en.wikipedia.org/wiki/History_of_Bhutan"
+    },
+    {
+     "titulo": "Wikipedia: Ugyen Wangchuck",
+     "url": "https://en.wikipedia.org/wiki/Ugyen_Wangchuck"
+    }
+   ]
+  },
+  "xona": {
+   "texto": "Xonas viviam de sorgo, gado e ouro no planalto do atual Zimbábue. Em 1890 a companhia de Cecil Rhodes ocupou a terra. Em 1896 e 1897, xonas e ndebeles se rebelaram, guiados em parte por médiuns de espíritos como Nehanda, enforcada em 1898.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Second Matabele War",
+     "url": "https://en.wikipedia.org/wiki/Second_Matabele_War"
+    },
+    {
+     "titulo": "Wikipedia: Nehanda Charwe Nyakasikana",
+     "url": "https://en.wikipedia.org/wiki/Nehanda_Charwe_Nyakasikana"
+    }
+   ]
+  },
+  "ndebele": {
+   "texto": "Os ndebeles, vindos do sul com Mzilikazi por volta de 1840, criaram um reino de guerreiros e gado com capital em Bulawayo. O rei Lobengula foi derrotado em 1893 pela companhia de Cecil Rhodes, que usou metralhadoras.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: First Matabele War",
+     "url": "https://en.wikipedia.org/wiki/First_Matabele_War"
+    },
+    {
+     "titulo": "Wikipedia: Lobengula",
+     "url": "https://en.wikipedia.org/wiki/Lobengula"
+    }
+   ]
+  },
+  "borgu": {
+   "texto": "No atual norte do Benim e oeste da Nigéria, reinos de Borgu, como Nikki e Bussa, tinham cavaleiros e reis de uma tradição comum. Em 1898, França e Reino Unido repartiram a área. Festas com cavalos em Nikki seguem até hoje.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Borgu",
+     "url": "https://en.wikipedia.org/wiki/Borgu"
+    }
+   ]
+  },
+  "harar": {
+   "texto": "Harar, cidade murada com muitas mesquitas e casas de portas coloridas, vivia de café e comércio. O Egito a ocupou de 1875 a 1885, e Menelik II a conquistou em 1887. No litoral somali, britânicos, italianos e franceses criaram protetorados.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Harar",
+     "url": "https://en.wikipedia.org/wiki/Harar"
+    },
+    {
+     "titulo": "Wikipedia: Emirate of Harar",
+     "url": "https://en.wikipedia.org/wiki/Emirate_of_Harar"
+    }
+   ]
+  },
+  "nicaragua": {
+   "texto": "Na década de 1850, o aventureiro americano William Walker tomou o país e chegou a restaurar a escravidão, antes de ser expulso. Na costa do Caribe, os miskitos tinham um reino próprio, incorporado em 1894. Café, milho e festas de santos marcavam o oeste.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: William Walker (filibuster)",
+     "url": "https://en.wikipedia.org/wiki/William_Walker_(filibuster)"
+    },
+    {
+     "titulo": "Wikipedia: Mosquito Coast",
+     "url": "https://en.wikipedia.org/wiki/Mosquito_Coast"
+    }
+   ]
+  },
+  "honduras": {
+   "texto": "Honduras saiu da federação da América Central em 1838 e viveu muitas trocas de governo. No litoral norte, garífunas, descendentes de africanos e indígenas, mantinham língua, tambores e pão de mandioca. No fim do século começaram as grandes plantações de banana.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: History of Honduras (1838–1932)",
+     "url": "https://en.wikipedia.org/wiki/History_of_Honduras_(1838–1932)"
+    },
+    {
+     "titulo": "Wikipedia: Garifuna",
+     "url": "https://en.wikipedia.org/wiki/Garifuna"
+    }
+   ]
+  },
+  "guatemala": {
+   "texto": "A maior parte da população era maia, com muitas línguas. A partir de 1871, governos liberais tomaram terras de aldeias e obrigaram camponeses a trabalhar no café. Tecidos coloridos, mercados e festas que juntam santos e ritos maias resistiram.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: History of Guatemala",
+     "url": "https://en.wikipedia.org/wiki/History_of_Guatemala"
+    },
+    {
+     "titulo": "Wikipedia: Justo Rufino Barrios",
+     "url": "https://en.wikipedia.org/wiki/Justo_Rufino_Barrios"
+    }
+   ]
+  },
+  "el-salvador": {
+   "texto": "O café dominou o país. Leis de 1881 e 1882 acabaram com as terras coletivas de comunidades indígenas, que passaram a trabalhar para poucas famílias. As pupusas e o milho eram a comida do povo.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: History of El Salvador",
+     "url": "https://en.wikipedia.org/wiki/History_of_El_Salvador"
+    }
+   ]
+  },
+  "costa-rica": {
+   "texto": "A Costa Rica cresceu com o café e aboliu a pena de morte em 1882. A ferrovia até o Caribe trouxe trabalhadores jamaicanos e plantações de banana. Em 1889, protestos garantiram o respeito a uma eleição, data lembrada pela democracia do país.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: History of Costa Rica",
+     "url": "https://en.wikipedia.org/wiki/History_of_Costa_Rica"
+    }
+   ]
+  },
+  "belize": {
+   "texto": "Era a colônia de Honduras Britânica. Vivia do corte de mogno, feito primeiro por africanos escravizados e depois por trabalhadores livres mal pagos. Maias, crioulos, garífunas e refugiados da guerra no Yucatán formavam a população.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: British Honduras",
+     "url": "https://en.wikipedia.org/wiki/British_Honduras"
+    }
+   ]
+  },
+  "senegal": {
+   "texto": "A França partiu de antigos portos como Saint-Louis e Gorée e tomou o interior. O último rei de Cayor, Lat Dior, morreu em combate em 1886. Wolofs, fulas e sereres plantavam amendoim para exportar, e irmandades muçulmanas, como a de Amadou Bamba, ganhavam seguidores.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Lat Jor",
+     "url": "https://en.wikipedia.org/wiki/Lat_Jor"
+    },
+    {
+     "titulo": "Wikipedia: Amadou Bamba",
+     "url": "https://en.wikipedia.org/wiki/Amadou_Bamba"
+    }
+   ]
+  },
+  "oma": {
+   "texto": "Omã tinha sido uma potência no Índico, dona de Zanzibar até a divisão de 1856. No fim do século dependia dos britânicos. Tâmaras, pesca, barcos de madeira e canais de irrigação sustentavam as aldeias; o interior seguia líderes religiosos, os imãs.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Muscat and Oman",
+     "url": "https://en.wikipedia.org/wiki/Muscat_and_Oman"
+    }
+   ]
+  },
+  "golfo": {
+   "texto": "Xeques do litoral assinaram com os britânicos tratados de trégua desde 1820 e, em 1892, aceitaram sua proteção. A pesca de pérolas empregava a maior parte dos homens no verão. Havia também palmeiras, camelos e barcos de comércio até a Índia.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Trucial States",
+     "url": "https://en.wikipedia.org/wiki/Trucial_States"
+    }
+   ]
+  },
+  "catar": {
+   "texto": "Em 1893, forças do xeque Jassim Al Thani venceram os otomanos em Al Wajbah. Os poucos moradores viviam de pérolas, pesca e camelos. A mudança entre mar e deserto seguia as estações.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Battle of Al Wajbah",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Al_Wajbah"
+    },
+    {
+     "titulo": "Wikipedia: History of Qatar",
+     "url": "https://en.wikipedia.org/wiki/History_of_Qatar"
+    }
+   ]
+  },
+  "portugal": {
+   "texto": "Portugal perdeu o Brasil em 1822 e viveu guerras entre liberais e absolutistas. Em 1890, um ultimato britânico frustrou seus planos na África e gerou protestos. Vinho, cortiça, pesca e emigração para o Brasil faziam parte da vida; o fado crescia em Lisboa.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: 1890 British Ultimatum",
+     "url": "https://en.wikipedia.org/wiki/1890_British_Ultimatum"
+    },
+    {
+     "titulo": "Wikipedia: Fado",
+     "url": "https://en.wikipedia.org/wiki/Fado"
+    }
+   ]
+  },
+  "bulgaria": {
+   "texto": "A Bulgária ganhou um governo próprio em 1878, depois da guerra entre Rússia e otomanos, mas só seria independente de todo em 1908. Escolas e igrejas em búlgaro tinham preparado o caminho. Rosas para perfume, iogurte e danças em roda são marcas da região.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Principality of Bulgaria",
+     "url": "https://en.wikipedia.org/wiki/Principality_of_Bulgaria"
+    }
+   ]
+  },
+  "servia": {
+   "texto": "Revoltas a partir de 1804 deram autonomia à Sérvia, reconhecida como independente em 1878. Camponeses donos de pequenas terras criavam porcos e plantavam ameixas. A festa do santo da família, a slava, seguia como tradição ortodoxa.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Kingdom of Serbia",
+     "url": "https://en.wikipedia.org/wiki/Kingdom_of_Serbia"
+    },
+    {
+     "titulo": "Wikipedia: Slava (tradition)",
+     "url": "https://en.wikipedia.org/wiki/Slava_(tradition)"
+    }
+   ]
+  },
+  "bosnia": {
+   "texto": "Desde 1878, a Bósnia era governada pela Áustria-Hungria, embora ainda fosse otomana no papel. Muçulmanos, sérvios ortodoxos, croatas católicos e judeus sefarditas viviam nas mesmas cidades. Sarajevo ganhou bondes e prédios vienenses ao lado das mesquitas.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Austro-Hungarian rule in Bosnia and Herzegovina",
+     "url": "https://en.wikipedia.org/wiki/Austro-Hungarian_rule_in_Bosnia_and_Herzegovina"
+    }
+   ]
+  },
+  "montenegro": {
+   "texto": "Pequeno país de montanhas, Montenegro resistiu aos otomanos por gerações e teve a independência reconhecida em 1878. Clãs, honra e poesia épica cantada com a gusle eram centrais. Até 1852 o governante era também bispo.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Principality of Montenegro",
+     "url": "https://en.wikipedia.org/wiki/Principality_of_Montenegro"
+    },
+    {
+     "titulo": "Wikipedia: Prince-Bishopric of Montenegro",
+     "url": "https://en.wikipedia.org/wiki/Prince-Bishopric_of_Montenegro"
+    }
+   ]
+  },
+  "grecia": {
+   "texto": "Os gregos se rebelaram em 1821 e tiveram a independência reconhecida em 1830. Atenas, então pequena, virou capital, e a arqueologia ganhou peso nacional. Em 1896 a cidade recebeu os primeiros Jogos Olímpicos modernos. Muitos gregos ainda viviam no Império Otomano.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Greek War of Independence",
+     "url": "https://en.wikipedia.org/wiki/Greek_War_of_Independence"
+    },
+    {
+     "titulo": "Wikipedia: 1896 Summer Olympics",
+     "url": "https://en.wikipedia.org/wiki/1896_Summer_Olympics"
+    }
+   ]
+  },
+  "reino-congo": {
+   "texto": "O antigo reino do Congo era só uma sombra em torno de Mbanza Kongo, sob controle português. O rei ainda tinha valor simbólico. Congos se dividiram entre Angola, o Estado Livre de Leopoldo e o Congo francês, e recriaram sua fé com cruzes, minkisi e igrejas.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Kingdom of Kongo",
+     "url": "https://en.wikipedia.org/wiki/Kingdom_of_Kongo"
+    }
+   ]
+  },
+  "teke-yaka": {
+   "texto": "Os tekes, às margens do Pool, dominavam o comércio do rio. Em 1880, o rei Makoko assinou um tratado com o francês Brazza. Mais ao sul, os yakas tinham reis de origem lunda e máscaras coloridas para a passagem dos meninos à vida adulta.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Anziku Kingdom",
+     "url": "https://en.wikipedia.org/wiki/Anziku_Kingdom"
+    },
+    {
+     "titulo": "Wikipedia: Yaka people",
+     "url": "https://en.wikipedia.org/wiki/Yaka_people"
+    }
+   ]
+  },
+  "luba-lunda": {
+   "texto": "Lubas e lundas formaram grandes reinos nas savanas ao sul da floresta do Congo. Os lubas guardavam a história dos reis em pranchas com contas, os lukasa. No fim do século, guerras com os chokwes e a invasão do Estado Livre quebraram esses reinos.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Kingdom of Luba",
+     "url": "https://en.wikipedia.org/wiki/Kingdom_of_Luba"
+    },
+    {
+     "titulo": "Wikipedia: Kingdom of Lunda",
+     "url": "https://en.wikipedia.org/wiki/Kingdom_of_Lunda"
+    },
+    {
+     "titulo": "Wikipedia: Lukasa (Luba)",
+     "url": "https://en.wikipedia.org/wiki/Lukasa_(Luba)"
+    }
+   ]
+  },
+  "kuba": {
+   "texto": "O reino Kuba, entre rios do atual Congo, era conhecido pelos panos de ráfia, máscaras e estátuas de reis. Ficou quase isolado até a década de 1890. Em 1900, tropas do Estado Livre saquearam a capital e o trabalho forçado da borracha se espalhou.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Kuba Kingdom",
+     "url": "https://en.wikipedia.org/wiki/Kuba_Kingdom"
+    }
+   ]
+  },
+  "angola": {
+   "texto": "Portugal dominava Luanda, Benguela e pouco mais até as últimas décadas do século. O tráfico para o Brasil foi por muito tempo o centro da economia; depois vieram borracha, café e trabalho forçado. Ambundos, ovimbundos e congos faziam as grandes rotas de caravanas.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Portuguese Angola",
+     "url": "https://en.wikipedia.org/wiki/Portuguese_Angola"
+    },
+    {
+     "titulo": "Wikipedia: Atlantic slave trade",
+     "url": "https://en.wikipedia.org/wiki/Atlantic_slave_trade"
+    }
+   ]
+  },
+  "ovimbundu": {
+   "texto": "No planalto central de Angola, reinos ovimbundos como Bailundo organizavam caravanas de milhares de pessoas, com borracha, cera, marfim e pessoas escravizadas. A pressão portuguesa provocou a revolta de Bailundo em 1902.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Bailundo revolt",
+     "url": "https://en.wikipedia.org/wiki/Bailundo_revolt"
+    },
+    {
+     "titulo": "Wikipedia: Ovimbundu",
+     "url": "https://en.wikipedia.org/wiki/Ovimbundu"
+    }
+   ]
+  },
+  "ceilao": {
+   "texto": "Os britânicos tomaram o reino de Kandy em 1815 e cobriram as montanhas de café e depois de chá. Trouxeram trabalhadores tâmeis do sul da Índia. Cingaleses budistas, tâmeis hindus, muçulmanos e cristãos formavam a ilha; o dente de Buda em Kandy atraía peregrinos.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: British Ceylon",
+     "url": "https://en.wikipedia.org/wiki/British_Ceylon"
+    }
+   ]
+  },
+  "bunyoro": {
+   "texto": "O rei Kabalega, de Bunyoro, armou um exército e resistiu aos britânicos durante a década de 1890, até ser preso em 1899. A guerra e as doenças reduziram muito a população. Sal de Kibiro, ferro e gado sustentavam o reino.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Bunyoro",
+     "url": "https://en.wikipedia.org/wiki/Bunyoro"
+    },
+    {
+     "titulo": "Wikipedia: Kabalega of Bunyoro",
+     "url": "https://en.wikipedia.org/wiki/Kabalega_of_Bunyoro"
+    }
+   ]
+  },
+  "buganda": {
+   "texto": "Buganda, no lago Vitória, tinha rei, ministros, estradas e grandes frotas de canoas. Cristãos e muçulmanos disputaram a corte nos anos 1880. Em 1900 um acordo confirmou o domínio britânico. Os túmulos reais de Kasubi, de palha, eram centro espiritual.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Buganda",
+     "url": "https://en.wikipedia.org/wiki/Buganda"
+    },
+    {
+     "titulo": "Wikipedia: Kasubi Tombs",
+     "url": "https://en.wikipedia.org/wiki/Kasubi_Tombs"
+    }
+   ]
+  },
+  "axante": {
+   "texto": "O reino Axante, em Kumasi, usava ouro em pó como moeda e tinha no Banco de Ouro o símbolo da nação. Os britânicos exilaram o rei em 1896. Em 1900, a rainha-mãe Yaa Asantewaa liderou a última grande guerra. O pano kente é a marca mais conhecida.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Yaa Asantewaa",
+     "url": "https://en.wikipedia.org/wiki/Yaa_Asantewaa"
+    },
+    {
+     "titulo": "Wikipedia: Ashanti Empire",
+     "url": "https://en.wikipedia.org/wiki/Ashanti_Empire"
+    }
+   ]
+  },
+  "acra": {
+   "texto": "Era o núcleo da colônia britânica da Costa do Ouro, com capital em Acra desde 1877. Os antigos fortes de comércio de escravizados viraram prédios do governo. Gas, fantes e outros povos viviam de pesca e comércio, e o cacau começava a se espalhar.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Gold Coast (British colony)",
+     "url": "https://en.wikipedia.org/wiki/Gold_Coast_(British_colony)"
+    }
+   ]
+  },
+  "futa-toro": {
+   "texto": "No vale do rio Senegal, o Futa Toro teve governo de líderes muçulmanos desde 1776, eleitos entre famílias religiosas. A França o absorveu na segunda metade do século. Tuculores e fulas dividiam o ano entre lavoura na várzea e gado.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Imamate of Futa Toro",
+     "url": "https://en.wikipedia.org/wiki/Imamate_of_Futa_Toro"
+    }
+   ]
+  },
+  "futa-jalon": {
+   "texto": "Nas montanhas da atual Guiné, fulas muçulmanos governavam o Futa Jalon, com escolas que ensinavam em árabe e fula. Boa parte da população era escravizada em aldeias de trabalho. A França derrotou o último líder em 1896.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Imamate of Futa Jallon",
+     "url": "https://en.wikipedia.org/wiki/Imamate_of_Futa_Jallon"
+    }
+   ]
+  },
+  "dominicana": {
+   "texto": "A República Dominicana se separou do Haiti em 1844, voltou à Espanha por quatro anos e se libertou de novo em 1865. Tabaco no norte e açúcar no sul moviam a economia. Merengue, santos católicos e tradições africanas se misturavam.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Dominican War of Independence",
+     "url": "https://en.wikipedia.org/wiki/Dominican_War_of_Independence"
+    },
+    {
+     "titulo": "Wikipedia: Dominican Restoration War",
+     "url": "https://en.wikipedia.org/wiki/Dominican_Restoration_War"
+    }
+   ]
+  },
+  "haiti": {
+   "texto": "O Haiti nasceu em 1804 da única revolução de pessoas escravizadas que criou um país. Em 1825 a França exigiu 150 milhões de francos para reconhecê-lo, dívida que pesou por gerações. A Citadela e o palácio de Sans-Souci lembram o rei Henri Christophe. Crioulo e vodu uniam o povo.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Biblioteca Nacional da França: Haiti",
+     "url": "https://heritage.bnf.fr/france-ameriques/en/haiti"
+    },
+    {
+     "titulo": "Open University: a revolução do Haiti",
+     "url": "https://www.open.ac.uk/blogs/news/arts-social-sciences/society-politics/haiti-has-suffered-hugely-over-centuries-but-its-revolution-was-stunningly-innovative"
+    }
+   ]
+  },
+  "liberia": {
+   "texto": "A Libéria foi criada para receber negros livres dos Estados Unidos e se declarou república em 1847. Essa minoria governava povos locais como krus, kpelles e vais, que quase não tinham direitos. O povo vai já usava uma escrita própria, criada por volta de 1830.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: History of Liberia",
+     "url": "https://en.wikipedia.org/wiki/History_of_Liberia"
+    },
+    {
+     "titulo": "Wikipedia: Vai syllabary",
+     "url": "https://en.wikipedia.org/wiki/Vai_syllabary"
+    }
+   ]
+  },
+  "ibadan": {
+   "texto": "Ibadan nasceu por volta de 1829 como acampamento de guerra e virou a cidade mais forte entre os iorubás. As guerras do século só terminaram em 1893, sob pressão britânica. Mercados, tecidos aso oke e o culto a orixás conviviam com mesquitas e igrejas.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Ibadan",
+     "url": "https://en.wikipedia.org/wiki/Ibadan"
+    },
+    {
+     "titulo": "Wikipedia: Kiriji War",
+     "url": "https://en.wikipedia.org/wiki/Kiriji_War"
+    }
+   ]
+  },
+  "oyo": {
+   "texto": "O antigo império de Oyó desmoronou por volta de 1835, atacado por fulas do norte. Uma nova Oyó, menor, foi erguida ao sul. Muitos iorubás foram vendidos nas guerras e levaram seus orixás para o Brasil e Cuba.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Oyo Empire",
+     "url": "https://en.wikipedia.org/wiki/Oyo_Empire"
+    }
+   ]
+  },
+  "suica": {
+   "texto": "Depois de uma breve guerra civil, a Suíça adotou em 1848 uma constituição federal. Relógios, bordados, queijos, chocolate e turismo nos Alpes cresceram. Em 1863 nasceu em Genebra a Cruz Vermelha.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Switzerland as a federal state",
+     "url": "https://en.wikipedia.org/wiki/Switzerland_as_a_federal_state"
+    },
+    {
+     "titulo": "Wikipedia: International Committee of the Red Cross",
+     "url": "https://en.wikipedia.org/wiki/International_Committee_of_the_Red_Cross"
+    }
+   ]
+  },
+  "daome": {
+   "texto": "O Daomé, com capital em Abomé, teve um exército com milhares de mulheres. Vendeu muitos prisioneiros ao tráfico atlântico e depois óleo de palma. A França venceu o rei Behanzin em 1894. Os relevos de barro dos palácios contam a história da dinastia, e o vodum segue vivo.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Dahomey",
+     "url": "https://en.wikipedia.org/wiki/Dahomey"
+    },
+    {
+     "titulo": "Wikipedia: Mulheres guerreiras do Daomé",
+     "url": "https://en.wikipedia.org/wiki/Dahomey_Amazons"
+    }
+   ]
+  },
+  "holanda": {
+   "texto": "Os Países Baixos usavam a renda de Java para fazer canais, trens e portos. Protestantes, católicos e socialistas tinham escolas, jornais e clubes separados. A escravidão nas colônias do Caribe acabou em 1863. Vincent van Gogh pintou ali os camponeses de seus primeiros quadros.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Pillarisation",
+     "url": "https://en.wikipedia.org/wiki/Pillarisation"
+    },
+    {
+     "titulo": "Wikipedia: History of the Netherlands",
+     "url": "https://en.wikipedia.org/wiki/History_of_the_Netherlands"
+    }
+   ]
+  },
+  "belgica": {
+   "texto": "Independente desde 1830, a Bélgica foi o primeiro país da Europa continental a se industrializar, com carvão e aço. Falantes de francês dominavam a política, e os de holandês pediam direitos. O rei Leopoldo II enriqueceu com o Congo, então sua propriedade pessoal.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: History of Belgium",
+     "url": "https://en.wikipedia.org/wiki/History_of_Belgium"
+    }
+   ]
+  },
+  "serra-leoa": {
+   "texto": "Freetown foi fundada para africanos libertados da escravidão, que formaram o povo krio. Em 1896 os britânicos tomaram o interior. Um imposto sobre as casas provocou a guerra de 1898, liderada em parte por Bai Bureh. Temnes e mendes eram os maiores grupos.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Hut Tax War of 1898",
+     "url": "https://en.wikipedia.org/wiki/Hut_Tax_War_of_1898"
+    },
+    {
+     "titulo": "Wikipedia: Sierra Leone Creole people",
+     "url": "https://en.wikipedia.org/wiki/Sierra_Leone_Creole_people"
+    }
+   ]
+  },
+  "ngwato": {
+   "texto": "Khama III, rei dos ngwatos, um povo tsuana, era cristão e proibiu bebidas alcoólicas. Em 1895 viajou a Londres com outros dois reis para impedir que a terra fosse entregue a Cecil Rhodes. A área virou o protetorado de Bechuanalândia, hoje Botsuana.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Khama III",
+     "url": "https://en.wikipedia.org/wiki/Khama_III"
+    }
+   ]
+  },
+  "basutolandia": {
+   "texto": "Moshoeshoe reuniu refugiados das guerras em torno da montanha de Thaba Bosiu e criou o reino dos sotos. Para se defender dos bôeres, pediu proteção britânica em 1868. Cobertores de lã, cavalos pequenos e o chapéu de palha viraram marcas do povo.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Moshoeshoe I",
+     "url": "https://en.wikipedia.org/wiki/Moshoeshoe_I"
+    },
+    {
+     "titulo": "Wikipedia: Lesotho",
+     "url": "https://en.wikipedia.org/wiki/Lesotho"
+    }
+   ]
+  },
+  "suazi": {
+   "texto": "O reino suazi, sob Mswati II, foi um dos mais fortes da região em meados do século. Depois, chefes cederam a brancos quase toda a terra em concessões. O Transvaal o controlava em 1900. O Incwala, festa dos primeiros frutos, renova o poder do rei.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Eswatini",
+     "url": "https://en.wikipedia.org/wiki/Eswatini"
+    },
+    {
+     "titulo": "Wikipedia: Incwala",
+     "url": "https://en.wikipedia.org/wiki/Incwala"
+    }
+   ]
+  },
+  "zululandia": {
+   "texto": "Shaka criou o reino zulu por volta de 1816 a 1828. Em janeiro de 1879, sob Cetshwayo, os zulus venceram os britânicos em Isandlwana, mas perderam a guerra no mesmo ano. O território foi anexado em 1887 e entregue a Natal em 1897.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Anglo-Zulu War",
+     "url": "https://en.wikipedia.org/wiki/Anglo-Zulu_War"
+    },
+    {
+     "titulo": "Wikipedia: Zulu Kingdom",
+     "url": "https://en.wikipedia.org/wiki/Zulu_Kingdom"
+    }
+   ]
+  },
+  "gabao": {
+   "texto": "A França se instalou no Gabão em 1839 e fundou Libreville em 1849 com africanos tirados de um navio negreiro. Comerciantes de marfim, borracha e madeira entravam pelos rios. Os fangs, vindos do interior, eram conhecidos por estátuas que guardavam ossos dos antepassados.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: History of Gabon",
+     "url": "https://en.wikipedia.org/wiki/History_of_Gabon"
+    },
+    {
+     "titulo": "Wikipedia: Fang people",
+     "url": "https://en.wikipedia.org/wiki/Fang_people"
+    }
+   ]
+  },
+  "ruanda": {
+   "texto": "O reino de Ruanda tinha um rei, o mwami, e uma corte com poetas e tambores sagrados. Hutus, tutsis e twas falavam a mesma língua; as diferenças de posição, ligadas a gado e terra, foram endurecendo. A Alemanha passou a controlar o reino por volta de 1897 a 1899.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Kingdom of Rwanda",
+     "url": "https://en.wikipedia.org/wiki/Kingdom_of_Rwanda"
+    }
+   ]
+  },
+  "burundi": {
+   "texto": "O Burundi era um reino antigo, com um mwami e príncipes da família real que governavam regiões. Tambores reais marcavam as festas da colheita. A Alemanha impôs seu domínio por volta de 1903, depois de anos de resistência do rei Mwezi Gisabo.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Kingdom of Burundi",
+     "url": "https://en.wikipedia.org/wiki/Kingdom_of_Burundi"
+    },
+    {
+     "titulo": "Wikipedia: Mwezi IV of Burundi",
+     "url": "https://en.wikipedia.org/wiki/Mwezi_IV_of_Burundi"
+    }
+   ]
+  },
+  "fiji": {
+   "texto": "Fiji foi cedido ao Reino Unido em 1874. No ano seguinte, uma epidemia de sarampo matou cerca de um quarto ou mais dos fijianos. A partir de 1879 chegaram indianos por contrato para plantar cana. A yaqona, bebida ritual, e os tecidos de casca, masi, seguiram centrais.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Colony of Fiji",
+     "url": "https://en.wikipedia.org/wiki/Colony_of_Fiji"
+    },
+    {
+     "titulo": "Wikipedia: Girmityas",
+     "url": "https://en.wikipedia.org/wiki/Girmityas"
+    }
+   ]
+  },
+  "balutchistao": {
+   "texto": "No litoral e nas montanhas da região baluche, pastores e pescadores viviam sob chefes tribais. O canato de Kalat aceitou a supremacia britânica em 1876. Tapetes, bordados e poemas cantados eram parte da vida.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Khanate of Kalat",
+     "url": "https://en.wikipedia.org/wiki/Khanate_of_Kalat"
+    }
+   ]
+  },
+  "costa-marfim": {
+   "texto": "A França declarou ali uma colônia em 1893, mas muitos povos da floresta resistiram até a década de 1910. Baulês, acãs como os axantes, trabalhavam ouro e madeira; os krus eram marinheiros procurados. Óleo de palma e marfim saíam pelos portos.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Ivory Coast",
+     "url": "https://en.wikipedia.org/wiki/Ivory_Coast"
+    },
+    {
+     "titulo": "Wikipedia: Baoulé people",
+     "url": "https://en.wikipedia.org/wiki/Baoulé_people"
+    }
+   ]
+  },
+  "guine-espanhola": {
+   "texto": "A Espanha controlava a ilha de Fernando Pó e um trecho do litoral. Na ilha viviam os bubis e os fernandinos, descendentes de africanos libertados. O cacau atraía trabalhadores de outras regiões, muitas vezes em condições muito duras.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Spanish Guinea",
+     "url": "https://en.wikipedia.org/wiki/Spanish_Guinea"
+    },
+    {
+     "titulo": "Wikipedia: Fernandino people",
+     "url": "https://en.wikipedia.org/wiki/Fernandino_people"
+    }
+   ]
+  },
+  "delta-niger": {
+   "texto": "No delta do Níger e no rio Cross, cidades como Opobo e Calabar vendiam óleo de palma por meio de casas de comércio familiares. A confederação Aro, com seu oráculo, ligava os igbos do interior. Jaja de Opobo foi deportado em 1887; os Aro foram vencidos em 1902.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Jaja of Opobo",
+     "url": "https://en.wikipedia.org/wiki/Jaja_of_Opobo"
+    },
+    {
+     "titulo": "Wikipedia: Aro Confederacy",
+     "url": "https://en.wikipedia.org/wiki/Aro_Confederacy"
+    }
+   ]
+  },
+  "havai": {
+   "texto": "O Havaí foi um reino reconhecido, com constituição, escolas e jornais em havaiano. Em 1893, fazendeiros com apoio de fuzileiros americanos derrubaram a rainha Liliʻuokalani, e em 1898 os Estados Unidos anexaram as ilhas. O palácio ʻIolani, de 1882, continua de pé.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Overthrow of the Hawaiian Kingdom",
+     "url": "https://en.wikipedia.org/wiki/Overthrow_of_the_Hawaiian_Kingdom"
+    },
+    {
+     "titulo": "Wikipedia: Iolani Palace",
+     "url": "https://en.wikipedia.org/wiki/ʻIolani_Palace"
+    }
+   ]
+  },
+  "guine-portuguesa": {
+   "texto": "Portugal tinha poucos portos, como Bissau e Cacheu, e só dominaria o interior no século seguinte. Balantas, fulas, mandingas e bijagós viviam de arroz, amendoim e gado. Nas ilhas Bijagós, mulheres tinham papel forte na religião e na aldeia.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Portuguese Guinea",
+     "url": "https://en.wikipedia.org/wiki/Portuguese_Guinea"
+    },
+    {
+     "titulo": "Wikipedia: Bissagos Islands",
+     "url": "https://en.wikipedia.org/wiki/Bissagos_Islands"
+    }
+   ]
+  },
+  "benim": {
+   "texto": "O reino do Benim perdeu a independência em fevereiro de 1897, quando tropas britânicas invadiram e saquearam a capital e exilaram o obá Ovonramwen. Milhares de placas e esculturas de latão e marfim foram parar em museus da Europa. Parte delas começou a ser devolvida só no século XXI.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Benin Expedition of 1897",
+     "url": "https://en.wikipedia.org/wiki/Benin_Expedition_of_1897"
+    },
+    {
+     "titulo": "Wikipedia: Benin Bronzes",
+     "url": "https://en.wikipedia.org/wiki/Benin_Bronzes"
+    }
+   ]
+  },
+  "kong": {
+   "texto": "Kong, no norte da atual Costa do Marfim, era uma cidade de comerciantes e estudiosos muçulmanos diúlas, com muitas mesquitas de barro e tecelões. Foi destruída pelas tropas de Samori na década de 1890, pouco antes de a França tomar a região.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Kong Empire",
+     "url": "https://en.wikipedia.org/wiki/Kong_Empire"
+    }
+   ]
+  },
+  "gambia": {
+   "texto": "A Gâmbia era uma faixa estreita ao longo do rio, sob controle britânico. Bathurst, hoje Banjul, foi fundada em 1816 para combater o tráfico de escravizados. Mandingas, wolofs e fulas plantavam amendoim, e griôs contavam as histórias das famílias ao som da kora.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Gambia Colony and Protectorate",
+     "url": "https://en.wikipedia.org/wiki/Gambia_Colony_and_Protectorate"
+    },
+    {
+     "titulo": "Wikipedia: Kora (instrument)",
+     "url": "https://en.wikipedia.org/wiki/Kora_(instrument)"
+    }
+   ]
+  },
+  "brunei": {
+   "texto": "O sultanato de Brunei, antes dono de grande parte do norte de Bornéu, perdeu quase todo o território e virou protetorado britânico em 1888. A maioria morava em Kampong Ayer, um bairro de casas sobre a água.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Brunei",
+     "url": "https://en.wikipedia.org/wiki/Brunei"
+    },
+    {
+     "titulo": "Wikipedia: Kampong Ayer",
+     "url": "https://en.wikipedia.org/wiki/Kampong_Ayer"
+    }
+   ]
+  },
+  "lagos": {
+   "texto": "Os britânicos atacaram Lagos em 1851 e a anexaram em 1861. Iorubás, comerciantes de várias origens e ex-escravizados vindos do Brasil e de Cuba construíram a cidade. Os retornados levaram sobrados, igrejas e receitas de jeito brasileiro.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Lagos Colony",
+     "url": "https://en.wikipedia.org/wiki/Lagos_Colony"
+    },
+    {
+     "titulo": "Wikipedia: Afro-brasileiros retornados",
+     "url": "https://en.wikipedia.org/wiki/Aguda_people"
+    }
+   ]
+  },
+  "cotonu": {
+   "texto": "Cotonu nasceu como mercado e porto na lagoa. O Daomé a cedeu à França por tratados entre 1868 e 1878, e ela virou base da conquista do reino. Pescadores vizinhos moravam em casas sobre estacas, como em Ganvié.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Cotonou",
+     "url": "https://en.wikipedia.org/wiki/Cotonou"
+    },
+    {
+     "titulo": "Wikipedia: Ganvie",
+     "url": "https://en.wikipedia.org/wiki/Ganvie"
+    }
+   ]
+  },
+  "samoa": {
+   "texto": "Alemanha, Estados Unidos e Reino Unido disputaram Samoa e alimentaram guerras entre famílias de chefes. Em 1899 as ilhas foram divididas: o oeste ficou com a Alemanha, o leste com os Estados Unidos. A família extensa, a tatuagem e a esteira fina seguiram no centro da cultura.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Tripartite Convention",
+     "url": "https://en.wikipedia.org/wiki/Tripartite_Convention"
+    },
+    {
+     "titulo": "Wikipedia: Culture of Samoa",
+     "url": "https://en.wikipedia.org/wiki/Culture_of_Samoa"
+    }
+   ]
+  },
+  "luxemburgo": {
+   "texto": "Luxemburgo teve a independência e a neutralidade garantidas em 1867. O minério de ferro transformou um país de agricultores, e muitos italianos vieram trabalhar no sul. A língua do povo era o luxemburguês; o Estado usava francês e alemão.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: History of Luxembourg",
+     "url": "https://en.wikipedia.org/wiki/History_of_Luxembourg"
+    }
+   ]
+  },
+  "antilhas-francesas": {
+   "texto": "Em Guadalupe e ilhas próximas, a França restaurou a escravidão em 1802, depois de vencer a revolta de Louis Delgrès, e só a aboliu em 1848. Vieram então trabalhadores da Índia. Açúcar, rum, música gwoka e língua crioula marcaram a vida.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Guadeloupe",
+     "url": "https://en.wikipedia.org/wiki/Guadeloupe"
+    },
+    {
+     "titulo": "Wikipedia: Louis Delgrès",
+     "url": "https://en.wikipedia.org/wiki/Louis_Delgrès"
+    }
+   ]
+  },
+  "sao-bartolomeu": {
+   "texto": "São Bartolomeu pertenceu à Suécia de 1784 a 1878, quando voltou à França. O porto de Gustavia era livre de impostos. A escravidão acabou em 1847, e as famílias viviam de pesca, sal e chapéus de palha.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Swedish colony of Saint Barthélemy",
+     "url": "https://en.wikipedia.org/wiki/Swedish_colony_of_Saint_Barthélemy"
+    }
+   ]
+  },
+  "sao-martinho": {
+   "texto": "A ilha é dividida entre França e Países Baixos desde 1648. As salinas eram a principal riqueza. A escravidão acabou no lado francês em 1848 e no holandês em 1863, o que levou muitas pessoas a fugir de um lado ao outro.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Saint Martin (island)",
+     "url": "https://en.wikipedia.org/wiki/Saint_Martin_(island)"
+    }
+   ]
+  },
+  "hong-kong": {
+   "texto": "A ilha de Hong Kong foi cedida ao Reino Unido em 1842, depois da primeira Guerra do Ópio. Em 1898, os Novos Territórios foram arrendados por 99 anos. Chineses eram quase toda a população, com carregadores, comerciantes, pescadores e teatro cantonês.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: British Hong Kong",
+     "url": "https://en.wikipedia.org/wiki/British_Hong_Kong"
+    }
+   ]
+  },
+  "antilhas-holandesas": {
+   "texto": "Curaçao, Aruba e Bonaire tinham sido centro do tráfico de escravizados. Em 1795 houve em Curaçao a revolta de Tula; a abolição só veio em 1863. O povo falava papiamento, e o sal, o comércio e chapéus de palha sustentavam as ilhas.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Curaçao",
+     "url": "https://en.wikipedia.org/wiki/Curaçao"
+    },
+    {
+     "titulo": "Wikipedia: Curaçao Slave Revolt of 1795",
+     "url": "https://en.wikipedia.org/wiki/Curaçao_Slave_Revolt_of_1795"
+    }
+   ]
+  },
+  "tonga": {
+   "texto": "O rei George Tupou I uniu Tonga, adotou o cristianismo e fez uma constituição em 1875. Em 1900 o país aceitou proteção britânica, mas manteve o próprio rei. Tecidos de casca, danças e a cerimônia da kava seguiam nas grandes festas.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: George Tupou I",
+     "url": "https://en.wikipedia.org/wiki/George_Tupou_I"
+    },
+    {
+     "titulo": "Wikipedia: Tonga",
+     "url": "https://en.wikipedia.org/wiki/Tonga"
+    }
+   ]
+  },
+  "caribe-britanico": {
+   "texto": "Nas pequenas ilhas britânicas do Caribe, a escravidão acabou em 1834, quase sempre seguida de anos de trabalho obrigatório. Com a queda do açúcar, muita gente emigrou. Igrejas, sociedades de ajuda, tambores e carnavais mantiveram as comunidades unidas.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Slavery Abolition Act 1833",
+     "url": "https://en.wikipedia.org/wiki/Slavery_Abolition_Act_1833"
+    },
+    {
+     "titulo": "Wikipedia: British Leeward Islands",
+     "url": "https://en.wikipedia.org/wiki/British_Leeward_Islands"
+    }
+   ]
+  },
+  "dominica": {
+   "texto": "Dominica, montanhosa, foi disputada por França e Reino Unido. Na década de 1830, homens negros chegaram a ser maioria na assembleia local, algo raro na época. Os kalinagos, povo indígena da ilha, conservaram um território próprio, demarcado em 1903.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Dominica",
+     "url": "https://en.wikipedia.org/wiki/Dominica"
+    },
+    {
+     "titulo": "Wikipedia: Kalinago",
+     "url": "https://en.wikipedia.org/wiki/Kalinago"
+    }
+   ]
+  },
+  "ilhas-virgens": {
+   "texto": "Eram as Índias Ocidentais Dinamarquesas. Em 3 de julho de 1848, pessoas escravizadas de Saint Croix se levantaram e obrigaram o governador a declarar a abolição. Trinta anos depois, trabalhadores se rebelaram de novo contra contratos injustos. As ilhas passaram aos Estados Unidos em 1917.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Danish West Indies",
+     "url": "https://en.wikipedia.org/wiki/Danish_West_Indies"
+    }
+   ]
+  },
+  "malta": {
+   "texto": "Malta era base naval britânica desde o começo do século. O porto vivia dos navios, sobretudo depois do canal de Suez. A população falava maltês, língua de origem árabe, era católica e festejava os padroeiros com bandas e fogos.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Crown Colony of Malta",
+     "url": "https://en.wikipedia.org/wiki/Crown_Colony_of_Malta"
+    }
+   ]
+  },
+  "niue": {
+   "texto": "Niue, ilha de coral no Pacífico, resistiu aos primeiros visitantes europeus e aceitou missionários samoanos em meados do século. Em 1900 virou protetorado britânico e logo passou à Nova Zelândia. Taro, pesca e tecidos de casca pintados marcavam a vida.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Niue",
+     "url": "https://en.wikipedia.org/wiki/Niue"
+    }
+   ]
+  },
+  "rapanui": {
+   "texto": "Em 1862 e 1863, navios vindos do Peru levaram à força cerca de 1.500 habitantes da Ilha de Páscoa. Doenças completaram a tragédia: em 1877 restavam 111 rapanuis. O Chile anexou a ilha em 1888 e a alugou para criação de ovelhas. A língua e a memória sobreviveram.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Easter Island",
+     "url": "https://en.wikipedia.org/wiki/Easter_Island"
+    }
+   ]
+  },
+  "wallis": {
+   "texto": "As ilhas de Wallis e Futuna tinham reis próprios e se tornaram católicas com missionários franceses. Na década de 1880 viraram protetorado da França. Taro, porcos, pesca e a cerimônia da kava organizavam a vida.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Wallis and Futuna",
+     "url": "https://en.wikipedia.org/wiki/Wallis_and_Futuna"
+    }
+   ]
+  },
+  "griqualand": {
+   "texto": "A região recebeu os griquas, povo de origem khoikhoi, africana e europeia. A descoberta de diamantes, em 1867, atraiu multidões, e os britânicos anexaram a área em 1871. O enorme buraco de Kimberley foi cavado à mão, em grande parte por mineiros africanos.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Griqualand West",
+     "url": "https://en.wikipedia.org/wiki/Griqualand_West"
+    },
+    {
+     "titulo": "Wikipedia: Big Hole",
+     "url": "https://en.wikipedia.org/wiki/Big_Hole"
+    }
+   ]
+  }
+ }
+}
