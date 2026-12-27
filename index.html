@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Atlas do mundo</title>
+<meta name="claude:search" content="Atlas histórico interativo do mundo inteiro, com 23 mapas, de 300 a.C. ao século XX. A pessoa escolhe o século na régua do tempo, toca num território e lê uma ficha sobre os povos, os costumes, o governo e o que a arqueologia encontrou, com selos que separam achado arqueológico de texto da época. Visual de prancha de atlas do século XVIII, gravada e colorida à mão. Também: mapa-múndi histórico, linha do tempo de civilizações.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..700;1,400..700&family=IM+Fell+DW+Pica:ital@0;1&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header class="topo">
+  <h1>Atlas do mundo</h1>
+  <div class="busca" role="search">
+    <label class="oculto" for="busca">Buscar povo ou território</label>
+    <input id="busca" type="search" placeholder="Buscar povo ou território" autocomplete="off" spellcheck="false"
+      role="combobox" aria-expanded="false" aria-controls="achados" aria-autocomplete="list">
+    <div id="achados" class="achados" role="listbox" aria-label="Resultados" hidden></div>
+  </div>
+  <button id="abrir-sobre" type="button" class="simples" aria-expanded="false" aria-controls="ficha">Sobre</button>
+</header>
+
+<main class="prancha" id="prancha">
+  <canvas id="mapa" tabindex="0" role="img"
+    aria-label="Mapa do mundo. Use a busca para abrir os territórios pelo teclado; setas mudam de século; mais e menos aproximam e afastam."></canvas>
+  <p id="dica" class="dica" hidden></p>
+
+  <section class="cartela" id="cartela" aria-live="polite">
+    <h2 id="seculo">Século II</h2>
+    <p id="ano" class="ano">mapa de 200</p>
+    <p id="resumo" class="resumo"></p>
+    <button id="mais-resumo" type="button" class="simples" aria-expanded="false" hidden>Ler mais</button>
+  </section>
+
+  <div class="lentes" role="group" aria-label="Aproximação do mapa">
+    <button id="aproximar" type="button" aria-label="Aproximar"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14M3 10h14"/></svg></button>
+    <button id="afastar" type="button" aria-label="Afastar"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14"/></svg></button>
+    <button id="tudo" type="button" aria-label="Ver o mundo todo" title="Ver o mundo todo"><svg viewBox="0 0 20 20" aria-hidden="true"><ellipse cx="10" cy="10" rx="8.5" ry="6"/><path d="M1.5 10h17M10 4v12M10 4c-5 3-5 9 0 12M10 4c5 3 5 9 0 12"/></svg></button>
+  </div>
+
+  <div id="estado" class="estado" role="status">
+    <p id="estado-texto">Abrindo o mapa…</p>
+    <button id="tentar" type="button" hidden>Tentar de novo</button>
+  </div>
+
+  <aside id="ficha" class="ficha" role="dialog" aria-labelledby="ficha-titulo" hidden>
+    <button id="puxador" class="puxador" type="button" aria-label="Aumentar a ficha"></button>
+    <button id="fechar" class="fechar" type="button" aria-label="Fechar ficha"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16"/></svg></button>
+    <div id="ficha-corpo" class="ficha-corpo"></div>
+  </aside>
+</main>
+
+<nav class="regua" aria-label="Séculos">
+  <button id="anterior" type="button" class="passo" aria-label="Século anterior"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M13 3l-7 7 7 7"/></svg></button>
+  <ol id="seculos" class="seculos"></ol>
+  <button id="proximo" type="button" class="passo" aria-label="Próximo século"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 3l7 7-7 7"/></svg></button>
+</nav>
+
+<template id="sobre">
+  <h2 id="ficha-titulo" tabindex="-1">Sobre este atlas</h2>
+  <p>São 23 mapas do mundo inteiro, um a cada cem anos, de 300 a.C. ao século XX. Escolha o século na régua, toque num território e leia quem vivia ali e como vivia.</p>
+  <h3>De onde vem cada informação</h3>
+  <p>A arqueologia vem primeiro. Textos da época também entram, mas sempre marcados:</p>
+  <ul class="itens">
+    <li><span class="selo arq">Arqueologia</span> há achado material: sítio, inscrição, moeda, objeto, DNA ou datação.</li>
+    <li><span class="selo txt">Texto da época</span> só conhecemos por fonte escrita: crônica, documento, censo, relato.</li>
+    <li><span class="selo ambos">Os dois</span> achado e texto contam a mesma coisa.</li>
+  </ul>
+  <p>Os textos foram pesquisados e redigidos com inteligência artificial, sem revisão de um historiador. Antes de usar em aula ou trabalho, confira as fontes no fim de cada ficha.</p>
+  <h3>Como ler o mapa</h3>
+  <ul class="itens">
+    <li><b>Nome em letra reta e cor mais cheia:</b> tem ficha completa.</li>
+    <li><i>Nome em itálico e cor mais leve:</i> tem uma nota curta.</li>
+    <li><b>Área riscada:</b> o mapa-base não registra ali um Estado ou povo com nome. Isso não quer dizer que estivesse vazia.</li>
+    <li><b>Círculo com ponto:</b> cidade ou cultura importante que o mapa-base deixou de fora.</li>
+  </ul>
+  <h3>As fronteiras são aproximadas</h3>
+  <p>A arqueologia confirma cidades, moedas e objetos, mas quase nunca uma linha de fronteira. Os limites vêm em grande parte de textos e da estimativa de historiadores, e muitos povos não tinham fronteira fixa. Cada ficha completa diz quão certo é o contorno.</p>
+  <h3>Crédito dos mapas</h3>
+  <p>Contornos de <a href="https://github.com/aourednik/historical-basemaps" target="_blank" rel="noopener">historical-basemaps</a>, de André Ourednik, licença GPL-3.0. Aqui eles foram simplificados e os nomes foram traduzidos para o português. A base é um trabalho em andamento e tem erros; quando percebemos um nome fora de época, a ficha avisa.</p>
+</template>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
