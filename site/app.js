@@ -5,7 +5,7 @@
   /* ───────── séculos ───────── */
 
   const ROMANOS = "I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII XIX XX".split(" ");
-  const SECULOS = [-300, -200, -100, ...ROMANOS.map((_, i) => (i + 1) * 100)].map((ano) => {
+  const SECULOS = [...Array.from({ length: 20 }, (_, i) => -2000 + i * 100), ...ROMANOS.map((_, i) => (i + 1) * 100)].map((ano) => {
     const n = Math.abs(ano) / 100;
     const ac = ano < 0;
     return {
@@ -1160,6 +1160,8 @@
     estado("");
     apontado = escolhido = null;
     $("resumo").textContent = mundo.conteudo?.resumo || "";
+    $("aviso-mapa").textContent = mundo.conteudo?.aviso || "";
+    $("aviso-mapa").hidden = !mundo.conteudo?.aviso;
     $("mais-resumo").hidden = !mundo.conteudo?.resumo;
     regravar();
     if (antes && !manter) {
@@ -1176,6 +1178,12 @@
   }
 
   function ligarControles() {
+    // com muitos séculos, a roda do mouse precisa rolar a régua de lado
+    $("seculos").addEventListener("wheel", (e) => {
+      if (Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return;
+      e.preventDefault();
+      $("seculos").scrollLeft += e.deltaMode ? e.deltaY * 30 : e.deltaY;
+    }, { passive: false });
     $("anterior").onclick = () => mostrar(atual - 1);
     $("proximo").onclick = () => mostrar(atual + 1);
     $("aproximar").onclick = () => (calmo.matches ? selecao : selecao.transition().duration(250)).call(zoom.scaleBy, 1.7);

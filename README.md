@@ -1,6 +1,6 @@
 # Atlas do mundo
 
-Mapa interativo do mundo em 23 momentos, de 300 a.C. ao século XX, com informações sobre povos e costumes.
+Mapa interativo do mundo em 40 momentos, de 2000 a.C. ao século XX, com informações sobre povos e costumes.
 
 **No ar:** https://marciomassaepsi-spec.github.io/atlas-historia/
 

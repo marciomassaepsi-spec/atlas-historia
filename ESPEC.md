@@ -31,3 +31,10 @@ Nada de lenda como fato, nem de achado inventado. Na dúvida, omita ou diga que 
 - `pt` traduz de verdade ("Seleucid Kingdom" → "Reino Selêucida").
 - Texto puro, sem HTML/markdown, sem travessão longo.
 - Validação: `python3 ferramentas/validar.py <id>`
+
+## Ampliação: 2000 a.C. a 400 a.C. (ids -2000 a -400)
+- A base tem mapa para -2000, -1500, -1000, -700, -500, -400 (já em dados/bruto). Os outros 11 (-1900 -1800 -1700 -1600 -1400 -1300 -1200 -1100 -900 -800 -600) são derivados: escreva dados/ajustes/<id>.json (formato no topo de ferramentas/derivar.mjs), rode `node ferramentas/derivar.mjs <id>` e depois `python3 ferramentas/listar.py`.
+- Parta da data-base mais próxima. Ajuste só o que a pesquisa sustenta (Estado que ainda não existia ou já tinha caído, expansão bem documentada). Desenhos simples, de 6 a 20 vértices, prudentes. Nas datas com mapa também é permitido um ajuste (base = a própria data não é permitida: não sobrescreva o bruto original).
+- O site mostra sozinho um aviso de contorno adaptado. Não repita isso no texto.
+- Grécia reforçada: em cada século inclua fichas e pontos sobre o mundo egeu daquela época (palácios minoicos, Micenas, colapso do fim do Bronze, Idade do Ferro, pólis, colônias, Atenas, Esparta etc.), com pelo menos 1 ficha egeia/grega por século e pontos para sítios (Cnossos, Micenas, Lefkandi...). Máximo de 8 pontos.
+- Fichas: 10 a 14 por século. NAMEs podem ser criados em português ou inglês nos desenhos; `pt` sempre em português.

@@ -1,0 +1,242 @@
+{
+ "base": "-2000",
+ "motivo": "Fim de Ur, cidades rivais na Mesopotâmia, comércio de Assur em Kanesh, fronteira egípcia em Semna e fim da fase urbana do Indo.",
+ "renomear": {
+  "Bantu": "West African farmers and herders",
+  "Thai": "Neolithic China",
+  "Koreans": "Shandong, Liaoning and Korea",
+  "Ainu": "Jōmon",
+  "Semites": "Arabian pastoral nomads",
+  "Afanasevo": "Okunev",
+  "Catacomb culture": "Srubnaya",
+  "Indus valley civilization": "Late Harappan",
+  "Tibeto-Burmanese": "Tibetan plateau peoples",
+  "Austro-Asiatic rice cultures": "Chalcolithic and Neolithic India",
+  "Dakapeng culture": "Neolithic Taiwan",
+  "Hunters-gatherers": "Bonnanaro culture",
+  "Ur": "Isin, Larsa and Babylon",
+  "Hittites": "Hattians and Kanesh",
+  "city-states": "Syrian kingdoms"
+ },
+ "remover": [],
+ "desenhar": [
+  {
+   "NAME": "Southeast Asian rice farmers",
+   "aneis": [
+    [
+     [
+      92,
+      27.5
+     ],
+     [
+      96.3,
+      25.2
+     ],
+     [
+      96.5,
+      23.5
+     ],
+     [
+      103,
+      24.6
+     ],
+     [
+      106.6,
+      20.4
+     ],
+     [
+      110.5,
+      12
+     ],
+     [
+      104.8,
+      5
+     ],
+     [
+      104.8,
+      1
+     ],
+     [
+      98,
+      4
+     ],
+     [
+      95,
+      15
+     ],
+     [
+      92,
+      20.5
+     ]
+    ]
+   ]
+  },
+  {
+   "NAME": "Únětice",
+   "aneis": [
+    [
+     [
+      9.8,
+      51
+     ],
+     [
+      11,
+      52.5
+     ],
+     [
+      14,
+      52.6
+     ],
+     [
+      17.5,
+      51.6
+     ],
+     [
+      18,
+      49.2
+     ],
+     [
+      16.5,
+      48.2
+     ],
+     [
+      14,
+      48.7
+     ],
+     [
+      12,
+      50.2
+     ]
+    ]
+   ]
+  },
+  {
+   "NAME": "El Argar",
+   "aneis": [
+    [
+     [
+      -4,
+      36.4
+     ],
+     [
+      -3.8,
+      38
+     ],
+     [
+      -2,
+      38.6
+     ],
+     [
+      -0.3,
+      38.4
+     ],
+     [
+      -0.4,
+      37.4
+     ],
+     [
+      -2,
+      36.4
+     ]
+    ]
+   ]
+  },
+  {
+   "NAME": "Middle Helladic Greece",
+   "aneis": [
+    [
+     [
+      20.3,
+      39.5
+     ],
+     [
+      22,
+      40.1
+     ],
+     [
+      23.4,
+      40
+     ],
+     [
+      24.3,
+      38.6
+     ],
+     [
+      24.1,
+      37.5
+     ],
+     [
+      23.3,
+      36.2
+     ],
+     [
+      21.2,
+      36.5
+     ],
+     [
+      20.2,
+      38.3
+     ]
+    ]
+   ]
+  },
+  {
+   "NAME": "Kerma",
+   "aneis": [
+    [
+     [
+      30,
+      21.5
+     ],
+     [
+      31.9,
+      21.6
+     ],
+     [
+      34,
+      19.6
+     ],
+     [
+      34.4,
+      17.6
+     ],
+     [
+      31.5,
+      17.2
+     ],
+     [
+      29.8,
+      18.5
+     ]
+    ]
+   ]
+  },
+  {
+   "NAME": "Assur",
+   "aneis": [
+    [
+     [
+      42.5,
+      35.1
+     ],
+     [
+      43.5,
+      34.9
+     ],
+     [
+      44,
+      36
+     ],
+     [
+      43.2,
+      36.7
+     ],
+     [
+      42.4,
+      36.2
+     ]
+    ]
+   ]
+  }
+ ]
+}

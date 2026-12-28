@@ -1,0 +1,215 @@
+{
+ "base": "-700",
+ "motivo": "Volta ao tempo dos pequenos reinos: a Assíria ainda não tinha tomado a Síria, a Babilônia nem Israel, e as culturas Hallstatt e La Tène não cabem nesta data.",
+ "renomear": {
+  "Hittites": "Neo-Hittite kingdoms",
+  "Kingdom of David and Solomon": "Aramaean and Phoenician kingdoms",
+  "Arameans": "Aramaean and Arab tribes",
+  "state societies and Aramaean kingdoms": "Mannaeans and Zagros peoples",
+  "La Tène culture": "Urnfield cultures",
+  "Zhoa": "Western Zhou",
+  "El Paraiso": "Central coast of Peru",
+  "Karasuk culture": "Late Bronze Age steppe cultures"
+ },
+ "desenhar": [
+  {
+   "NAME": "Negev and Sinai peoples",
+   "aneis": [
+    [
+     [
+      32.4,
+      31.05
+     ],
+     [
+      34.2,
+      31.05
+     ],
+     [
+      34.6,
+      31.2
+     ],
+     [
+      34.9,
+      30.9
+     ],
+     [
+      35.4,
+      31.0
+     ],
+     [
+      35.8,
+      30.6
+     ],
+     [
+      35.2,
+      29.3
+     ],
+     [
+      34.6,
+      27.6
+     ],
+     [
+      33.6,
+      27.6
+     ],
+     [
+      32.4,
+      29.8
+     ]
+    ]
+   ]
+  },
+  {
+   "NAME": "Assyria",
+   "aneis": [
+    [
+     [
+      38.2,
+      37.1
+     ],
+     [
+      40,
+      37.4
+     ],
+     [
+      42.5,
+      37.5
+     ],
+     [
+      44.4,
+      37.1
+     ],
+     [
+      45.5,
+      35.9
+     ],
+     [
+      44.8,
+      34.6
+     ],
+     [
+      43.4,
+      34.1
+     ],
+     [
+      41.2,
+      34.4
+     ],
+     [
+      39.8,
+      35.3
+     ],
+     [
+      38.3,
+      36.2
+     ]
+    ]
+   ]
+  },
+  {
+   "NAME": "Kingdom of Israel",
+   "aneis": [
+    [
+     [
+      34.7,
+      32.0
+     ],
+     [
+      34.9,
+      32.9
+     ],
+     [
+      35.1,
+      33.1
+     ],
+     [
+      35.7,
+      33.2
+     ],
+     [
+      35.9,
+      32.6
+     ],
+     [
+      35.7,
+      31.75
+     ],
+     [
+      35.2,
+      31.8
+     ]
+    ]
+   ]
+  },
+  {
+   "NAME": "Kingdom of Judah",
+   "aneis": [
+    [
+     [
+      34.6,
+      31.6
+     ],
+     [
+      34.9,
+      31.9
+     ],
+     [
+      35.2,
+      31.85
+     ],
+     [
+      35.5,
+      31.75
+     ],
+     [
+      35.4,
+      31.0
+     ],
+     [
+      34.9,
+      30.9
+     ],
+     [
+      34.6,
+      31.2
+     ]
+    ]
+   ]
+  },
+  {
+   "NAME": "Britain and Ireland",
+   "aneis": [
+    [
+     [
+      -11,
+      49.8
+     ],
+     [
+      -4.5,
+      49.8
+     ],
+     [
+      1.0,
+      50.7
+     ],
+     [
+      1.55,
+      51.1
+     ],
+     [
+      2.2,
+      52.6
+     ],
+     [
+      -0.5,
+      61
+     ],
+     [
+      -11,
+      61
+     ]
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,500 @@
+{
+ "base": "-1500",
+ "motivo": "Hicsos no norte do Egito, Tebas no sul, Kerma na Baixa Núbia, primeiro reino hitita e cultura Erlitou; trocados os povos que só surgiriam séculos depois.",
+ "renomear": {
+  "Karasuk culture": "Andronovo",
+  "Cimerians": "Srubnaya",
+  "Urnfield cultures": "Western and Central European Bronze Age",
+  "Proto-Altaic pastoralists": "Mongolia and Baikal peoples",
+  "Dravidians": "Chalcolithic and Neolithic India",
+  "Vedic Aryans": "Late Harappan",
+  "Tibetans": "Tibetan plateau and Tarim peoples",
+  "Iranian pastoralists": "Iranian plateau and steppe peoples",
+  "Burmese": "Southeast Asian rice farmers",
+  "Austro-Asiatic rice cultures": "Southeast Asian rice farmers",
+  "Sinic": "Neolithic China",
+  "Zhoa": "Neolithic China",
+  "Wu": "Neolithic China",
+  "Arameans": "Syrian kingdoms",
+  "Kingdom of David and Solomon": "Canaan",
+  "state societies and Aramaean kingdoms": "Zagros peoples",
+  "Urartu": "Hurrian Kingdoms",
+  "Phrygians": "Anatolian tribes",
+  "Thrace": "Balkan Bronze Age",
+  "Illyrians": "Balkan Bronze Age",
+  "Celtiberians": "Iberian Bronze Age",
+  "Saba": "South Arabian farmers",
+  "Berbers": "Maghreb farmers and herders",
+  "Olmec": "Early Gulf Coast villages",
+  "Chinchoros": "Chinchorro culture",
+  "Ainu": "Hokkaido and Sakhalin hunters",
+  "Paleo-Koreans": "Chulmun Korea",
+  "Kush": "Kerma",
+  "Saami": "Northern Scandinavian hunters",
+  "Late Jomon culture": "Jōmon",
+  "Khoisan": "Southern and Central African hunter-gatherers",
+  "Assyria": "Upper Mesopotamia",
+  "Egypt": "Theban Egypt",
+  "Hittites": "Anatolian tribes",
+  "Greek city-states": "Middle Helladic Greece",
+  "Chorrera": "Valdivia"
+ },
+ "remover": [
+  "Guanches"
+ ],
+ "desenhar": [
+  {
+   "NAME": "Arabian pastoral nomads",
+   "aneis": [
+    [
+     [
+      32.4,
+      31.3
+     ],
+     [
+      34.2,
+      31.4
+     ],
+     [
+      35,
+      29.6
+     ],
+     [
+      34.6,
+      27.4
+     ],
+     [
+      33.6,
+      27.4
+     ],
+     [
+      32.3,
+      29.7
+     ]
+    ]
+   ]
+  },
+  {
+   "NAME": "Únětice",
+   "aneis": [
+    [
+     [
+      9.8,
+      51
+     ],
+     [
+      11,
+      52.5
+     ],
+     [
+      14,
+      52.6
+     ],
+     [
+      17.5,
+      51.6
+     ],
+     [
+      18,
+      49.2
+     ],
+     [
+      16.5,
+      48.2
+     ],
+     [
+      14,
+      48.7
+     ],
+     [
+      12,
+      50.2
+     ]
+    ]
+   ]
+  },
+  {
+   "NAME": "El Argar",
+   "aneis": [
+    [
+     [
+      -4,
+      36.4
+     ],
+     [
+      -3.8,
+      38
+     ],
+     [
+      -2,
+      38.6
+     ],
+     [
+      -0.3,
+      38.4
+     ],
+     [
+      -0.4,
+      37.4
+     ],
+     [
+      -2,
+      36.4
+     ]
+    ]
+   ]
+  },
+  {
+   "NAME": "Nuragic",
+   "aneis": [
+    [
+     [
+      7.9,
+      38.7
+     ],
+     [
+      9.9,
+      38.7
+     ],
+     [
+      9.9,
+      41.35
+     ],
+     [
+      7.9,
+      41.35
+     ]
+    ]
+   ]
+  },
+  {
+   "NAME": "Anatolian tribes",
+   "aneis": [
+    [
+     [
+      26,
+      40.8
+     ],
+     [
+      28.4,
+      40.8
+     ],
+     [
+      28.6,
+      36.3
+     ],
+     [
+      27.2,
+      36.3
+     ],
+     [
+      26.6,
+      37.4
+     ],
+     [
+      25.8,
+      38.8
+     ]
+    ]
+   ]
+  },
+  {
+   "NAME": "Cycladic",
+   "aneis": [
+    [
+     [
+      24.25,
+      37.3
+     ],
+     [
+      24.2,
+      38.05
+     ],
+     [
+      25.6,
+      37.75
+     ],
+     [
+      26.1,
+      37
+     ],
+     [
+      26.1,
+      36.2
+     ],
+     [
+      24.2,
+      36.2
+     ]
+    ]
+   ]
+  },
+  {
+   "NAME": "Minoan",
+   "aneis": [
+    [
+     [
+      23.2,
+      34.7
+     ],
+     [
+      26.6,
+      34.7
+     ],
+     [
+      26.6,
+      35.9
+     ],
+     [
+      23.2,
+      35.8
+     ]
+    ]
+   ]
+  },
+  {
+   "NAME": "Yamhad",
+   "aneis": [
+    [
+     [
+      35.5,
+      36.9
+     ],
+     [
+      38.2,
+      37
+     ],
+     [
+      39,
+      35.8
+     ],
+     [
+      38,
+      35
+     ],
+     [
+      36.3,
+      35.1
+     ],
+     [
+      35.5,
+      35.9
+     ]
+    ]
+   ]
+  },
+  {
+   "NAME": "Assur",
+   "aneis": [
+    [
+     [
+      42.5,
+      35.1
+     ],
+     [
+      43.5,
+      34.9
+     ],
+     [
+      44,
+      36
+     ],
+     [
+      43.2,
+      36.7
+     ],
+     [
+      42.4,
+      36.2
+     ]
+    ]
+   ]
+  },
+  {
+   "NAME": "Hyksos",
+   "aneis": [
+    [
+     [
+      29.2,
+      31.8
+     ],
+     [
+      33,
+      31.6
+     ],
+     [
+      32.8,
+      29.9
+     ],
+     [
+      31.6,
+      28
+     ],
+     [
+      31.2,
+      27.4
+     ],
+     [
+      30.3,
+      27.5
+     ],
+     [
+      29.8,
+      30
+     ]
+    ]
+   ]
+  },
+  {
+   "NAME": "Kerma",
+   "aneis": [
+    [
+     [
+      30.8,
+      24
+     ],
+     [
+      33.6,
+      24
+     ],
+     [
+      34.3,
+      21.5
+     ],
+     [
+      33,
+      21.5
+     ],
+     [
+      30.6,
+      22
+     ]
+    ]
+   ]
+  },
+  {
+   "NAME": "Sealand",
+   "aneis": [
+    [
+     [
+      45.4,
+      31.7
+     ],
+     [
+      47.5,
+      31.6
+     ],
+     [
+      48.6,
+      30.6
+     ],
+     [
+      48.2,
+      29.9
+     ],
+     [
+      46,
+      30.6
+     ]
+    ]
+   ]
+  },
+  {
+   "NAME": "Hittites",
+   "aneis": [
+    [
+     [
+      32.6,
+      41.2
+     ],
+     [
+      34.5,
+      41.6
+     ],
+     [
+      37,
+      41
+     ],
+     [
+      37,
+      38.6
+     ],
+     [
+      33.5,
+      38.1
+     ],
+     [
+      32,
+      39.5
+     ]
+    ]
+   ]
+  },
+  {
+   "NAME": "Oxus",
+   "aneis": [
+    [
+     [
+      59.5,
+      37
+     ],
+     [
+      62,
+      36.3
+     ],
+     [
+      68,
+      36.5
+     ],
+     [
+      70,
+      38
+     ],
+     [
+      69,
+      40.5
+     ],
+     [
+      65,
+      41
+     ],
+     [
+      62,
+      39.5
+     ]
+    ]
+   ]
+  },
+  {
+   "NAME": "Erlitou",
+   "aneis": [
+    [
+     [
+      110,
+      33.8
+     ],
+     [
+      110.5,
+      35.6
+     ],
+     [
+      112.5,
+      36
+     ],
+     [
+      114.5,
+      35.2
+     ],
+     [
+      114.6,
+      33.5
+     ],
+     [
+      112,
+      33
+     ]
+    ]
+   ]
+  }
+ ]
+}

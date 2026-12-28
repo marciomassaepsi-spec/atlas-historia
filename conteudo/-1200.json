@@ -1,0 +1,1735 @@
+{
+ "id": "-1200",
+ "resumo": "Palácios gregos e o Império Hitita desaparecem, Ugarit arde, e o Egito enfrenta invasores e uma greve por comida. Mas nem tudo cai: Anyang, Sanxingdui, San Lorenzo e as torres da Sardenha vivem seu auge.",
+ "nomes": {
+  "Ahlamu steppe nomads": {
+   "pt": "Pastores ahlamu da estepe síria",
+   "curta": "ahlamu"
+  },
+  "Ainu": {
+   "pt": "Jomon do norte (Hokkaido e Sacalina)",
+   "curta": "jomon",
+   "nota": "A cultura Ainu só se forma mais de dois mil anos depois; aqui viviam povos ligados aos Jomon."
+  },
+  "Alashiya": {
+   "pt": "Chipre",
+   "curta": "chipre",
+   "nota": "O nome Alashiya é usado nos textos antigos e a maioria o aplica a Chipre, mas ele deixa de aparecer neste século."
+  },
+  "Amazon hunter-gatherers": {
+   "pt": "Povos da Amazônia oriental",
+   "curta": "amazonia"
+  },
+  "Andean Initial Period": {
+   "pt": "Templos da costa e da serra do Peru",
+   "curta": "andes"
+  },
+  "Andean hunter-gatherers": {
+   "pt": "Caçadores e pastores dos Andes do sul",
+   "curta": "cone-sul"
+  },
+  "Arabian pastoral nomads": {
+   "pt": "Pastores da Arábia",
+   "curta": "arabia"
+  },
+  "Arctic marine mammal hunters": {
+   "pt": "Caçadores do Ártico",
+   "curta": "artico",
+   "nota": "Vários povos sem contato direto foram pintados com a mesma cor."
+  },
+  "Assyria": {
+   "pt": "Assíria",
+   "curta": "assiria"
+  },
+  "Australian aboriginal hunter-gatherers": {
+   "pt": "Povos aborígenes da Austrália",
+   "curta": "australia"
+  },
+  "Austro-Asiatic rice cultures": {
+   "pt": "Plantadores de arroz do Sudeste Asiático",
+   "curta": "sudeste"
+  },
+  "Austronesians": {
+   "pt": "Povos das ilhas do Sudeste Asiático",
+   "curta": "ilhas"
+  },
+  "Babylonia": {
+   "pt": "Babilônia",
+   "curta": "babilonia"
+  },
+  "Berbers": {
+   "pt": "Povos do Magrebe",
+   "curta": "magrebe",
+   "nota": "\"Berberes\" é nome posterior. Que línguas eram faladas ali nesta época não se sabe com certeza."
+  },
+  "Burmese": {
+   "pt": "Povos do Irauádi e de Yunnan",
+   "curta": "mianmar",
+   "nota": "Os birmaneses como povo só aparecem muito mais tarde; o nome do mapa base é anacrônico."
+  },
+  "Canaanite cities": {
+   "pt": "Cidades do interior da Síria e de Canaã",
+   "curta": "canaa"
+  },
+  "Caribbean hunter-gatherers": {
+   "pt": "Povos do Caribe e do norte da América do Sul",
+   "curta": "caribe"
+  },
+  "Celtiberians": {
+   "pt": "Povos da Península Ibérica",
+   "curta": "iberia",
+   "nota": "Os celtiberos só existem como povo conhecido cerca de mil anos depois. O nome do mapa base é anacrônico."
+  },
+  "Central Anatolian villages": {
+   "pt": "Aldeias da Anatólia central",
+   "curta": "anatolia"
+  },
+  "Chinchoros": {
+   "pt": "Costa de Arica e Atacama",
+   "curta": "chinchorro"
+  },
+  "Desert hunter-gatherers": {
+   "pt": "Povos do deserto e primeiros irrigadores",
+   "curta": "deserto"
+  },
+  "Dravidians": {
+   "pt": "Povos do centro e sul da Índia",
+   "curta": "decan",
+   "nota": "\"Dravidianos\" é uma família de línguas, não um povo único. O mapa também cobre o Sind e outras áreas distintas."
+  },
+  "Eastern North American hunter-gatherers": {
+   "pt": "Povos das matas do leste",
+   "curta": "leste-america"
+  },
+  "Egypt": {
+   "pt": "Egito",
+   "ficha": "egito"
+  },
+  "Elam": {
+   "pt": "Elam",
+   "ficha": "elam",
+   "nota": "O mapa põe Elam longe demais para sudeste; o centro era Susa e a planície do atual Khuzistão."
+  },
+  "Ethiopian highland farmers": {
+   "pt": "Lavradores do planalto etíope",
+   "curta": "chifre"
+  },
+  "Finno-Ugric taiga hunter-gatherers": {
+   "pt": "Caçadores da taiga do Ob e dos Urais",
+   "curta": "siberia",
+   "nota": "O nome é linguístico e moderno; não se sabe com certeza que línguas eram faladas ali."
+  },
+  "Gandhara grave culture": {
+   "pt": "Cemitérios do vale do Swat",
+   "curta": "swat"
+  },
+  "Illyrians": {
+   "pt": "Povos do oeste dos Bálcãs",
+   "curta": "balcas",
+   "nota": "\"Ilírios\" é nome dado por gregos séculos depois."
+  },
+  "Iranian pastoralists": {
+   "pt": "Povos da Ásia Central e do planalto iraniano",
+   "curta": "asia-central",
+   "nota": "O nome supõe línguas iranianas, o que é provável em parte da área, mas não provado."
+  },
+  "Karasuk culture": {
+   "pt": "Karasuk e vizinhos da estepe",
+   "curta": "karasuk",
+   "nota": "O mapa estica demais a cultura Karasuk, cujo centro era o vale do Ienissei, na Sibéria. No Cazaquistão viviam outros povos aparentados."
+  },
+  "Kaska": {
+   "pt": "Kaska",
+   "curta": "anatolia"
+  },
+  "Khoisan": {
+   "pt": "Povos San (caçadores e coletores)",
+   "curta": "khoisan",
+   "nota": "\"Khoisan\" é um termo moderno. O mapa pinta sob ele também a África oriental e central, onde viviam pastores e outros povos."
+  },
+  "Kush": {
+   "pt": "Kush",
+   "ficha": "nubia"
+  },
+  "Late Bronze Age steppe peoples": {
+   "pt": "Povos da estepe do mar Negro",
+   "curta": "estepe",
+   "nota": "Os nomes desses povos não foram registrados. A fronteira é só indicativa."
+  },
+  "Late Jomon culture": {
+   "pt": "Povos Jomon",
+   "curta": "jomon"
+  },
+  "Machalilla": {
+   "pt": "Machalilla",
+   "curta": "equador"
+  },
+  "Maize farmers": {
+   "pt": "Aldeias do milho da Mesoamérica",
+   "curta": "mexico"
+  },
+  "Manioc farmers": {
+   "pt": "Cultivadores da Amazônia ocidental",
+   "curta": "amazonia"
+  },
+  "N. European Bronze Age cultures": {
+   "pt": "Povos do Bronze do Báltico e do nordeste europeu",
+   "curta": "nordeste-europa"
+  },
+  "Nairi and Armenian highlands": {
+   "pt": "Terras altas de Nairi",
+   "curta": "nairi"
+  },
+  "Neo-Hittite kingdoms": {
+   "pt": "Reinos neo-hititas",
+   "ficha": "neo-hititas"
+  },
+  "North American Pacific foraging, hunting and fishing peoples": {
+   "pt": "Povos da costa do Pacífico Norte",
+   "curta": "pacifico-norte"
+  },
+  "Olmec": {
+   "pt": "Olmecas",
+   "ficha": "olmecas",
+   "nota": "Hoje se prefere falar em sítios olmecas do golfo, e não num império com fronteiras."
+  },
+  "Paleo-Koreans": {
+   "pt": "Aldeias da península coreana",
+   "curta": "coreia"
+  },
+  "Paleo-Siberian hunter-gatherers": {
+   "pt": "Caçadores e pescadores da Sibéria",
+   "curta": "siberia"
+  },
+  "Pampas cultures": {
+   "pt": "Caçadores dos Pampas",
+   "curta": "cone-sul"
+  },
+  "Papuan neolithic farmers": {
+   "pt": "Horticultores da Nova Guiné",
+   "curta": "papua"
+  },
+  "Patagonian shellfish and marine mammal hunters": {
+   "pt": "Povos dos canais da Patagônia",
+   "curta": "cone-sul"
+  },
+  "Philistines": {
+   "pt": "Filisteus",
+   "ficha": "filisteus"
+  },
+  "Plain bison hunters": {
+   "pt": "Caçadores de bisão das planícies",
+   "curta": "planicies"
+  },
+  "Plateau fichers and hunter gatherers": {
+   "pt": "Pescadores e caçadores do Planalto",
+   "curta": "planicies"
+  },
+  "Post-palatial Greece": {
+   "pt": "Grécia pós-palacial",
+   "ficha": "grecia"
+  },
+  "Poverty point culture": {
+   "pt": "Poverty Point",
+   "curta": "poverty-point"
+  },
+  "Proto-Altaic pastoralists": {
+   "pt": "Pastores da Mongólia",
+   "curta": "mongolia",
+   "nota": "\"Proto-altaico\" é uma hipótese linguística muito contestada. O mapa é só aproximado."
+  },
+  "Saami": {
+   "pt": "Caçadores e pescadores do extremo norte",
+   "curta": "saami",
+   "nota": "\"Saami\" é nome de um povo formado mais tarde; não dá para aplicá-lo com segurança a esta época."
+  },
+  "Saharan pastoral nomads": {
+   "pt": "Pastores do Saara",
+   "curta": "saara"
+  },
+  "Savanna hunter-gatherers": {
+   "pt": "Povos do Cerrado",
+   "curta": "cerrado"
+  },
+  "Shang": {
+   "pt": "Shang",
+   "ficha": "shang"
+  },
+  "Shellfish gatherers": {
+   "pt": "Povos dos sambaquis",
+   "curta": "sambaqui"
+  },
+  "Sinic": {
+   "pt": "Povos vizinhos da China central",
+   "curta": "china-viz",
+   "nota": "O mapa junta culturas distintas, do nordeste da China ao vale do Yangzi, que não obedeciam a um só rei."
+  },
+  "South Arabian Bronze Age villages": {
+   "pt": "Aldeias do sul da Arábia",
+   "curta": "arabia",
+   "nota": "O reino de Sabá ainda não é conhecido nesta época; o mapa indica aldeias da Idade do Bronze."
+  },
+  "Subarctic forest hunter-gatherers": {
+   "pt": "Caçadores da floresta subártica",
+   "curta": "artico"
+  },
+  "Tasmanian hunter-gatherers": {
+   "pt": "Povos da Tasmânia",
+   "curta": "australia"
+  },
+  "Thrace": {
+   "pt": "Povos do leste dos Bálcãs",
+   "curta": "balcas",
+   "nota": "\"Trácios\" é nome de textos gregos posteriores."
+  },
+  "Tibetans": {
+   "pt": "Povos do planalto do Tibete",
+   "curta": "tibete",
+   "nota": "Não havia ainda um Estado nem um povo chamado tibetano conhecido nas fontes."
+  },
+  "Urnfield cultures": {
+   "pt": "Campos de Urnas e vizinhos",
+   "ficha": "urnas",
+   "nota": "O mapa une numa cor só a Europa central, as Ilhas Britânicas, a Itália e a Escandinávia, que tinham tradições próprias."
+  },
+  "Vedic Aryans": {
+   "pt": "Povos do noroeste da Índia",
+   "curta": "india",
+   "nota": "\"Védicos\" vem de textos passados de boca em boca e escritos bem depois. A data deles é discutida."
+  },
+  "West African cereal farmers": {
+   "pt": "Lavradores e pastores da África Ocidental e Central",
+   "curta": "oeste-africa",
+   "nota": "O mapa junta numa só cor povos muito diferentes, inclusive caçadores da floresta."
+  },
+  "Western Anatolian lands": {
+   "pt": "Terras do oeste da Anatólia",
+   "curta": "anatolia"
+  },
+  "Wu": {
+   "pt": "Povos do baixo Yangzi",
+   "curta": "china-viz",
+   "nota": "O reino de Wu só aparece com clareza séculos depois."
+  },
+  "Zagros peoples": {
+   "pt": "Povos dos montes Zagros",
+   "curta": "zagros"
+  }
+ },
+ "pontos": [
+  {
+   "pt": "Tirinto",
+   "lat": 37.6,
+   "lon": 22.8,
+   "ficha": "grecia"
+  },
+  {
+   "pt": "Lefkandi",
+   "lat": 38.41,
+   "lon": 23.67,
+   "ficha": "grecia"
+  },
+  {
+   "pt": "Troia",
+   "lat": 39.96,
+   "lon": 26.24,
+   "curta": "troia"
+  },
+  {
+   "pt": "Deir el-Medina",
+   "lat": 25.73,
+   "lon": 32.6,
+   "ficha": "egito"
+  },
+  {
+   "pt": "Sanxingdui",
+   "lat": 30.99,
+   "lon": 104.2,
+   "ficha": "sanxingdui"
+  },
+  {
+   "pt": "Sardenha nurágica",
+   "lat": 40.1,
+   "lon": 9.0,
+   "ficha": "nuragicos"
+  },
+  {
+   "pt": "Amara West",
+   "lat": 20.8,
+   "lon": 30.4,
+   "ficha": "nubia"
+  },
+  {
+   "pt": "Mussau (Lapita)",
+   "lat": -1.4,
+   "lon": 149.6,
+   "ficha": "lapita"
+  }
+ ],
+ "fichas": {
+  "grecia": {
+   "titulo": "Grécia depois dos palácios",
+   "periodo": "c. 1200–1100 a.C.",
+   "resumo": "Os palácios tinham queimado e ninguém os reconstruiu. A escrita sumiu, mas Tirinto e Micenas continuaram habitadas, e vilas do litoral viveram um último período próspero.",
+   "povos": [
+    {
+     "texto": "As mesmas populações de antes, em número menor em muitas regiões, com gente que se mudou para a costa e para as ilhas.",
+     "base": "arq"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Em Tirinto, a cidade baixa foi reconstruída depois do desastre, com casas em volta de pátios.",
+     "base": "arq"
+    },
+    {
+     "texto": "Vasos pintados mostravam guerreiros em marcha, barcos a remo e polvos.",
+     "base": "arq"
+    },
+    {
+     "texto": "Em Perati, na Ática, famílias usavam câmaras na rocha, e algumas começavam a cremar os mortos.",
+     "base": "arq"
+    },
+    {
+     "texto": "Em Lefkandi, na Eubeia, as casas foram destruídas e refeitas mais de uma vez no mesmo século.",
+     "base": "arq"
+    }
+   ],
+   "governo": "Chefes locais no lugar dos antigos senhores de palácio. Não há textos que digam seus títulos.",
+   "economia": "Lavoura e pastoreio para consumo próprio, com algum comércio por mar, até o Chipre e a Síria.",
+   "evidencias": [
+    {
+     "achado": "Cidade baixa de Tirinto",
+     "mostra": "Que a vida urbana não parou com o fim do palácio."
+    },
+    {
+     "achado": "Cemitério de Perati",
+     "mostra": "Mais de duzentos túmulos com objetos vindos do Oriente."
+    }
+   ],
+   "fronteira": "Não havia Estado; o mapa mostra uma região de costumes parecidos.",
+   "confianca": "media",
+   "confianca_motivo": "Muitas escavações, mas nenhuma escrita, e as causas do colapso seguem em debate.",
+   "fontes": [
+    {
+     "titulo": "Dartmouth: a Grécia depois dos palácios",
+     "url": "https://sites.dartmouth.edu/aegean-prehistory/?p=608"
+    },
+    {
+     "titulo": "Universidade da Califórnia: casas da Grécia no século XII a.C.",
+     "url": "https://escholarship.org/uc/item/3kf172rc"
+    },
+    {
+     "titulo": "Proceedings of the Prehistoric Society: a Grécia continental de 1150 a 1000 a.C.",
+     "url": "https://resolve.cambridge.org/core/journals/proceedings-of-the-prehistoric-society/article/greek-mainland-c-1150-c-1000-bc/4DFE7E07D66D0C97D425BA6B68F4B0FB"
+    },
+    {
+     "titulo": "Dartmouth: o colapso dos palácios micênicos",
+     "url": "https://sites.dartmouth.edu/aegean-prehistory/lessons/lesson-28-narrative"
+    }
+   ]
+  },
+  "egito": {
+   "titulo": "Egito de Ramsés III",
+   "periodo": "20ª dinastia, c. 1189–1077 a.C.",
+   "resumo": "Ramsés III dizia ter vencido invasores vindos por terra e por mar. Pouco depois, faltou comida para pagar os artesãos dos túmulos reais, e eles pararam de trabalhar.",
+   "povos": [
+    {
+     "texto": "Egípcios, núbios, líbios do deserto e grupos chamados hoje de Povos do Mar, alguns assentados como soldados.",
+     "base": "ambos"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Por volta de 1157 a.C., os trabalhadores de Deir el-Medina largaram o serviço e sentaram junto aos templos dizendo que tinham fome. É a greve mais antiga que conhecemos.",
+     "base": "txt"
+    },
+    {
+     "texto": "O pagamento vinha em sacos de trigo e cevada, mais pão, cerveja, legumes e peixe.",
+     "base": "ambos"
+    },
+    {
+     "texto": "No fim do século, processos registraram o roubo de túmulos reais, com depoimentos dos acusados.",
+     "base": "txt"
+    },
+    {
+     "texto": "As paredes de Medinet Habu mostram famílias inteiras viajando em carros de boi ao lado de guerreiros.",
+     "base": "arq"
+    }
+   ],
+   "governo": "O faraó perdeu força, e os sacerdotes de Amon, em Tebas, ganharam terras e poder.",
+   "economia": "Cereais do Nilo, com preços altos e entregas atrasadas ao longo do século.",
+   "evidencias": [
+    {
+     "achado": "Papiro da Greve, em Turim",
+     "mostra": "As datas, as queixas e as promessas não cumpridas."
+    },
+    {
+     "achado": "Relevos de Medinet Habu",
+     "mostra": "A versão do faraó para as batalhas de cerca de 1178 a 1175 a.C."
+    }
+   ],
+   "fronteira": "O Egito ainda tinha guarnições no sul de Canaã, perdidas por volta de 1130 a.C.",
+   "confianca": "alta",
+   "confianca_motivo": "Papiros, templos e uma aldeia de trabalhadores contam a mesma época.",
+   "fontes": [
+    {
+     "titulo": "Museu Egípcio de Turim: o Papiro da Greve",
+     "url": "https://collezionepapiri.museoegizio.it/en-GB/section/Papyrus-Collection/History-and-content/Highlights-Turin-Strike-Papyrus/"
+    },
+    {
+     "titulo": "Wikipedia: as greves de Deir el-Medina",
+     "url": "https://en.wikipedia.org/wiki/Deir_el-Medina_strikes"
+    },
+    {
+     "titulo": "Universidade de Chicago: Medinet Habu",
+     "url": "https://isac.uchicago.edu/sites/default/files/uploads/shared/docs/oic10.pdf"
+    },
+    {
+     "titulo": "Universidade Livre de Bruxelas: a batalha naval de Ramsés III",
+     "url": "https://ancmed.ulb.be/details.php?row=319"
+    }
+   ]
+  },
+  "filisteus": {
+   "titulo": "Filisteus",
+   "periodo": "a partir de c. 1175 a.C.",
+   "resumo": "Na costa sul de Canaã, cidades como Ascalom, Asdode e Ecrom receberam gente vinda do outro lado do mar. Os egípcios chamavam um dos grupos de Peleset.",
+   "povos": [
+    {
+     "texto": "Recém-chegados e cananeus locais. O DNA de alguns moradores de Ascalom do século XII a.C. tem parte de origem no sul da Europa.",
+     "base": "ambos"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Faziam em casa uma cerâmica pintada que lembra a do mundo grego, com pássaros e espirais.",
+     "base": "arq"
+    },
+    {
+     "texto": "Bebês eram às vezes enterrados sob o chão das casas.",
+     "base": "arq"
+    },
+    {
+     "texto": "Em cerca de duzentos anos, a marca europeia some do DNA: as famílias se misturaram.",
+     "base": "arq"
+    },
+    {
+     "texto": "Relevos egípcios mostram os Peleset com um adorno alto na cabeça, talvez de penas ou cabelo.",
+     "base": "txt"
+    }
+   ],
+   "governo": "Cidades com chefes próprios. Os detalhes vêm da Bíblia, escrita bem mais tarde.",
+   "economia": "Lavoura, vinho, pesca e tecelagem.",
+   "evidencias": [
+    {
+     "achado": "DNA de Ascalom",
+     "mostra": "Uma migração real, embora medida em poucas pessoas."
+    },
+    {
+     "achado": "Inscrições de Medinet Habu",
+     "mostra": "O nome Peleset entre os grupos que o faraó diz ter vencido."
+    }
+   ],
+   "fronteira": "Faixa costeira pequena; os limites com o Egito e as cidades cananeias eram fluidos.",
+   "confianca": "media",
+   "confianca_motivo": "Bons dados, mas a amostra de DNA é pequena e o ponto exato de partida é desconhecido.",
+   "fontes": [
+    {
+     "titulo": "Science Advances: DNA antigo dos filisteus",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6609216"
+    },
+    {
+     "titulo": "National Geographic: o DNA e a origem dos filisteus",
+     "url": "https://www.nationalgeographic.com/culture/article/ancient-dna-reveal-philistine-origins"
+    }
+   ]
+  },
+  "neo-hititas": {
+   "titulo": "Herdeiros dos hititas",
+   "periodo": "c. 1180–700 a.C.",
+   "resumo": "Hattusa foi abandonada por volta de 1180 a.C., depois de anos de seca, guerras e falta de comida. Em Carquemis, no Eufrates, um ramo da família real continuou no poder.",
+   "povos": [
+    {
+     "texto": "Falantes de luvita, que escreviam em hieróglifos próprios, ao lado de hurritas e sírios.",
+     "base": "ambos"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Reis mandavam gravar sua imagem e seus feitos em blocos de pedra nas portas da cidade.",
+     "base": "arq"
+    },
+    {
+     "texto": "Em Alepo, o velho templo do deus da tempestade continuou em uso, com novas esculturas.",
+     "base": "arq"
+    },
+    {
+     "texto": "No antigo coração do império, as pessoas voltaram a aldeias simples e à cerâmica feita à mão.",
+     "base": "arq"
+    },
+    {
+     "texto": "Em Tell Tayinat, recém-chegados com hábitos parecidos com os do Egeu montaram casas e teares perto de um centro local.",
+     "base": "arq"
+    }
+   ],
+   "governo": "Vários pequenos reinos, cada um com seu rei. Carquemis usava o título de Grande Rei.",
+   "economia": "Lavoura, rebanhos e controle das passagens do Eufrates.",
+   "evidencias": [
+    {
+     "achado": "Anéis de zimbro de Górdio",
+     "mostra": "Uma seca muito forte entre cerca de 1198 e 1196 a.C., que pode ter ajudado na queda."
+    },
+    {
+     "achado": "Inscrições em luvita",
+     "mostra": "Uma linha de reis que liga o império aos reinos novos."
+    }
+   ],
+   "fronteira": "Limites imaginados a partir de inscrições espalhadas.",
+   "confianca": "media",
+   "confianca_motivo": "A continuidade em Carquemis é aceita, mas este século tem poucos textos.",
+   "fontes": [
+    {
+     "titulo": "Nature: seca severa por volta de 1198 a 1196 a.C. e o colapso hitita",
+     "url": "https://link.springer.com/10.1038/s41586-022-05693-y"
+    },
+    {
+     "titulo": "Universidade Cornell: a seca e a queda dos hititas",
+     "url": "https://news.cornell.edu/node/325828"
+    },
+    {
+     "titulo": "Universidade de Toronto: Tell Tayinat, sociedades em transição",
+     "url": "https://tayinat.artsci.utoronto.ca/wp-content/uploads/2021/12/Harrison_2010_Societies-in-Transition.pdf"
+    },
+    {
+     "titulo": "Wikipedia: Estados siro-hititas",
+     "url": "https://en.Wikipedia.com/wiki/Neo-Hittite"
+    }
+   ]
+  },
+  "elam": {
+   "titulo": "Elam vence a Babilônia",
+   "periodo": "c. 1200–1100 a.C.",
+   "resumo": "O rei elamita Shutruk-Nahhunte e seus filhos invadiram a Mesopotâmia, e a dinastia cassita caiu por volta de 1155 a.C. No fim do século, o babilônio Nabucodonosor I deu o troco e atacou Susa.",
+   "povos": [
+    {
+     "texto": "Elamitas da planície e das montanhas, que voltaram a escrever muito em sua própria língua.",
+     "base": "ambos"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Estátuas e pedras de reis antigos da Mesopotâmia foram levadas como troféus para Susa.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Templos eram decorados com tijolos moldados, com figuras de homens-touro e palmeiras.",
+     "base": "arq"
+    },
+    {
+     "texto": "Um modelo em bronze mostra dois homens nus num ritual do nascer do Sol, com água e altares.",
+     "base": "arq"
+    },
+    {
+     "texto": "Reis dedicavam obras aos deuses pela vida da família inteira, citando esposas e filhos.",
+     "base": "txt"
+    }
+   ],
+   "governo": "Uma família real em que o trono passava também entre irmãos.",
+   "economia": "Saques, lavoura irrigada, metais e rebanhos.",
+   "evidencias": [
+    {
+     "achado": "Objetos da Mesopotâmia achados em Susa",
+     "mostra": "A força de Elam neste século."
+    },
+    {
+     "achado": "Tijolos com inscrições reais",
+     "mostra": "Os nomes e as obras dos reis."
+    }
+   ],
+   "fronteira": "O alcance no Iraque durou pouco, e o mapa não o mostra.",
+   "confianca": "media",
+   "confianca_motivo": "As linhas gerais são firmes; detalhes das guerras vêm de textos posteriores.",
+   "fontes": [
+    {
+     "titulo": "World History Encyclopedia: Elam",
+     "url": "https://www.worldhistory.org/Elam/"
+    },
+    {
+     "titulo": "National Geographic: o zigurate de Elam",
+     "url": "https://www.nationalgeographic.com/history/history-magazine/article/the-ziggurat-of-elam-in-iran"
+    },
+    {
+     "titulo": "Metropolitan Museum: o período cassita na Mesopotâmia",
+     "url": "https://www.metmuseum.org/en/essays/the-middle-babylonian-kassite-period-ca-1595-1155-b-c-in-mesopotamia"
+    }
+   ]
+  },
+  "shang": {
+   "titulo": "Shang de Anyang",
+   "periodo": "c. 1250–1046 a.C.",
+   "resumo": "Yin, perto da atual Anyang, era uma das maiores cidades do mundo. Bairros de artesãos fundiam bronze, talhavam ossos e serviam a uma família real que falava com seus mortos.",
+   "povos": [
+    {
+     "texto": "Clãs reais e nobres, lavradores, artesãos e cativos de guerra, muitos deles chamados Qiang.",
+     "base": "ambos"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Cada dia da semana de dez dias tinha antepassados a quem se devia oferecer comida e bebida.",
+     "base": "ambos"
+    },
+    {
+     "texto": "Pessoas e cães eram sacrificados em túmulos reais e em cerimônias, às vezes às centenas.",
+     "base": "arq"
+    },
+    {
+     "texto": "Carros de dois cavalos, vindos do contato com a estepe, eram enterrados com seus condutores.",
+     "base": "arq"
+    },
+    {
+     "texto": "Oficinas de osso produziam grampos de cabelo e pontas de flecha em grande quantidade.",
+     "base": "arq"
+    }
+   ],
+   "governo": "O rei decidia guerras e ritos, e parentes e aliados governavam terras em volta.",
+   "economia": "Painço, algum trigo e arroz, porcos, bois e grandes fundições.",
+   "evidencias": [
+    {
+     "achado": "Ruínas de Yin (Yinxu)",
+     "mostra": "Palácios, oficinas, milhares de túmulos e os ossos com escrita."
+    },
+    {
+     "achado": "Análise dos ossos dos sacrificados",
+     "mostra": "Muitos vinham de fora e tinham vivido alguns anos na cidade."
+    }
+   ],
+   "fronteira": "O núcleo é seguro; o alcance varia nos ossos de adivinhação.",
+   "confianca": "alta",
+   "confianca_motivo": "Cidade, túmulos e textos da época.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Yinxu",
+     "url": "https://WWW.wikipedia.org/wiki/Yinxu"
+    },
+    {
+     "titulo": "Archaeology: os ossos das vítimas de sacrifício dos Shang",
+     "url": "https://www.archaeology.org/news/5664-170616-china-sacrificial-victims"
+    },
+    {
+     "titulo": "Universidade de Washington: o túmulo de Fu Hao",
+     "url": "https://depts.washington.edu/chinaciv/archae/2fuhmain.htm"
+    }
+   ]
+  },
+  "sanxingdui": {
+   "titulo": "Sanxingdui",
+   "periodo": "c. 1200–1000 a.C.",
+   "resumo": "Na planície de Sichuan, longe dos Shang, uma cidade murada jogou em covas um tesouro inteiro: máscaras de olhos saltados, árvores de bronze, ouro e presas de elefante.",
+   "povos": [
+    {
+     "texto": "Um povo sem escrita conhecida. Livros posteriores falam de um reino de Shu na região, mas a ligação não é certa.",
+     "base": "arq"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Cabeças de bronze, algumas com folha de ouro no rosto, talvez vestissem corpos de madeira.",
+     "base": "arq"
+    },
+    {
+     "texto": "Muitos objetos foram quebrados e queimados antes de ir para a cova; o motivo é discutido.",
+     "base": "arq"
+    },
+    {
+     "texto": "Havia seda junto aos objetos, percebida por marcas e restos.",
+     "base": "arq"
+    },
+    {
+     "texto": "Presas de elefante foram colocadas às dezenas por cima do bronze.",
+     "base": "arq"
+    }
+   ],
+   "governo": "Desconhecido. A obra pede chefes e sacerdotes capazes de juntar muita gente.",
+   "economia": "Arroz e painço, bronze, jade e contatos com o Yangzi.",
+   "evidencias": [
+    {
+     "achado": "Oito covas com oferendas",
+     "mostra": "Milhares de peças, achadas em 1986 e de 2020 em diante."
+    },
+    {
+     "achado": "Muralha de terra",
+     "mostra": "Uma cidade planejada e grande."
+    }
+   ],
+   "fronteira": "O mapa base cobre a região com uma cor geral; o ponto marca a cidade.",
+   "confianca": "media",
+   "confianca_motivo": "Achados riquíssimos, mas sem texto que os explique.",
+   "fontes": [
+    {
+     "titulo": "Archaeology: os muitos rostos do reino de Shu",
+     "url": "https://archaeology.org/issues/november-december-2024/features/the-many-faces-of-the-kingdom-of-shu/"
+    },
+    {
+     "titulo": "The Past: os tesouros de Sanxingdui",
+     "url": "https://the-past.com/?p=20510"
+    }
+   ]
+  },
+  "nubia": {
+   "titulo": "Núbia sob os últimos Ramsés",
+   "periodo": "c. 1300–1070 a.C.",
+   "resumo": "Amara West, numa ilha do Nilo no atual Sudão, era sede do governo egípcio. Ali moravam famílias que misturavam costumes egípcios e núbios. A areia e a seca do braço do rio acabaram por esvaziar a cidade.",
+   "povos": [
+    {
+     "texto": "Núbios e egípcios; a análise de dentes e ossos sugere que muitos tinham nascido na própria região.",
+     "base": "ambos"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "As casas de tijolo cru iam de uns 50 até 500 metros quadrados.",
+     "base": "arq"
+    },
+    {
+     "texto": "Alguns mortos iam de lado, com joelhos dobrados, sobre uma cama e sob um monte de terra, ao modo núbio.",
+     "base": "arq"
+    },
+    {
+     "texto": "Outros túmulos tinham câmaras e caixões pintados, à maneira egípcia.",
+     "base": "arq"
+    },
+    {
+     "texto": "O cemitério continuou em uso depois que o Egito foi embora.",
+     "base": "arq"
+    }
+   ],
+   "governo": "Um vice-rei enviado pelo faraó e chefes locais.",
+   "economia": "Ouro, gado, roças de beira de rio e pedágio do comércio.",
+   "evidencias": [
+    {
+     "achado": "Bairros de Amara West",
+     "mostra": "Quartos, fornos e reformas de casas por várias gerações."
+    },
+    {
+     "achado": "Cemitérios da cidade",
+     "mostra": "A convivência de dois jeitos de enterrar."
+    }
+   ],
+   "fronteira": "O domínio egípcio recuou no fim deste período; o mapa mostra a situação anterior.",
+   "confianca": "alta",
+   "confianca_motivo": "Sítio escavado há poucos anos, com muita análise de ossos.",
+   "fontes": [
+    {
+     "titulo": "Journal of African Archaeology: Amara West e o império ramessida",
+     "url": "https://www3.nd.edu/~asimonet/PUBLICATIONS/Spencer_et_al_2024_J_African_Archael_Ramesside_Empire.pdf"
+    },
+    {
+     "titulo": "Sudan & Nubia: os cemitérios de Amara West",
+     "url": "https://www.sudarchrs.org.uk/wp-content/uploads/2019/03/SARS_SN15_Binder_opt.pdf"
+    }
+   ]
+  },
+  "urnas": {
+   "titulo": "Campos de Urnas",
+   "periodo": "c. 1300–800 a.C.",
+   "resumo": "Da Hungria à França, muita gente passou a queimar os mortos e a enterrar as cinzas em potes, lado a lado. Era uma moda religiosa que correu entre povos diferentes, não um império.",
+   "povos": [
+    {
+     "texto": "Lavradores e criadores de várias línguas desconhecidas. O DNA na Alemanha central aponta mais mudança de ideias que troca de população.",
+     "base": "arq"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "As cinzas iam para uma urna com potes menores ao lado, talvez para comida e bebida.",
+     "base": "arq"
+    },
+    {
+     "texto": "Nem todos eram cremados: na mesma época havia corpos inteiros e só crânios enterrados.",
+     "base": "arq"
+    },
+    {
+     "texto": "O painço era comida comum no começo do período e perdeu espaço por volta de 1050 a.C.",
+     "base": "arq"
+    },
+    {
+     "texto": "Espadas, foices e joias de bronze eram enterradas em grupo ou jogadas em rios.",
+     "base": "arq"
+    }
+   ],
+   "governo": "Aldeias e fortificações em morros, com chefes locais.",
+   "economia": "Trigo, cevada, painço, gado, porcos, cobre dos Alpes e sal.",
+   "evidencias": [
+    {
+     "achado": "Cemitérios de urnas",
+     "mostra": "Centenas de potes com cinzas numa mesma área."
+    },
+    {
+     "achado": "Análises de ossos da Alemanha central",
+     "mostra": "A dieta com painço entre cerca de 1300 e 1050 a.C."
+    }
+   ],
+   "fronteira": "Marca um costume espalhado, não um país.",
+   "confianca": "media",
+   "confianca_motivo": "Muitos sítios, mas a cremação destrói parte da informação.",
+   "fontes": [
+    {
+     "titulo": "Instituto Max Planck: vida e morte no fim da Idade do Bronze",
+     "url": "https://www.mpg.de/26205607/life-and-death-in-late-bronze-age-central-europe"
+    },
+    {
+     "titulo": "Scientific Reports: o painço na mesa da Alemanha central",
+     "url": "https://link.springer.com/10.1038/s41598-024-54824-0"
+    }
+   ]
+  },
+  "nuragicos": {
+   "titulo": "Sardenha das torres",
+   "periodo": "c. 1700–700 a.C.",
+   "resumo": "A Sardenha tinha milhares de torres redondas de pedra, os nuragues. Neste século surgiam aldeias grandes ao pé delas e templos em volta de poços sagrados.",
+   "povos": [
+    {
+     "texto": "O povo da ilha, sem escrita conhecida. Alguns querem ligá-lo aos Sherden dos textos egípcios, hipótese não provada.",
+     "base": "arq"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "Escadas de pedra bem cortada desciam até a água dos poços, onde se deixavam oferendas.",
+     "base": "arq"
+    },
+    {
+     "texto": "Os mortos eram colocados juntos em longos túmulos de pedra, chamados depois de tumbas de gigantes.",
+     "base": "arq"
+    },
+    {
+     "texto": "As cabanas redondas tinham bancos em volta da parede; algumas maiores serviam para reuniões.",
+     "base": "arq"
+    },
+    {
+     "texto": "Cobre em lingotes de tipo cipriota chegava à ilha.",
+     "base": "arq"
+    }
+   ],
+   "governo": "Comunidades em volta das torres; não há sinal de um rei de toda a ilha.",
+   "economia": "Ovelhas, cereais, cobre e troca por mar com Chipre e a Itália.",
+   "evidencias": [
+    {
+     "achado": "Nuragues",
+     "mostra": "Torres de vários andares feitas sem argamassa."
+    },
+    {
+     "achado": "Templos de poço",
+     "mostra": "Um culto da água com arquitetura muito precisa."
+    }
+   ],
+   "fronteira": "O mapa base pinta a ilha com a cor da Europa central, o que é erro.",
+   "confianca": "media",
+   "confianca_motivo": "Muita pedra de pé, poucas datas exatas e nenhum texto.",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: civilização nurágica",
+     "url": "https://en.wikipedia.com/wiki/Nuragic_civilization"
+    },
+    {
+     "titulo": "Museu de Mont'e Prama: contexto histórico",
+     "url": "https://monteprama.it/en/monte-prama/historical-background/"
+    },
+    {
+     "titulo": "National Geographic: os gigantes da Sardenha",
+     "url": "https://www.nationalgeographic.com/history/history-magazine/article/these-3000-year-old-giants-watched-over-the-cemeteries-of-sardinia"
+    }
+   ]
+  },
+  "olmecas": {
+   "titulo": "San Lorenzo, a cidade olmeca",
+   "periodo": "c. 1400–1000 a.C.",
+   "resumo": "San Lorenzo ainda dominava as terras baixas do golfo do México. Seu estilo aparece em potes e figuras a centenas de quilômetros, por comércio, imitação ou aliança.",
+   "povos": [
+    {
+     "texto": "Lavradores, pescadores, escultores e senhores de nome desconhecido.",
+     "base": "arq"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "O cacau era bebido também em cerimônias com mortos sacrificados, segundo potes achados junto deles.",
+     "base": "arq"
+    },
+    {
+     "texto": "Nas colinas próximas à cidade, famílias comuns plantavam milho e apanhavam coquinhos e raízes.",
+     "base": "arq"
+    },
+    {
+     "texto": "Imagens unem traços de gente e de onça, jacaré ou pássaro.",
+     "base": "arq"
+    },
+    {
+     "texto": "Espelhos polidos de minério de ferro, vindos de Oaxaca, eram objetos de prestígio.",
+     "base": "arq"
+    }
+   ],
+   "governo": "Uma elite no alto do planalto; não se sabe se havia reis hereditários.",
+   "economia": "Rios cheios de peixe, milho, cacau e pedra trazida de longe.",
+   "evidencias": [
+    {
+     "achado": "Potes com cacau de San Lorenzo",
+     "mostra": "O lugar dessa bebida em casas e ritos."
+    },
+    {
+     "achado": "Sítio de San Carlos",
+     "mostra": "Como comia e trabalhava uma família do campo olmeca."
+    }
+   ],
+   "fronteira": "Só uma ideia da região central.",
+   "confianca": "media",
+   "confianca_motivo": "A arte é famosa, mas o solo úmido destruiu ossos e roupas.",
+   "fontes": [
+    {
+     "titulo": "PNAS: o uso do cacau entre os olmecas de San Lorenzo",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3102397"
+    },
+    {
+     "titulo": "Latin American Antiquity: o milho na terra olmeca",
+     "url": "https://cambridge.org/core/journals/latin-american-antiquity/article/regional-variation-in-the-importance-and-uses-of-maize-in-the-early-and-middle-formative-olmec-heartland-new-archaeobotanical-data-from-the-san-carlos-homestead-southern-veracruz/48DAB6BAC86963B1FEEE3483ACBE7B2E"
+    },
+    {
+     "titulo": "Wikipedia: San Lorenzo Tenochtitlán",
+     "url": "https://en.wikipedia.com/wiki/San_Lorenzo_Tenochtitlan"
+    }
+   ]
+  },
+  "lapita": {
+   "titulo": "Lapita, gente das lagoas",
+   "periodo": "c. 1300–800 a.C.",
+   "resumo": "As aldeias sobre estacas de Mussau, ao norte da Nova Guiné, estavam cheias de vida. Dali e de ilhas vizinhas sairiam, pouco depois, viagens para terras onde ninguém havia morado.",
+   "povos": [
+    {
+     "texto": "Navegadores vindos, em gerações anteriores, das ilhas do Sudeste Asiático.",
+     "base": "arq"
+    }
+   ],
+   "costumes": [
+    {
+     "texto": "As casas ficavam sobre a água rasa, e o lixo caía na lagoa, onde se conservou.",
+     "base": "arq"
+    },
+    {
+     "texto": "Vasos com rostos estilizados talvez fossem usados só em ocasiões especiais.",
+     "base": "arq"
+    },
+    {
+     "texto": "Anzóis, enfeites e pulseiras eram feitos de grandes conchas.",
+     "base": "arq"
+    },
+    {
+     "texto": "Cascas de noz e coquinhos mostram o cuidado com árvores de fruto.",
+     "base": "arq"
+    }
+   ],
+   "governo": "Não se sabe; talvez famílias ligadas por casamento entre ilhas.",
+   "economia": "Peixes de recife, frutos, tubérculos e pedra trocada por barco.",
+   "evidencias": [
+    {
+     "achado": "Talepakemalai",
+     "mostra": "Uma aldeia de estacas de cerca de 1300 a 1100 a.C."
+    },
+    {
+     "achado": "Obsidiana da Nova Bretanha",
+     "mostra": "Viagens regulares entre ilhas."
+    }
+   ],
+   "fronteira": "O ponto marca Mussau; o mapa não tem cor própria para os Lapita.",
+   "confianca": "media",
+   "confianca_motivo": "O sítio é bem publicado, mas a data de cada etapa é aproximada.",
+   "fontes": [
+    {
+     "titulo": "Kirch 1988: a escavação de Talepakemalai",
+     "url": "https://zenodo.org/records/6497401"
+    },
+    {
+     "titulo": "Universidade da Califórnia: Talepakemalai",
+     "url": "https://dig.ucla.edu/talepakemalai"
+    }
+   ]
+  }
+ },
+ "curtas": {
+  "khoisan": {
+   "texto": "Entre o Kalahari e o Cabo, famílias coletavam raízes com varas de pesos de pedra e caçavam com flechas finas. Pintavam e gravavam animais na rocha, embora poucas pinturas tenham data segura.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "PNAS: cultura material San na caverna Border",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3421171"
+    },
+    {
+     "titulo": "PNAS: a troca de contas de ovo de avestruz no sul da África",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7104358"
+    }
+   ]
+  },
+  "saara": {
+   "texto": "No centro do Saara, criadores de cabras e bois acampavam perto das montanhas, onde ainda havia água. Na borda sul, em Tichitt, casas de pedra e celeiros abrigavam aldeias inteiras.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: tradição Tichitt",
+     "url": "https://en.wikipedia.org/wiki/Tichitt_tradition"
+    },
+    {
+     "titulo": "African Archaeological Review: as escarpas de Tichitt-Oualata",
+     "url": "https://link.springer.com/10.1007/s10437-022-09479-5"
+    }
+   ]
+  },
+  "magrebe": {
+   "texto": "Textos de Ramsés III contam guerras contra libu e mexuexe, criadores de gado a oeste do Nilo. No Marrocos, Kach Kouch mantinha roças de trigo, cevada e favas.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Universidade de Chicago: Medinet Habu",
+     "url": "https://isac.uchicago.edu/sites/default/files/uploads/shared/docs/oic10.pdf"
+    },
+    {
+     "titulo": "Antiquity: Kach Kouch, no Marrocos",
+     "url": "https://www.cambridge.org/core/journals/antiquity/article/rethinking-late-prehistoric-mediterranean-africa-architecture-farming-and-materiality-at-kach-kouch-morocco/62D5077593941A815BA6B1C14E9185BB"
+    }
+   ]
+  },
+  "oeste-africa": {
+   "texto": "Milhete e feijão-fradinho eram plantados em clareiras no planalto de Jos, na Nigéria, pelos primeiros Nok. Nas florestas do Congo e do Gabão viviam caçadores e coletores.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Vegetation History and Archaeobotany: as plantas da cultura Nok",
+     "url": "https://link.springer.com/article/10.1007/s00334-022-00902-0"
+    },
+    {
+     "titulo": "Fundação Alemã de Pesquisa: resultados do projeto Nok",
+     "url": "https://gepris.dfg.de/gepris/projekt/107422281/ergebnisse"
+    }
+   ]
+  },
+  "chifre": {
+   "texto": "Na região de Tigray, aldeias criavam bois e cabras e plantavam cevada. Buscavam obsidiana para suas ferramentas. Nada indica ainda templos ou escrita.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "African Archaeological Review: o período pré-aksumita",
+     "url": "https://link.springer.com/article/10.1007/s10437-024-09574-9"
+    },
+    {
+     "titulo": "Universidade Pompeu Fabra: origens locais do pré-Aksum",
+     "url": "https://repositori.upf.edu/items/b554fe4c-a9b4-46a1-a460-e3861b72afc9"
+    }
+   ]
+  },
+  "arabia": {
+   "texto": "O sudeste da Arábia caçava dromedários selvagens havia milênios, e perto desta época começou a domá-los, segundo ossos de Tell Abraq. No Iêmen, as aldeias de Sabir irrigavam campos perto do mar.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Biblical Archaeology Society: os primeiros camelos domésticos",
+     "url": "https://www.biblicalarchaeology.org/daily/news/uae-sites-reveal-first-signs-of-camel-domestication/"
+    },
+    {
+     "titulo": "Bryn Mawr College: genética e arqueologia do camelo doméstico",
+     "url": "https://brynmawr.edu/news/new-study-combines-genetics-and-archaeology-look-origins-domestic-camel"
+    },
+    {
+     "titulo": "Radiocarbon: Malayba e Sabir, no Iêmen, de 1900 a 800 a.C.",
+     "url": "https://resolve.cambridge.org/core/journals/radiocarbon/article/excavations-at-malayba-and-sabir-republic-of-yemen-radiocarbon-datings-in-the-period-1900-to-800-cal-bc/7DE28B84976C685CA5E3BA557621E538"
+    }
+   ]
+  },
+  "estepe": {
+   "texto": "As grandes aldeias de criadores das estepes do mar Negro foram ficando menores e mais raras. Clima mais seco e mudança para uma vida mais móvel são explicações possíveis.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "CSIC: a economia da Idade do Bronze em Kargaly",
+     "url": "https://digital.csic.es/bitstream/10261/9727/3/Understanding_productive_economy_Bronze_Age.pdf"
+    }
+   ]
+  },
+  "asia-central": {
+   "texto": "Aldeias da cultura Yaz erguiam grandes plataformas de tijolo cru e abriam canais no sul do Turcomenistão. Quase não há túmulos, o que alguns ligam a costumes citados no Avesta. É só hipótese.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: cultura Yaz",
+     "url": "https://en.wikipedia.org/wiki/Yaz_culture"
+    },
+    {
+     "titulo": "Bendezu-Sarmiento e outros: práticas funerárias em Dzharkutan",
+     "url": "https://halshs.archives-ouvertes.fr/halshs-01534942v1/file/Bendezu%20Lhuillier%20et%20al%202015%20The%20Mortuary%20Practices%20of%20the%20Early%20Iron%20Age%20Populations%20%28Dzharkutan%29.pdf"
+    }
+   ]
+  },
+  "karasuk": {
+   "texto": "Nos vales perto do Ienissei, os Karasuk criavam ovelhas e bois e comiam painço. Seus punhais com cabeça de animal têm parentes na Mongólia e no norte da China.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: cultura Karasuk",
+     "url": "https://Www.wikipedia.org/wiki/Karasuk_culture"
+    },
+    {
+     "titulo": "Universidade Queen's Belfast: dieta na bacia de Minusinsk",
+     "url": "https://pure.qub.ac.uk/en/publications/stable-isotope-dietary-analysis-of-prehistoric-populations-from-t/"
+    }
+   ]
+  },
+  "mongolia": {
+   "texto": "Por volta de 1200 a.C., cavalos passaram a ser sacrificados em volta de grandes montes de pedra na Mongólia. Cabeças e cascos eram enterrados com o focinho virado para o leste.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "PNAS: cavalos, rituais e cuidados com os dentes na Mongólia antiga",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6055167"
+    },
+    {
+     "titulo": "PLOS ONE: datas e culturas dos primeiros pastores da Mongólia",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6834239"
+    }
+   ]
+  },
+  "siberia": {
+   "texto": "Na planície do Ob viviam grupos que juntavam pesca, caça e um pouco de gado, com casas meio enterradas para o inverno. Mais ao norte, a taiga era de caçadores móveis.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Instituto de Arqueologia de Novosibirsk: povos de Baraba entre os séculos XIV e VIII a.C.",
+     "url": "https://archaeology.nsc.ru/en/publications/jr-aeae-en/14-42-4/annot-05/"
+    }
+   ]
+  },
+  "artico": {
+   "texto": "Em volta da baía de Disko, na Groenlândia, os Saqqaq caçavam focas e aves aos milhares. O DNA de um cabelo antigo mostra que não eram os antepassados diretos dos inuítes atuais.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: cultura Saqqaq",
+     "url": "https://en.wikipedia.org/wiki/Saqqaq_culture"
+    }
+   ]
+  },
+  "saami": {
+   "texto": "No norte da Escandinávia, gravuras em rocha à beira do mar mostram barcos grandes, com alces na proa. O bronze do sul chegava pouco; pontas de ardósia eram comuns.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Museu de Alta: a arte rupestre de Alta",
+     "url": "https://www.altamuseum.no/en/the-rock-art-of-alta"
+    },
+    {
+     "titulo": "Wikipedia: gravuras de Alta",
+     "url": "https://en.wikipedia.org/wiki/Rock_carvings_at_Alta"
+    }
+   ]
+  },
+  "nordeste-europa": {
+   "texto": "Na Dinamarca e na Suécia, famílias passavam a cremar os mortos e a pôr as cinzas sob montes, com navalhas e pinças. No Báltico oriental havia aldeias fortificadas em começo de vida.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Museu Nacional da Dinamarca: a vida depois da morte na Idade do Bronze",
+     "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-bronze-age/the-people-in-the-bronze-age-barrows/life-after-death"
+    },
+    {
+     "titulo": "Museu Histórico da Suécia: uma navalha da Idade do Bronze",
+     "url": "https://historiska.se/en/explore-history/history-hub/a-nordic-bronze-age-razor/"
+    }
+   ]
+  },
+  "balcas": {
+   "texto": "Mudanças de cerâmica e de aldeias mostram gente em movimento nos Bálcãs. Em vez de grandes reinos, há povoados em morros e tesouros escondidos na terra.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: tesouro de Valchitran",
+     "url": "https://en.wikipedia.org/wiki/Valchitran_Treasure"
+    }
+   ]
+  },
+  "iberia": {
+   "texto": "O mundo Cogotas I chegava ao fim no planalto espanhol por volta de 1150 a.C. Em lugar dele surgiriam aldeias mais fixas. No sudoeste, metal e gado eram a riqueza.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Universidade de Valladolid: um povoado Cogotas I em Sória",
+     "url": "https://revistas.uva.es/index.php/bsaaarq/article/view/4245"
+    },
+    {
+     "titulo": "Google Arts & Culture: tigela da cultura Cogotas I",
+     "url": "https://artsandculture.google.com/asset/carinated-bowl/egGQhMXWHHX47w?hl=en"
+    }
+   ]
+  },
+  "anatolia": {
+   "texto": "Sem os hititas, o planalto da Anatólia voltou a aldeias. Em Górdio, novos moradores faziam cerâmica à mão e casas diferentes; talvez fossem antepassados dos frígios. No norte, os kaska avançaram.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Universidade Cornell: a seca e a queda dos hititas",
+     "url": "https://news.cornell.edu/node/325828"
+    },
+    {
+     "titulo": "National Geographic: o império hitita",
+     "url": "https://www.nationalgeographic.com/history/article/hittite-ancient-empire-disappear-mystery"
+    }
+   ]
+  },
+  "troia": {
+   "texto": "Troia VIIa foi destruída entre cerca de 1210 e 1180 a.C., e o lugar voltou a ser ocupado em seguida. Um pequeno selo de bronze com hieróglifos luvitas é a única escrita achada ali para esta época.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Troia VII",
+     "url": "https://en.Wikipedia.com/wiki/Troy_VII"
+    },
+    {
+     "titulo": "Archaeology: houve uma guerra de Troia?",
+     "url": "https://archaeology.org/issues/online/features/was-there-a-trojan-war/"
+    }
+   ]
+  },
+  "chipre": {
+   "texto": "Enkomi foi atacada no começo do século e logo refeita com blocos bem cortados. Um templo guardava a figura de bronze de um deus de pé sobre um lingote de cobre.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "National Geographic: Enkomi, a cidade do cobre",
+     "url": "https://www.nationalgeographic.com/history/history-magazine/article/enkomi-cyprus-ancient-city-copper-bronze"
+    },
+    {
+     "titulo": "Wikipedia: Alashiya",
+     "url": "https://en.wikipedia.org/wiki/Alashiya"
+    }
+   ]
+  },
+  "canaa": {
+   "texto": "Cidades cananeias como Megido ainda viviam bem sob a sombra do Egito, enquanto outras queimavam. Nas montanhas nasciam dezenas de aldeias pequenas, de onde sairia mais tarde Israel.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Biblical Archaeology Society: colapso e renascimento",
+     "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-israel/collapse-and-rebirth/"
+    },
+    {
+     "titulo": "Biblical Archaeology Society: a estela de Merneptá",
+     "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-israel/does-the-merneptah-stele-contain-the-first-mention-of-israel/"
+    }
+   ]
+  },
+  "ahlamu": {
+   "texto": "Com o fim das cidades do Eufrates médio, pastores ahlamu ganharam espaço na Síria. No fim deste século, textos assírios começam a chamar alguns deles de arameus.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Tiglate-Pileser I",
+     "url": "https://www.wikipedia.org/wiki/Tiglath-Pileser_I"
+    },
+    {
+     "titulo": "Livius: neo-hititas",
+     "url": "https://www.livius.org/articles/people/hittites/neo-hittites/"
+    }
+   ]
+  },
+  "assiria": {
+   "texto": "A Assíria encolheu depois do assassinato de Tukulti-Ninurta I, mas não caiu como os vizinhos. Assur seguiu com seus reis, templos e leis, copiadas neste século ou no seguinte.",
+   "base": "txt",
+   "fontes": [
+    {
+     "titulo": "Cambridge: a terra de Assur no fim da Idade do Bronze",
+     "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/61EBC72A9F6DBCD980505E43EFC067B8/9781107338937c2_p6-46_CBO.pdf/land_of_assur_in_the_late_bronze_age.pdf"
+    },
+    {
+     "titulo": "World History Encyclopedia: Tiglate-Pileser I",
+     "url": "https://www.worldhistory.org/Tiglath-Pileser_I/"
+    }
+   ]
+  },
+  "babilonia": {
+   "texto": "Os cassitas perderam o trono por volta de 1155 a.C., após ataques de assírios e elamitas. Uma família da cidade de Isin assumiu. Nabucodonosor I trouxe de volta de Elam a estátua do deus Marduk.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: dinastia cassita",
+     "url": "https://EN.wikipedia.com/wiki/Kassite_dynasty"
+    },
+    {
+     "titulo": "Metropolitan Museum: o período cassita na Mesopotâmia",
+     "url": "https://www.metmuseum.org/en/essays/the-middle-babylonian-kassite-period-ca-1595-1155-b-c-in-mesopotamia"
+    }
+   ]
+  },
+  "zagros": {
+   "texto": "Os vales do Zagros abrigavam comunidades com cerâmica cinza brilhante em forma de bico longo. Cavalos ganhavam valor e apareceriam em túmulos e enfeites.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Metropolitan Museum: Hasanlu na Idade do Ferro",
+     "url": "https://www.metmuseum.org/en/essays/hasanlu-in-the-iron-age"
+    },
+    {
+     "titulo": "Penn Museum: a morte de uma cidade, Hasanlu",
+     "url": "https://www.penn.museum/sites/expedition/the-death-of-a-city/"
+    }
+   ]
+  },
+  "nairi": {
+   "texto": "Nas montanhas do leste da Anatólia e do Cáucaso sul, famílias subiam e desciam com os rebanhos e guardavam-se em fortes de pedra. Eram muitos chefes, sem um reino único.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Metropolitan Museum: Urartu",
+     "url": "https://www.metmuseum.org/en/essays/urartu"
+    },
+    {
+     "titulo": "Archaeology: um reino de fortalezas",
+     "url": "https://archaeology.org/issues/november-december-2026/kingdom-of-fortresses/"
+    }
+   ]
+  },
+  "india": {
+   "texto": "No vale do Ganges superior e em Haryana surgiam aldeias com uma cerâmica cinza e fina, pintada de preto. Textos védicos desta fase falam de gado, chefes e sacrifícios de fogo.",
+   "base": "ambos",
+   "fontes": [
+    {
+     "titulo": "UNESCO Rota da Seda: a cultura da cerâmica cinza pintada",
+     "url": "https://en.unesco.org/silkroad/sites/default/files/knowledge-bank-article/vol_I%20silk%20road_the%20painted%20grey%20ware%20culture%20of%20the%20iron%20age.pdf"
+    },
+    {
+     "titulo": "Wikipedia: período védico",
+     "url": "https://www.Wikipedia.org/wiki/Epic_Age"
+    }
+   ]
+  },
+  "swat": {
+   "texto": "No vale do Swat, no Paquistão, famílias abriam covas de duas câmaras. Alguns mortos eram enterrados duas vezes: primeiro o corpo, depois os ossos arrumados.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Antiquity: os cemitérios do vale do Swat",
+     "url": "https://www.cambridge.org/core/journals/antiquity/article/protohistoric-graveyards-of-the-swat-valley-pakistan-new-light-on-funerary-practices-and-absolute-chronology/12E80F85D723D017F17D4B5EAB2CD71E"
+    }
+   ]
+  },
+  "decan": {
+   "texto": "O ferro aparece cedo em sítios do sul da Índia, como Hallur, mas suas datas são discutidas. Começam também os túmulos com grandes pedras, com cerâmica preta e vermelha.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: Hallur",
+     "url": "https://en.wikipedia.org/wiki/Hallur"
+    }
+   ]
+  },
+  "tibete": {
+   "texto": "Cevada, ovelhas e iaques sustentavam aldeias acima de três mil metros. O painço das terras baixas não vingava ali, e a cevada fez a diferença.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "PMC: a chegada da cevada ao planalto do Tibete",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8291428"
+    }
+   ]
+  },
+  "mianmar": {
+   "texto": "Em Oakaie, no centro de Mianmar, há túmulos com potes, contas de pedra e os primeiros machados de bronze. As datas indicam do século XII ao VIII a.C.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Antiquity: a primeira cronologia segura da Idade do Bronze em Mianmar",
+     "url": "https://www.cambridge.org/core/product/B07D5550EA305C72B89A52D4DFBB108C"
+    }
+   ]
+  },
+  "sudeste": {
+   "texto": "O cobre chegava ao nordeste da Tailândia por rotas vindas do norte. As datas dessa chegada dividem os arqueólogos: alguns a põem perto de 1050 a.C., outros antes.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Antiquity: os primeiros bronzes do Sudeste Asiático",
+     "url": "https://www.cambridge.org/core/journals/antiquity/article/aggrandisers-and-the-first-copperbase-metallurgy-in-southeast-asia/3CA067E2AE69A168495A411FD8A67184"
+    },
+    {
+     "titulo": "World Archaeology: os superenterros da Tailândia",
+     "url": "https://www.world-archaeology.com/features/thailands-bronze-age-superburials/"
+    }
+   ]
+  },
+  "ilhas": {
+   "texto": "No norte de Bornéu e nas Molucas, pescadores e lavradores moravam em abrigos e praias. Usavam enxós de pedra, anzóis de concha e potes vermelhos.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Universidade Nacional da Austrália: as ilhas das Especiarias na pré-história",
+     "url": "https://press-files.anu.edu.au/downloads/press/n5444/html/ch07.xhtml"
+    },
+    {
+     "titulo": "PLOS ONE: a cronologia do Neolítico nas ilhas do Sudeste Asiático",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8171956"
+    }
+   ]
+  },
+  "china-viz": {
+   "texto": "No Yangzi, plantadores de arroz faziam cerâmica dura e bronzes próprios. Nas terras secas do norte, criadores de ovelhas usavam facas de tipo da estepe. Nem todos eram súditos dos Shang.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "The Past: os tesouros de Sanxingdui",
+     "url": "https://the-past.com/?p=20510"
+    },
+    {
+     "titulo": "Archaeology: os ossos das vítimas de sacrifício dos Shang",
+     "url": "https://www.archaeology.org/news/5664-170616-china-sacrificial-victims"
+    }
+   ]
+  },
+  "coreia": {
+   "texto": "Na Coreia, as aldeias Mumun se espalhavam por vales de rio, com roças de painço, soja e arroz. Machados e facas de colher eram de pedra polida.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: período Mumun da Coreia",
+     "url": "https://en.wikipedia.org/wiki/Mumun_pottery_period"
+    }
+   ]
+  },
+  "jomon": {
+   "texto": "O fim do período Jomon teve cerâmica finíssima, laca vermelha e estatuetas quebradas de propósito. O norte do Japão, com muito salmão, era a região mais povoada.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Metropolitan Museum: cultura Jomon",
+     "url": "https://www.metmuseum.org/en/essays/jomon-culture-ca-10500-ca-300-b-c"
+    },
+    {
+     "titulo": "Journal of World Prehistory: a Idade do Bronze no Japão",
+     "url": "https://link.springer.com/10.1007/s10963-021-09156-6"
+    }
+   ]
+  },
+  "papua": {
+   "texto": "No planalto da Nova Guiné, roças cercadas de valas produziam banana, taro e cana-de-açúcar. No litoral norte, moradores antigos conviviam com os navegadores Lapita.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Universidade Nacional da Austrália: dez mil anos de cultivo em Kuk",
+     "url": "https://press-files.anu.edu.au/downloads/press/n2540/html/ch05.xhtml?referer=2540&page=12"
+    },
+    {
+     "titulo": "Universidade da Califórnia: Talepakemalai",
+     "url": "https://dig.ucla.edu/talepakemalai"
+    }
+   ]
+  },
+  "australia": {
+   "texto": "Pelo continente australiano, fogo controlado abria pasto para cangurus e facilitava a caça. No sudeste, armadilhas de pedra guiavam enguias. Os tasmanianos deixavam grandes montes de conchas nas praias.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "ANSTO: a datação das armadilhas de Budj Bim",
+     "url": "https://www.ansto.gov.au/news/research-supported-world-heritage-listing-for-aboriginal-site"
+    },
+    {
+     "titulo": "Governo da Tasmânia: concheiros aborígenes",
+     "url": "https://nre.tas.gov.au/aboriginal-heritage-tasmania/cultural-heritage/aboriginal-shell-middens"
+    }
+   ]
+  },
+  "planicies": {
+   "texto": "Nas planícies do norte, pontas de lança do tipo Pelican Lake acompanham ossos de bisão. Famílias acampavam em tendas com pedras segurando a borda, os chamados anéis de tipi.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Encyclopedia of the Great Plains: o período Arcaico",
+     "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.na.006.html"
+    },
+    {
+     "titulo": "Museu Canadense de História: a cultura das planícies",
+     "url": "https://www.historymuseum.ca/cmc/exhibitions/archeo/hnpc/npvol17e.html"
+    }
+   ]
+  },
+  "pacifico-norte": {
+   "texto": "Na costa do Pacífico Norte cresciam vilas de pesca com ferramentas de osso, ardósia e concha. Arpões de cabeça solta serviam para focas e salmões.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Western Washington University: um concheiro da fase Locarno Beach",
+     "url": "https://cedar.wwu.edu/wwuet/297"
+    },
+    {
+     "titulo": "PLOS ONE: jardins de mariscos com 3.500 anos",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6392220"
+    }
+   ]
+  },
+  "leste-america": {
+   "texto": "No nordeste dos atuais Estados Unidos aparece a cerâmica Vinette, potes grossos marcados com corda. Os grupos eram pequenos e mudavam de lugar com as estações.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: período Woodland",
+     "url": "https://wikipedia.com/wiki/Late_Woodland"
+    }
+   ]
+  },
+  "deserto": {
+   "texto": "Em Las Capas, no Arizona, famílias cavaram redes de canais para molhar roças de milho por volta de 1200 a.C. São dos sistemas de irrigação mais antigos dos atuais Estados Unidos.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Archaeology: os primeiros irrigadores do Arizona",
+     "url": "https://archive.archaeology.org/0909/trenches/canals.html"
+    },
+    {
+     "titulo": "tDAR: Las Capas, irrigação antiga em Tucson",
+     "url": "https://core.tdar.org/document/428123/las-capas-early-irrigation-and-sedentism-in-a-southwestern-floodplain"
+    }
+   ]
+  },
+  "poverty-point": {
+   "texto": "Poverty Point se esvaziava. Ninguém sabe bem por quê: enchentes do Mississippi, mudança nas rotas ou fim dos encontros. As fileiras de terra ficaram.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Universidade Washington em St. Louis: por que construíram Poverty Point?",
+     "url": "https://source.washu.edu/2025/10/why-did-ancient-people-build-poverty-point/"
+    },
+    {
+     "titulo": "Serviço de Parques dos EUA: Poverty Point",
+     "url": "https://www.nps.gov/articles/povertypoint.htm"
+    }
+   ]
+  },
+  "mexico": {
+   "texto": "Em volta do lago de Texcoco e nos vales de Oaxaca, aldeias de poucas centenas de pessoas plantavam milho e faziam cerâmica com desenhos olmecas. O jogo de bola já tinha quadras.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Smarthistory: Tlatilco",
+     "url": "https://smarthistory.org/?p=1611"
+    },
+    {
+     "titulo": "Science Advances: a origem do jogo de bola",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7069692"
+    }
+   ]
+  },
+  "caribe": {
+   "texto": "Nas ilhas do Caribe, moradores usavam machados de concha e pilões de pedra para moer raízes e sementes. Os povos ceramistas da América do Sul só chegariam séculos depois.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Nature: DNA antigo e o povoamento do Caribe",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/7864882/"
+    },
+    {
+     "titulo": "Universidade de Leiden: plantas no cálculo dentário do Caribe antigo",
+     "url": "https://scholarlypublications.universiteitleiden.nl/access/item%3A2860646/view"
+    }
+   ]
+  },
+  "amazonia": {
+   "texto": "Na borda oeste da Amazônia, famílias ocupavam as mesmas ilhas de floresta por gerações, enterrando ali seus mortos. Pesca, caça, palmeiras e cultivos se misturavam.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Science Advances: ilhas de floresta nos Llanos de Moxos",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6482008"
+    },
+    {
+     "titulo": "Nature: cultivo antigo nas ilhas de floresta da Amazônia",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7250647"
+    }
+   ]
+  },
+  "cerrado": {
+   "texto": "Pequenos grupos percorriam veredas e chapadas do Brasil central atrás de pequi, tatu e veado. Os abrigos pintados serviam por algum tempo e eram revisitados.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Antiquity: o abrigo Santa Elina",
+     "url": "https://www.cambridge.org/core/product/8651CD59BBEEE13D2575DCC502EBEF5E/core-reader"
+    }
+   ]
+  },
+  "sambaqui": {
+   "texto": "Nas lagoas do sul de Santa Catarina, o sambaqui Jabuticabeira II começava a tomar corpo por volta do fim deste milênio. Era um lugar de enterros e refeições em honra dos mortos.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "PLOS ONE: a longa duração da pesca na costa sul do Brasil",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3981759"
+    },
+    {
+     "titulo": "Scientific Reports: a pesca nos sambaquis do sul do Brasil",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8648744"
+    }
+   ]
+  },
+  "equador": {
+   "texto": "No fim da cultura Machalilla, vilas do litoral do Equador trocavam conchas Spondylus, de borda vermelha, com gente da serra. Garrafas de alça curva influenciaram vizinhos.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: cultura Machalilla",
+     "url": "https://en.wikipedia.org/wiki/Machalilla_culture"
+    },
+    {
+     "titulo": "Wikipedia: cultura Chorrera",
+     "url": "https://en.wikipedia.org/wiki/Chorrera_culture"
+    }
+   ]
+  },
+  "andes": {
+   "texto": "Vales da costa peruana tinham seus próprios templos com praças afundadas e paredes pintadas. Na costa norte e na serra crescia um culto de seres com presas de felino, que Chavín herdaria.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: cultura Casma-Sechín",
+     "url": "https://en.wikipedia.org/wiki/Casma%E2%80%93Sechin_culture"
+    },
+    {
+     "titulo": "PUCP: a cronologia de Chavín de Huántar",
+     "url": "https://repositorio.pucp.edu.pe/index/handle/123456789/113645"
+    }
+   ]
+  },
+  "chinchorro": {
+   "texto": "Entre Arica e Iquique, pescadores usavam anzóis de concha e espinho de cacto e balsas. Tecidos de lã e plantas cultivadas chegavam dos vales próximos.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "Wikipedia: cultura Chinchorro",
+     "url": "https://en.wikipedia.org/wiki/Chinchorro_culture"
+    },
+    {
+     "titulo": "UNESCO: a cultura Chinchorro",
+     "url": "https://unesdoc.unesco.org/ark:/48223/pf0000227775"
+    }
+   ]
+  },
+  "cone-sul": {
+   "texto": "Povos dos Pampas caçavam veados e guanacos com boleadeiras e se reuniam junto a lagoas. Mais ao sul, a vida em canoa já tinha milhares de anos.",
+   "base": "arq",
+   "fontes": [
+    {
+     "titulo": "PNAS: guanacos e caçadores nos Pampas e na Patagônia",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10334724"
+    },
+    {
+     "titulo": "Quaternary Research: povos do arquipélago fueguino",
+     "url": "https://www.cambridge.org/core/journals/quaternary-research/article/past-human-populations-and-landscapes-in-the-fuegian-archipelago-southernmost-south-america/387DDCE738BB19FB4741BBF43085760E"
+    }
+   ]
+  }
+ }
+}

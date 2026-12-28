@@ -17,7 +17,7 @@ const BRUTO = path.join(RAIZ, "dados/bruto");
 const CONTEUDO = path.join(RAIZ, "conteudo");
 const MAPAS = path.join(RAIZ, "site/mapas");
 const FICHAS = path.join(RAIZ, "site/conteudo");
-const IDS = [-300, -200, -100, ...Array.from({ length: 20 }, (_, i) => (i + 1) * 100)].map(String);
+const IDS = [...Array.from({ length: 20 }, (_, i) => -2000 + i * 100), ...Array.from({ length: 20 }, (_, i) => (i + 1) * 100)].map(String);
 const ALVO = 240_000; // bytes por mapa
 const TONS = 8; // quantidade de aguadas em site/app.js
 // No bruto de 2000 a Suíça inteira está com NAME vazio ("") e só uma lasca leva o nome.
@@ -188,6 +188,11 @@ function montarConteudo() {
       if (e.code !== "ENOENT") console.warn(`${id}: conteúdo ilegível, pulado (${e.message})`);
       fs.rmSync(destino, { force: true });
       continue;
+    }
+    const ajuste = path.join(RAIZ, `dados/ajustes/${id}.json`);
+    if (fs.existsSync(ajuste)) {
+      const a = JSON.parse(fs.readFileSync(ajuste, "utf8"));
+      c.aviso = `Não há mapa-base para ${-id} a.C. Estes contornos foram adaptados do mapa de ${-a.base} a.C. e são mais incertos que os demais.`;
     }
     fs.writeFileSync(destino, JSON.stringify(c));
     // [NAME ou "", nome em português, slug da ficha ou 0]
