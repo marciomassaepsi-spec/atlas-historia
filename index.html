@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Atlas do mundo</title>
-<meta name="claude:search" content="Atlas histórico interativo do mundo inteiro, com 23 mapas, de 300 a.C. ao século XX. A pessoa escolhe o século na régua do tempo, toca num território e lê uma ficha sobre os povos, os costumes, o governo e o que a arqueologia encontrou, com selos que separam achado arqueológico de texto da época. Visual de prancha de atlas do século XVIII, gravada e colorida à mão. Também: mapa-múndi histórico, linha do tempo de civilizações.">
+<meta name="claude:search" content="Atlas histórico interativo do mundo inteiro, com 40 mapas, de 2000 a.C. ao século XX. A pessoa escolhe o século na régua do tempo, toca num território e lê uma ficha sobre os povos, os costumes, o governo e o que a arqueologia encontrou, com selos que separam achado arqueológico de texto da época. Visual de prancha de atlas do século XVIII, gravada e colorida à mão. Também: mapa-múndi histórico, linha do tempo de civilizações.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,6 +31,7 @@
   <section class="cartela" id="cartela" aria-live="polite">
     <h2 id="seculo">Século II</h2>
     <p id="ano" class="ano">mapa de 200</p>
+    <p id="aviso-mapa" class="aviso-mapa" hidden></p>
     <p id="resumo" class="resumo"></p>
     <button id="mais-resumo" type="button" class="simples" aria-expanded="false" hidden>Ler mais</button>
   </section>
@@ -61,7 +62,7 @@
 
 <template id="sobre">
   <h2 id="ficha-titulo" tabindex="-1">Sobre este atlas</h2>
-  <p>São 23 mapas do mundo inteiro, um a cada cem anos, de 300 a.C. ao século XX. Escolha o século na régua, toque num território e leia quem vivia ali e como vivia.</p>
+  <p>São 40 mapas do mundo inteiro, um a cada cem anos, de 2000 a.C. ao século XX. Escolha o século na régua, toque num território e leia quem vivia ali e como vivia.</p>
   <h3>De onde vem cada informação</h3>
   <p>A arqueologia vem primeiro. Textos da época também entram, mas sempre marcados:</p>
   <ul class="itens">
@@ -79,6 +80,7 @@
   </ul>
   <h3>As fronteiras são aproximadas</h3>
   <p>A arqueologia confirma cidades, moedas e objetos, mas quase nunca uma linha de fronteira. Os limites vêm em grande parte de textos e da estimativa de historiadores, e muitos povos não tinham fronteira fixa. Cada ficha completa diz quão certo é o contorno.</p>
+  <p>Para 1900, 1800, 1700, 1600, 1400, 1300, 1200, 1100, 900, 800 e 600 a.C. não há mapa-base: os contornos foram adaptados por inteligência artificial a partir da data mais próxima e são ainda mais incertos.</p>
   <h3>Crédito dos mapas</h3>
   <p>Contornos de <a href="https://github.com/aourednik/historical-basemaps" target="_blank" rel="noopener">historical-basemaps</a>, de André Ourednik, licença GPL-3.0. Aqui eles foram simplificados e os nomes foram traduzidos para o português. A base é um trabalho em andamento e tem erros; quando percebemos um nome fora de época, a ficha avisa.</p>
 </template>
